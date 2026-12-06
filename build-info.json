@@ -5,10 +5,10 @@
   "apiBaseUrl": "https://nestq-neighborhood-api.snowyoasis13.chatgpt.site",
   "listingSnapshot": {
     "period": "2026-09",
-    "retrievedAt": "2026-11-02T20:59:00.416Z",
-    "examples": 70,
+    "retrievedAt": "2026-12-05T03:47:27.513Z",
+    "examples": 2492,
     "sha256": "85f035462151f210560b6d8b1cdc40c92171ade7a3d941e60c373e3223f562ca"
   },
-  "sourceCommit": "da8d5645e65f5449d5125f93cac37cbc13938595",
+  "sourceCommit": "bd8d155455e3437c590a22ddb2a5d85a27334be3",
   "dataSnapshot": "2026-11-09T05:35:44.871Z"
 }
