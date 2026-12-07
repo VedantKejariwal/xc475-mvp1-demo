@@ -46,7 +46,7 @@
     />
     <!--
       Syntax: the referrer policy as a <meta name="referrer"> tag.
-      Logic: strict-origin sends only "https://vedantkejariwal.github.io/" (never the path, query
+      Logic: strict-origin sends only the site's origin, "https://nestq.org/" (never the path, query
         or #screen) to other sites, and nothing at all over plain HTTP. The origin is kept rather
         than no-referrer because the OpenStreetMap tile servers require a referrer.
       Connection: applies to every fetch and image; new-tab links add rel="noopener noreferrer".
@@ -58,15 +58,15 @@
       content="NestQ — Where is your nest? A Boston student housing demo with sample homes, dated public evidence and comparisons."
     />
     <!--
-      Syntax: /xc475-mvp1-demo/ is replaced by Vite with the site base at build time.
+      Syntax: / is replaced by Vite with the site base at build time.
       Logic: Dec 6 logo: the app icon (mark on dark brown) as the tab icon.
       Connection: public/brand/nestq-app-icon.svg; allowed by img-src 'self' in the CSP above.
     -->
-    <link rel="icon" type="image/svg+xml" href="/xc475-mvp1-demo/brand/nestq-app-icon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/brand/nestq-app-icon.svg" />
     <title>NestQ — Where is your nest?</title>
-    <script type="module" crossorigin src="/xc475-mvp1-demo/assets/index-DAEwcQ9Z.js"></script>
-    <link rel="modulepreload" crossorigin href="/xc475-mvp1-demo/assets/jsx-runtime-SuF8dMxa.js">
-    <link rel="stylesheet" crossorigin href="/xc475-mvp1-demo/assets/index-BFeYE_yo.css">
+    <script type="module" crossorigin src="/assets/index-Dl2ZgRVa.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/jsx-runtime-SuF8dMxa.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-B47dPKsF.css">
   </head>
   <body>
     <div id="root"></div>
