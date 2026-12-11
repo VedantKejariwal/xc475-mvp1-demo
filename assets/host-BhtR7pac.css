@@ -1,0 +1,1 @@
+.nx-live-tag{z-index:3;border:1px solid var(--color-line,#e8e1da);max-width:min(340px,90%);font:510 12px / 16px var(--font-system,system-ui, sans-serif);color:var(--color-text,#2a2420);text-transform:none;pointer-events:none;background:#fffdfa;border-radius:10px;padding:5px 10px;position:absolute;top:0;left:0;box-shadow:0 4px 14px #281e1424}.nx-live-tag[hidden]{display:none}
