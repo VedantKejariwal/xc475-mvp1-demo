@@ -261,18 +261,9 @@ section{padding:clamp(72px,10vw,128px) 0 0}
 .team ul{margin:0; padding-left:18px; color:var(--muted); font-size:15.5px}
 .team li{margin-bottom:6px}
 .credits{font-size:14px; color:var(--faint); margin-top:36px; line-height:1.7}
-/* Dhruv's contribution detail (added Dec 12).
-   Syntax: reuses .kre cards (coloured dot per heading) and .stats count-ups; .contrib only adds spacing.
-   Logic: the three team cards stay short and level; the full record sits below them, grouped by kind of work.
-   Connection: markup at the end of section 08; numbers count up through the same [data-count] script. */
-.contrib{margin-top:56px; padding-top:40px; border-top:1px solid var(--line)}
-.contrib h3.sub{font:650 24px/1.3 var(--font); margin:0 0 6px}
-.contrib .kre{margin-top:28px}
-.contrib .kre li{font-size:15px; color:var(--muted)}
-.contrib .kre li b{color:var(--ink); font-weight:600}
-.contrib .stats{grid-template-columns:repeat(4,1fr)}
+/* Syntax: small grey line. Logic: credits the data work under the funnel. Connection: <p class="by"> in section 05. */
 .funnel .by{font-size:14px; color:var(--faint); margin:22px 0 0}
-@media (max-width:860px){ .contrib .stats{grid-template-columns:1fr 1fr} }
+
 footer{padding:80px 0 60px; text-align:center; color:var(--faint); font-size:14px}
 footer img{width:40px; margin:0 auto 14px}
 
@@ -747,7 +738,7 @@ dialog.lb button{position:fixed; top:18px; right:18px; width:48px; height:48px; 
       <div><b>0</b><span>overall scores. We show the facts; you decide.</span></div>
     </div>
     <!-- Syntax: one plain line. Logic: credits the data work behind these numbers.
-         Connection: the full record is in section 08, "Dhruv Arora · contributions". -->
+         Connection: matches the Dhruv Arora card in section 08. -->
     <p class="by">Data research, pipeline, verification rules and building index by Dhruv Arora (pull requests #23 to #26 and #33).</p>
   </div>
 </section>
@@ -845,58 +836,8 @@ dialog.lb button{position:fixed; top:18px; right:18px; width:48px; height:48px; 
     <div class="card rv" style="--d:.1s"><div class="who">Vedant Kejariwal</div><div class="role">Lead developer · Computer Science ’27</div><ul>
       <li>Backend, API and database</li><li>Integration</li><li>Merges, releases and the live site</li></ul></div>
     <div class="card rv" style="--d:.2s"><div class="who">Dhruv Arora</div><div class="role">Co-founder · Data, research and visualization · Data Science ’27</div><ul>
-      <li>Data research and the Data Sources Plan</li><li>Building database and data pipeline</li><li>Solution interviews, usability kit and survey</li><li>Logo design, with Siyu</li><li>Neighborhood page design drafts, with Siyu</li><li>UI/UX: mockups, site revamp and graphs</li><li>nestq.org, City meetings, pitch decks and posters</li></ul></div>
+      <li>Data research and the Data Sources Plan</li><li>Building database and data pipeline</li><li>Solution interviews, usability kit and survey</li><li>Logo design, with Siyu</li><li>Neighborhood page design drafts, with Siyu</li><li>UI/UX: mockups, site revamp and graphs</li></ul></div>
   </div>
-  <!-- ============ 8b. Dhruv's contributions in detail ============
-       Syntax: .kre card grid (3 columns, 1 on phones) and a .stats row whose numbers count up.
-       Logic: six groups so a reader can scan by kind of work; every figure comes from the merged PRs
-       (#23 to #26, #33, #38, #47) and the team's research docs, nothing estimated.
-       Connection: styles in the "Dhruv's contribution detail" CSS block; count-up from the main script. -->
-  <div class="contrib">
-    <div class="rv">
-      <span class="phase">Dhruv Arora · contributions</span>
-      <h3 class="sub">From the first dataset search to the live site</h3>
-      <p class="narrow" style="color:var(--muted); margin:0">Dhruv led NestQ's data and research, and worked on the brand, the interface and how the team presented it. These are the parts he owned or co-owned, September to December 2026.</p>
-    </div>
-    <div class="stats rv">
-      <div><b data-count="16">16</b><span>public datasets from 7 publishers, joined on one building key</span></div>
-      <div><b data-count="2492">2,492</b><span>Boston rental listings run through the pipeline</span></div>
-      <div><b data-count="10">10</b><span>solution interviews compiled into our research notes</span></div>
-      <div><b>99.8%</b><span>address-check accuracy on 2,000 test buildings, up from 98.3%</span></div>
-    </div>
-    <div class="kre">
-      <div class="card rv" style="--c:var(--green)"><h3>Data research</h3><ul>
-        <li>Evaluated <b>20+ public datasets</b> for licence, privacy and reliability</li>
-        <li>Wrote the <b>NestQ Data Sources Plan</b>: shared schema, join keys and order of work</li>
-        <li>Audited each file, e.g. one “violations” file is a subset of RentSmart</li>
-        <li>Wrote the scoring method: a percentile rank, 1 + 9 × (1 − p), and no overall score</li></ul></div>
-      <div class="card rv" style="--c:var(--brown); --d:.1s"><h3>Database and pipeline</h3><ul>
-        <li>Joined <b>all 2,492 listings</b> to their building on the City parcel id, not by distance (#23)</li>
-        <li>Each home carries its assessment record, RentSmart history, HUD rent check, walk and bike times and Census context</li>
-        <li>Built a lookup of <b>79,812 residential buildings</b> plus 7,758 other addresses (#33)</li></ul></div>
-      <div class="card rv" style="--c:var(--orange); --d:.2s"><h3>Trust rules and live data</h3><ul>
-        <li>Only verified listings show: <b>1,220 of 2,492</b> pass (#24 to #26)</li>
-        <li>Added 14,319 violation records on 8,714 buildings, open and closed</li>
-        <li>15-minute walk: 492 places with routed minutes for all 640 homes (#33)</li>
-        <li>Bought <b>nestq.org</b> and set up its DNS and deploys (#38)</li></ul></div>
-      <div class="card rv" style="--c:#4a7fb5"><h3>Interviews and research</h3><ul>
-        <li>Compiled the <b>10 solution interviews</b> into notes, a summary and a reflection; landlord records rated 4.6 of 5</li>
-        <li>Built the three-task <b>usability interview kit</b> for the Testathon</li>
-        <li>Wrote and launched the public feedback survey</li>
-        <li>Turned the consultant session with Prof. Seth Villegas into product rules</li></ul></div>
-      <div class="card rv" style="--c:#e85a4f; --d:.1s"><h3>Brand and UI/UX</h3><ul>
-        <li><b>Logo design</b>, worked on with Siyu: a bird on a nest that forms the Q</li>
-        <li>High-fidelity mockups and an early design system (Sprint 4)</li>
-        <li><b>Neighborhood page design drafts</b>, worked on with Siyu, with isometric Fenway maps</li>
-        <li>Proposed the 3D building map the team shipped for MVP2</li>
-        <li>Site revamp (#47): illustrated banner, save-bird animation, Price check and Getting there graphs</li></ul></div>
-      <div class="card rv" style="--c:#8a6fb0; --d:.2s"><h3>Pitch and partners</h3><ul>
-        <li>Presented NestQ to a Boston City Council member and City housing staff</li>
-        <li>MVP2 deck and talk, and the Demo Day pitch slides, posters and script</li>
-        <li>Weekly snapshots, a plain-language data handout and a data map</li></ul></div>
-    </div>
-  </div>
-
   <p class="credits rv">Built for BU Spark! XC475, Fall 2026. Thank you to our instructors, mentors and TAs, and to everyone who tested NestQ. Data: City of Boston (Analyze Boston), HUD USER, U.S. Census Bureau, MAPC, MBTA / MassDOT, Bluebikes, National Weather Service, Open-Meteo, MassGIS and © OpenStreetMap contributors. Icons: Microsoft Fluent Emoji (MIT). Screens in this case study come from the team’s Figma file and the product repository; listing photos on the site are street photos, not photos of the units.</p>
 </section>
 
@@ -924,7 +865,7 @@ dialog.lb button{position:fixed; top:18px; right:18px; width:48px; height:48px; 
   if (reduce || !('IntersectionObserver' in window)) targets.forEach(el => el.classList.add('in'));
   else {
     const io = new IntersectionObserver(es => es.forEach(e => {
-      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); if (e.target.matches('.funnel, .contrib .stats')) countUp(e.target); } // the funnel and Dhruv's stats row count up
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); if (e.target.classList.contains('funnel')) countUp(e.target); }
     }), { threshold: 0.18, rootMargin: '0px 0px -40px 0px' });
     targets.forEach(el => io.observe(el));
   }
