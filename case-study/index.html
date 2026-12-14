@@ -719,7 +719,7 @@ dialog.lb button{position:fixed; top:18px; right:18px; width:48px; height:48px; 
     <div>
       <div class="k">Decision 6 · Focus</div>
       <h3>Quiet the map</h3>
-      <p>The map shows homes and T stops by default. Live layers and tools fold behind one “Map tools” button. The live 3D map stays on the Neighborhoods page, and Explore keeps a simpler map next to the list.</p>
+      <p>The map shows homes and T stops by default. Live layers and tools fold behind one “Map tools” button. The live 3D map is on the Neighborhoods page, on its own full page and next to Explore’s list, where the live vehicles start switched off.</p>
       <div class="why"><b>Why:</b> “Too much icon and information on the map.” The map was the most valued feature, so it had to be the easiest to read.</div>
       <ol class="key"><li>One “Map tools” button holds the live layers and the tour.</li><li>On slower devices the map steps down to a simpler view, and says so.</li><li>Legend and the walk to BU stay one tap away.</li></ol>
     </div>
@@ -795,7 +795,7 @@ dialog.lb button{position:fixed; top:18px; right:18px; width:48px; height:48px; 
     <div class="card rv" style="--d:.1s"><h3><img src="img/emoji/light_bulb_3d.png" alt="">What didn’t</h3><ul>
       <li>Four names cost us weeks. We should have tested the audience before the visuals.</li>
       <li>Our test sample was small, and one session was unmoderated, so we have no task times.</li>
-      <li>Coverage is uneven. Back Bay has no area records or 3D buildings yet, and train and bus times are not routed.</li>
+      <li>Coverage is uneven. Back Bay has 3D buildings (since December 11) but no area records yet, and train and bus times are not routed.</li>
     </ul></div>
     <div class="card rv" style="--d:.2s"><h3><img src="img/emoji/graduation_cap_3d.png" alt="">What I learned</h3><ul>
       <li>Removing things is design work. The best changes cut clutter.</li>
@@ -806,7 +806,7 @@ dialog.lb button{position:fixed; top:18px; right:18px; width:48px; height:48px; 
 
   <div class="card rv" style="padding:clamp(28px,4vw,40px); margin-top:24px">
     <h3>How we worked together</h3>
-    <p style="color:var(--muted); margin:0">Weekly sprints. I designed in Figma, then wrote each task as a short brief. Every brief became one branch and one draft pull request; Ved merged and released. Every dataset carries a manifest with its source, licence and date. We merged 65 pull requests over the semester, and used AI coding agents as collaborators under those written briefs.</p>
+    <p style="color:var(--muted); margin:0">Weekly sprints. I designed in Figma, then wrote each task as a short brief. Every brief became one branch and one draft pull request; Ved merged and released. Every dataset carries a manifest with its source, licence and date. We merged 78 pull requests over the semester. We used AI and LLM tools to assist parts of the development process.</p>
   </div>
 
   <div class="next rv">
@@ -815,7 +815,7 @@ dialog.lb button{position:fixed; top:18px; right:18px; width:48px; height:48px; 
       <ol>
         <li>Real building names and street photos for every listing.</li>
         <li>Routed train and bus times, not just walking and biking.</li>
-        <li>Back Bay area records and 3D buildings.</li>
+        <li>Back Bay area records.</li>
         <li>Optional sign-in and a “delete my data” button.</li>
       </ol>
     </div>
@@ -831,12 +831,12 @@ dialog.lb button{position:fixed; top:18px; right:18px; width:48px; height:48px; 
   <div class="num rv">08 · Credits and team roles</div>
   <h2 class="rv">The team</h2>
   <div class="team">
-    <div class="card rv"><div class="who">Siyu Yang</div><div class="role">Design lead · Graphic Design ’27</div><ul>
-      <li>Usability interviews and synthesis</li><li>Brand, logo and design system</li><li>All Figma screens and interaction states</li><li>Front end, posters and Demo Day slides</li><li>This case study</li></ul></div>
-    <div class="card rv" style="--d:.1s"><div class="who">Vedant Kejariwal</div><div class="role">Co-founder · CEO · Lead developer · Computer Science ’27</div><ul>
-      <li>Product vision and direction, with the team: area first, apartment second</li><li>Backend, API and database, and the AI layer: Claude-written reviews and Ask NestQ, each answer checked</li><li>The living 3D map: five areas, walk mode, live trains, buses and planes</li><li>Integration, merges, releases and the live site</li><li>Logo and brand direction, with Siyu and Dhruv</li></ul></div>
+    <div class="card rv"><div class="who">Siyu Yang</div><div class="role">Co-founder · CEO · Design lead · Graphic Design ’27</div><ul>
+      <li>Usability interviews and synthesis</li><li>Brand, logo and design system</li><li>All Figma screens and interaction states</li><li>Front end, posters and Demo Day slides</li><li>This case study</li><li>Product vision and direction, with the team</li></ul></div>
+    <div class="card rv" style="--d:.1s"><div class="who">Vedant Kejariwal</div><div class="role">Co-founder · Lead developer · Computer Science ’27</div><ul>
+      <li>Product vision and direction, with the team</li><li>Backend, API and database, and the AI layer</li><li>The living 3D map</li><li>Integration, merges, releases and the live site</li><li>Logo and brand direction, with Siyu and Dhruv</li></ul></div>
     <div class="card rv" style="--d:.2s"><div class="who">Dhruv Arora</div><div class="role">Co-founder · Data, research and visualization · Data Science ’27</div><ul>
-      <li>Data research and the Data Sources Plan</li><li>Building database and data pipeline</li><li>Solution interviews, usability kit and survey</li><li>Logo design, with Siyu</li><li>Neighborhood page design drafts, with Siyu</li><li>UI/UX: mockups, site revamp and graphs</li></ul></div>
+      <li>Data research and the Data Sources Plan</li><li>Building database and data pipeline</li><li>Solution interviews, usability kit and survey</li><li>Logo design, with Siyu</li><li>Neighborhood page design drafts, with Siyu</li><li>UI/UX: mockups, site revamp and graphs</li><li>Product vision and direction, with the team</li></ul></div>
   </div>
   <p class="credits rv">Built for BU Spark! XC475, Fall 2026. Thank you to our instructors, mentors and TAs, and to everyone who tested NestQ. Data: City of Boston (Analyze Boston), HUD USER, U.S. Census Bureau, MAPC, MBTA / MassDOT, Bluebikes, National Weather Service, Open-Meteo, MassGIS and © OpenStreetMap contributors. Icons: Microsoft Fluent Emoji (MIT). Screens in this case study come from the team’s Figma file and the product repository; listing photos on the site are street photos, not photos of the units.</p>
 </section>
