@@ -1,0 +1,109 @@
+{
+ "schemaVersion": 1,
+ "what": "Special buildings (landmarks) of the living map: one small file per building with its outline and stacked parts.",
+ "files": {
+  "cds.json": {
+   "what": "Duan Family Center for Computing & Data Sciences (665 Commonwealth Ave, Boston, MA 02215): outline and 10 building parts with bottom and top heights in metres.",
+   "source": "OpenStreetMap, through the OSM API 0.6",
+   "sourceUrl": "https://www.openstreetmap.org/way/277434241",
+   "apiUrls": [
+    "https://api.openstreetmap.org/api/0.6/ways.json?ways=277434241,1323777972,1323777973,1323777974,1323777975,1323777976,1323777977,1323777978,1323777979,1323777980,1323777981",
+    "https://api.openstreetmap.org/api/0.6/nodes.json?nodes=<the ways' nodes>"
+   ],
+   "license": "ODbL 1.0",
+   "licenseText": "© OpenStreetMap contributors. Open Data Commons Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/ (see https://www.openstreetmap.org/copyright). The shape (outline, parts, heights) is OpenStreetMap data; a changed copy must stay under the same licence and credit OpenStreetMap.",
+   "attribution": "© OpenStreetMap contributors",
+   "observedAt": "2024-10-14T06:01:44Z",
+   "observedNote": "the newest edit among the outline and part ways (OpenStreetMap's own timestamps)",
+   "retrievedAt": "2026-12-25T13:56:01.876Z",
+   "osmWays": {
+    "277434241": {
+     "version": 14,
+     "timestamp": "2024-10-14T06:01:44Z"
+    },
+    "1323777972": {
+     "version": 1,
+     "timestamp": "2024-10-14T05:57:50Z"
+    },
+    "1323777973": {
+     "version": 1,
+     "timestamp": "2024-10-14T05:57:50Z"
+    },
+    "1323777974": {
+     "version": 1,
+     "timestamp": "2024-10-14T05:57:50Z"
+    },
+    "1323777975": {
+     "version": 1,
+     "timestamp": "2024-10-14T05:57:50Z"
+    },
+    "1323777976": {
+     "version": 1,
+     "timestamp": "2024-10-14T05:57:50Z"
+    },
+    "1323777977": {
+     "version": 1,
+     "timestamp": "2024-10-14T05:57:50Z"
+    },
+    "1323777978": {
+     "version": 1,
+     "timestamp": "2024-10-14T05:57:50Z"
+    },
+    "1323777979": {
+     "version": 1,
+     "timestamp": "2024-10-14T05:57:50Z"
+    },
+    "1323777980": {
+     "version": 1,
+     "timestamp": "2024-10-14T05:57:50Z"
+    },
+    "1323777981": {
+     "version": 1,
+     "timestamp": "2024-10-14T05:57:50Z"
+    }
+   },
+   "otherSources": [
+    {
+     "name": "Boston University, Duan Family Center for Computing & Data Sciences",
+     "url": "https://www.bu.edu/data-sciences-center/",
+     "readOn": "2026-12-25",
+     "use": "facts and names only, in our own wording; no text, photo or drawing copied"
+    },
+    {
+     "name": "Boston University Campus Planning & Operations, 665 Commonwealth Ave",
+     "url": "https://www.bu.edu/cpo/project/center-for-computing-data-sciences",
+     "readOn": "2026-12-25",
+     "use": "facts and names only, in our own wording; no text, photo or drawing copied"
+    },
+    {
+     "name": "BU Today, Iconic or Ugly? Architects of BU's Data Science Building Explain Their Design (2022-12-06)",
+     "url": "https://www.bu.edu/articles/2022/architects-of-bu-data-science-building-explain-their-design",
+     "readOn": "2026-12-25",
+     "use": "facts and names only, in our own wording; no text, photo or drawing copied"
+    },
+    {
+     "name": "Interior Design, KPMB Architects' Boston University design (2023-07-03)",
+     "url": "https://interiordesign.net/projects/kpmb-architects-boston-university-design/",
+     "readOn": "2026-12-25",
+     "use": "facts and names only, in our own wording; no text, photo or drawing copied"
+    },
+    {
+     "name": "Azure Magazine, Boston University Centre for Computing & Data Sciences (2023-11-14)",
+     "url": "https://www.azuremagazine.com/article/boston-university-centre-computing-data-sciences-kpmb/",
+     "readOn": "2026-12-25",
+     "use": "facts and names only, in our own wording; no text, photo or drawing copied"
+    },
+    {
+     "name": "ArchDaily, Boston University Center for Computing & Data Sciences / KPMB Architects (2024-11-13)",
+     "url": "https://www.archdaily.com/1005192/boston-university-center-for-computing-and-data-sciences-kpmb-architects",
+     "readOn": "2026-12-25",
+     "use": "facts and names only, in our own wording; no text, photo or drawing copied"
+    }
+   ],
+   "bytes": 17137,
+   "sha256": "8ec9f62b5abb604a3e90a3655048d9f5ac7354571a6a9aee11629b8e22bc2d19"
+  }
+ },
+ "generatedBy": "scripts/landmarks/fetch-osm-landmark.mjs",
+ "generatedAt": "2026-12-25T13:56:01.885Z"
+}

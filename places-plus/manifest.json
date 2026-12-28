@@ -1,0 +1,755 @@
+{
+ "builtAt": "2026-12-28T05:46:35.763Z",
+ "what": "Place cards for the new kinds of places (famous places, campus buildings, stations and stops, parks, historic and public buildings, places of worship) and written cards for ordinary shops and food places.",
+ "method": "Each fact and each sentence passed backend/places-check.mjs against exact passages saved from the cited pages (backend/data/places-plus/written/). Wording is published only after a second helper's review. Stored passages are never published.",
+ "sources": [
+  {
+   "name": "Worklist 1-famous",
+   "file": "backend/data/places-plus/worklists/1-famous.json",
+   "rows": 128,
+   "builtAt": "2026-12-25T07:17:38.375Z",
+   "sources": [
+    {
+     "name": "OpenStreetMap (civic) via the Overpass API",
+     "url": "https://overpass.openstreetmap.fr/api/interpreter",
+     "licence": "© OpenStreetMap contributors. Open Data Commons Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright",
+     "retrievedAt": "2026-12-25T06:46:40.167Z",
+     "observedAt": "2026-12-25T06:45:58Z",
+     "sha256": "a5a25a47f16bde3ecefc8f3d397f97736c261d7f9b685744db8935d58c9ce36e"
+    },
+    {
+     "name": "OpenStreetMap (routes) via the Overpass API",
+     "url": "https://overpass.openstreetmap.fr/api/interpreter",
+     "licence": "© OpenStreetMap contributors. Open Data Commons Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright",
+     "retrievedAt": "2026-12-25T06:44:20.955Z",
+     "observedAt": "2026-12-25T06:42:47Z",
+     "sha256": "b79bcdfaf56311e5b113270e8a629e44be6ddc5f37e12700690f2e5b78010b28"
+    },
+    {
+     "name": "OpenStreetMap (buildings) via the Overpass API",
+     "url": "https://overpass.openstreetmap.fr/api/interpreter",
+     "licence": "© OpenStreetMap contributors. Open Data Commons Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright",
+     "retrievedAt": "2026-12-25T06:44:20.756Z",
+     "observedAt": "2026-12-25T06:42:47Z",
+     "sha256": "e0e08e8d1bef5eb1f8d91fb771358b2777b26fd1843b06f1ffa9d2ebdbf553ff"
+    },
+    {
+     "name": "Boston Public Library, Locations (the data the page bpl.org/locations loads)",
+     "url": "https://gateway.bibliocommons.com/v2/libraries/bpl/locations?limit=100",
+     "licence": "not specified",
+     "retrievedAt": "2026-12-25T06:48:34.028Z",
+     "observedAt": null,
+     "sha256": "3d253e9104ff3f69c1e8e091b2652dd4a016042f825ca6c49df8646f233c9eb8"
+    },
+    {
+     "name": "Cambridge Public Library, hours and locations page",
+     "url": "https://www.cambridgema.gov/cpl/hoursandlocations",
+     "licence": "not specified",
+     "retrievedAt": "2026-12-25T06:48:34.495Z",
+     "observedAt": null,
+     "sha256": "fc0a9a908b30a57ee5d7313bcff762030a7ccb7de1a5a47c8870a26f74506aa5"
+    },
+    {
+     "name": "Public Library of Brookline, hours and locations page",
+     "url": "https://www.brooklinelibrary.org/about/hours-locations/",
+     "licence": "not specified",
+     "retrievedAt": "2026-12-25T06:48:34.647Z",
+     "observedAt": null,
+     "sha256": "a1085703ff0da1399d4a517e00dc408e5914d65998d1ce55140f2bc485f0e777"
+    },
+    {
+     "name": "Museum websites: one home-page request each, status only",
+     "url": null,
+     "licence": "not applicable (no content kept)",
+     "retrievedAt": "2026-12-25T07:17:38.360Z",
+     "observedAt": null,
+     "sha256": null
+    }
+   ]
+  },
+  {
+   "name": "Worklist 2-campus",
+   "file": "backend/data/places-plus/worklists/2-campus.json",
+   "rows": 90,
+   "builtAt": "2026-12-25T07:17:38.651Z",
+   "sources": [
+    {
+     "name": "OpenStreetMap (buildings) via the Overpass API",
+     "url": "https://overpass.openstreetmap.fr/api/interpreter",
+     "licence": "© OpenStreetMap contributors. Open Data Commons Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright",
+     "retrievedAt": "2026-12-25T06:44:20.756Z",
+     "observedAt": "2026-12-25T06:42:47Z",
+     "sha256": "e0e08e8d1bef5eb1f8d91fb771358b2777b26fd1843b06f1ffa9d2ebdbf553ff"
+    },
+    {
+     "name": "OpenStreetMap (civic) via the Overpass API",
+     "url": "https://overpass.openstreetmap.fr/api/interpreter",
+     "licence": "© OpenStreetMap contributors. Open Data Commons Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright",
+     "retrievedAt": "2026-12-25T06:46:40.167Z",
+     "observedAt": "2026-12-25T06:45:58Z",
+     "sha256": "a5a25a47f16bde3ecefc8f3d397f97736c261d7f9b685744db8935d58c9ce36e"
+    },
+    {
+     "name": "The region's own campus building data (public/region/i/*.json and campuses.geojson, built by scripts/region/campuses.mjs)",
+     "url": null,
+     "licence": "see public/region/manifest.json",
+     "retrievedAt": "2026-12-25T06:03:10.641Z",
+     "observedAt": null,
+     "sha256": null
+    },
+    {
+     "name": "Boston University, public housing page (hall names only)",
+     "url": "https://www.bu.edu/housing/residences/",
+     "licence": "not specified",
+     "retrievedAt": "2026-12-25T06:55:38.233Z",
+     "observedAt": null,
+     "sha256": "080a0e19e90a61665c609e6fb51eacd0c89985e209ef41f07e3a1d4cc95635cf"
+    },
+    {
+     "name": "Massachusetts College of Art and Design, public housing page (hall names only)",
+     "url": "https://massart.edu/residence-halls",
+     "licence": "not specified",
+     "retrievedAt": "2026-12-25T06:55:38.430Z",
+     "observedAt": null,
+     "sha256": "abc26c969000794f711751cc47bfe2d2f930c52102c9843baec0c9ebd3b73f23"
+    },
+    {
+     "name": "Boston College, public housing page (hall names only)",
+     "url": "https://www.bc.edu/bc-web/offices/studentaffairs/sites/residential-life/living-in-bc-housing/bc-residence-halls.html",
+     "licence": "not specified",
+     "retrievedAt": "2026-12-25T06:55:38.542Z",
+     "observedAt": null,
+     "sha256": "d27c6893dd198a4e19ac555523c41574b65c69dba74516d700529775a9e879ac"
+    },
+    {
+     "name": "University of Massachusetts Boston, public housing page (hall names only)",
+     "url": "https://www.umb.edu/housing/",
+     "licence": "not specified",
+     "retrievedAt": "2026-12-25T06:55:39.110Z",
+     "observedAt": null,
+     "sha256": "63c32410151be4ff6bdd1aef03367079ae1e613f77fb96df8b98fb004e4d2972"
+    },
+    {
+     "name": "Berklee College of Music, public housing page (hall names only)",
+     "url": "https://www.berklee.edu/housing",
+     "licence": "not specified",
+     "retrievedAt": "2026-12-25T06:55:39.490Z",
+     "observedAt": null,
+     "sha256": "8f28ced82915cf666a9ea632b7bd4c2a0c7bbdf9da1ad9ec48de5c614460c7e6"
+    },
+    {
+     "name": "Suffolk University, public housing page (hall names only)",
+     "url": "https://www.suffolk.edu/student-life/housing-dining/residence-halls",
+     "licence": "not specified",
+     "retrievedAt": "2026-12-25T06:55:40.652Z",
+     "observedAt": null,
+     "sha256": "5a3927b247445aba1a6c7bc99a9ae892b342ad2776037a65f460e866c1baf378"
+    }
+   ]
+  },
+  {
+   "name": "Worklist 3-bus-stops",
+   "file": "backend/data/places-plus/worklists/3-bus-stops.json",
+   "rows": 2094,
+   "builtAt": "2026-12-25T07:17:38.859Z",
+   "sources": [
+    {
+     "name": "MBTA v3 API (routes, and the stops of each route)",
+     "url": "https://api-v3.mbta.com/stops",
+     "licence": "MassDOT Developers License Agreement (https://www.mbta.com/developers). Credit line: Data provided by MassDOT/MBTA. No MBTA logos.",
+     "retrievedAt": "2026-12-25T06:54:09.522Z",
+     "observedAt": "the MBTA schedule in effect on 2026-12-25; stops and routes change with service updates",
+     "sha256": "3aa7c235e9cbe159768e602dcb689e4b5c0656e0f75810d939ccb6667b3d2e3c"
+    }
+   ]
+  },
+  {
+   "name": "Worklist 3-stations",
+   "file": "backend/data/places-plus/worklists/3-stations.json",
+   "rows": 110,
+   "builtAt": "2026-12-25T07:17:38.756Z",
+   "sources": [
+    {
+     "name": "MBTA v3 API (routes, and the stops of each route)",
+     "url": "https://api-v3.mbta.com/stops",
+     "licence": "MassDOT Developers License Agreement (https://www.mbta.com/developers). Credit line: Data provided by MassDOT/MBTA. No MBTA logos.",
+     "retrievedAt": "2026-12-25T06:54:09.522Z",
+     "observedAt": "the MBTA schedule in effect on 2026-12-25; stops and routes change with service updates",
+     "sha256": "3aa7c235e9cbe159768e602dcb689e4b5c0656e0f75810d939ccb6667b3d2e3c"
+    }
+   ]
+  },
+  {
+   "name": "Worklist 4-parks",
+   "file": "backend/data/places-plus/worklists/4-parks.json",
+   "rows": 937,
+   "builtAt": "2026-12-25T07:59:43.715Z",
+   "sources": [
+    {
+     "name": "OpenStreetMap (civic) via the Overpass API",
+     "url": "https://overpass.openstreetmap.fr/api/interpreter",
+     "licence": "© OpenStreetMap contributors. Open Data Commons Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright",
+     "retrievedAt": "2026-12-25T06:46:40.167Z",
+     "observedAt": "2026-12-25T06:45:58Z",
+     "sha256": "a5a25a47f16bde3ecefc8f3d397f97736c261d7f9b685744db8935d58c9ce36e"
+    },
+    {
+     "name": "City of Boston Open Space (backend/data/parks.json, manifest row `parks`)",
+     "url": "https://data.boston.gov/dataset/open-space",
+     "licence": "Open Data Commons Public Domain Dedication and License (PDDL)",
+     "retrievedAt": "2026-12-05T09:26:12.558Z",
+     "observedAt": null,
+     "sha256": "cc2a4916159b522b7e21e468b19981b7a093fb134d9b841761b9f0d7057d78d8"
+    },
+    {
+     "name": "City of Cambridge GIS, Open Space layer",
+     "url": "https://raw.githubusercontent.com/cambridgegis/cambridgegis_data/main/Recreation/Open_Space/RECREATION_OpenSpace.geojson",
+     "licence": "PDDL 1.0 (Open Data Commons Public Domain Dedication and License), as the City of Cambridge GIS repository states",
+     "retrievedAt": "2026-12-25T07:01:21.438Z",
+     "observedAt": null,
+     "sha256": "6c99ebf6f62da05f71646cc25dadabd84a89d8e206a0b6a042d656066e8a33b2"
+    }
+   ]
+  },
+  {
+   "name": "Worklist 5-historic",
+   "file": "backend/data/places-plus/worklists/5-historic.json",
+   "rows": 185,
+   "builtAt": "2026-12-28T05:46:20.232Z",
+   "sources": [
+    {
+     "name": "OpenStreetMap (civic) via the Overpass API",
+     "url": "https://overpass.openstreetmap.fr/api/interpreter",
+     "licence": "© OpenStreetMap contributors. Open Data Commons Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright",
+     "retrievedAt": "2026-12-25T06:46:40.167Z",
+     "observedAt": "2026-12-25T06:45:58Z",
+     "sha256": "a5a25a47f16bde3ecefc8f3d397f97736c261d7f9b685744db8935d58c9ce36e"
+    },
+    {
+     "name": "OpenStreetMap (buildings) via the Overpass API",
+     "url": "https://overpass.openstreetmap.fr/api/interpreter",
+     "licence": "© OpenStreetMap contributors. Open Data Commons Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright",
+     "retrievedAt": "2026-12-25T06:44:20.756Z",
+     "observedAt": "2026-12-25T06:42:47Z",
+     "sha256": "e0e08e8d1bef5eb1f8d91fb771358b2777b26fd1843b06f1ffa9d2ebdbf553ff"
+    },
+    {
+     "name": "OpenStreetMap (heritage) via the Overpass API",
+     "url": "https://overpass.openstreetmap.fr/api/interpreter",
+     "licence": "© OpenStreetMap contributors. Open Data Commons Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright",
+     "retrievedAt": "2026-12-25T07:03:52.847Z",
+     "observedAt": "2026-12-25T07:02:21Z",
+     "sha256": "06e20cc84a284ca73974f0648bee0ccce23be5356b35e985bfaa9722650d03a0"
+    },
+    {
+     "name": "Boston Landmarks Commission (BLC) Landmarks, City of Boston open data",
+     "url": "https://data.boston.gov/dataset/92137315-e846-4c75-8c3d-2b7e93e38d03/resource/3660f6e1-4633-4c9f-aa21-1e6939626069/download/boston_landmarks_commission_blc_landmarks.geojson",
+     "licence": "Open Data Commons Public Domain Dedication and License (PDDL)",
+     "retrievedAt": "2026-12-25T07:04:47.533Z",
+     "observedAt": null,
+     "sha256": "7a731e7cfb22b975b584eeceb4796531aaccf7466fb590589825f7b77d0ab9a2"
+    }
+   ]
+  },
+  {
+   "name": "Worklist 6-government",
+   "file": "backend/data/places-plus/worklists/6-government.json",
+   "rows": 294,
+   "builtAt": "2026-12-25T12:54:21.729Z",
+   "sources": [
+    {
+     "name": "OpenStreetMap (civic) via the Overpass API",
+     "url": "https://overpass.openstreetmap.fr/api/interpreter",
+     "licence": "© OpenStreetMap contributors. Open Data Commons Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright",
+     "retrievedAt": "2026-12-25T06:46:40.167Z",
+     "observedAt": "2026-12-25T06:45:58Z",
+     "sha256": "a5a25a47f16bde3ecefc8f3d397f97736c261d7f9b685744db8935d58c9ce36e"
+    },
+    {
+     "name": "City of Boston, Community Centers (open data)",
+     "url": "https://data.boston.gov/dataset/33f63508-d3d0-4cea-a6bf-94c487ad745e/resource/b3b8525f-af13-413a-a766-e70287df4bb3/download/community_centers.geojson",
+     "licence": "Open Data Commons Public Domain Dedication and License (PDDL)",
+     "retrievedAt": "2026-12-25T07:06:32.937Z",
+     "observedAt": null,
+     "sha256": "aefef6e55544cef17d7c438620abb78b9553c18d90345aab37bca04c133308b2"
+    },
+    {
+     "name": "City of Boston, Public Schools (open data)",
+     "url": "https://data.boston.gov/dataset/4df4b9c7-239d-4643-ac21-a22b42c832df/resource/fd47065d-7f9a-4564-8090-aa9166b1b944/download/public_schools.geojson",
+     "licence": "Open Data Commons Public Domain Dedication and License (PDDL)",
+     "retrievedAt": "2026-12-25T07:06:33.366Z",
+     "observedAt": null,
+     "sha256": "83bf573d32084ea3f4005de972dbc1dc139b2d4f2128a739df117027c7ce5734"
+    },
+    {
+     "name": "City of Boston, Boston Police Stations (BPD only) (open data)",
+     "url": "https://data.boston.gov/dataset/8aa8671a-94fb-4bdd-9283-4a25d7d640cc/resource/223512fc-64b1-40ae-83dc-b74cba68f18c/download/boston_police_stations_bpd_only.geojson",
+     "licence": "Open Data Commons Public Domain Dedication and License (PDDL)",
+     "retrievedAt": "2026-12-25T07:06:33.768Z",
+     "observedAt": null,
+     "sha256": "2408062226d934db7f6e5745dd3549f837d49d5d11abf4b44008e475dde1ac0f"
+    },
+    {
+     "name": "City of Boston, Fire Departments (open data)",
+     "url": "https://data.boston.gov/dataset/5c6a038e-5519-40a3-8579-a9da7c516a5d/resource/094347cb-a77e-4e6b-892b-d3a21fe090cb/download/fire_departments.geojson",
+     "licence": "Open Data Commons Public Domain Dedication and License (PDDL)",
+     "retrievedAt": "2026-12-25T07:06:34.108Z",
+     "observedAt": null,
+     "sha256": "ce25ddf2a4207b28ca7ff28a7b5da790be3ed99c18c2794214e8894d3835040e"
+    }
+   ]
+  },
+  {
+   "name": "Worklist 7-worship",
+   "file": "backend/data/places-plus/worklists/7-worship.json",
+   "rows": 301,
+   "builtAt": "2026-12-25T12:54:21.902Z",
+   "sources": [
+    {
+     "name": "OpenStreetMap (civic) via the Overpass API",
+     "url": "https://overpass.openstreetmap.fr/api/interpreter",
+     "licence": "© OpenStreetMap contributors. Open Data Commons Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright",
+     "retrievedAt": "2026-12-25T06:46:40.167Z",
+     "observedAt": "2026-12-25T06:45:58Z",
+     "sha256": "a5a25a47f16bde3ecefc8f3d397f97736c261d7f9b685744db8935d58c9ce36e"
+    }
+   ]
+  },
+  {
+   "name": "Worklist 8-shops",
+   "file": "backend/data/places-plus/worklists/8-shops.json",
+   "rows": 3591,
+   "builtAt": "2026-12-25T13:14:18.962Z",
+   "sources": [
+    {
+     "name": "The site's own place records (public/places/<area>.json), which come from OpenStreetMap via the Overpass API",
+     "url": "public/places/",
+     "licence": "© OpenStreetMap contributors. Open Data Commons Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright",
+     "retrievedAt": "2026-12-25T13:14:18.957Z",
+     "observedAt": "2026-12-25T05:35:27Z",
+     "sha256": "55344ab37bc5e8a8f04f72a8aa719f0173bcbb21f088e3b0fb6f07441af60780"
+    }
+   ]
+  },
+  {
+   "name": "Web pages read by helpers with scripts/places/page.mjs, cited per place",
+   "url": null,
+   "licence": "Each page belongs to its publisher; only facts and our own wording are published, with a link",
+   "pages": 824,
+   "retrievedAt": "2026-12-28T05:46:35.187Z",
+   "observedAt": "each source's `retrieved` day (the day the page was read)"
+  }
+ ],
+ "counts": {
+  "rows": 7730,
+  "cards": 4137,
+  "written": 2840,
+  "withDescription": 579,
+  "withGoodToKnow": 276,
+  "awaitingReview": 0,
+  "knownFactsOnly": 1297,
+  "stops": 2094,
+  "shopsMerged": 175,
+  "byStatus": {
+   "full": 87,
+   "partial": 498,
+   "closed": 3,
+   "known-facts": 2804,
+   "osm-only": 745
+  },
+  "byCategory": {
+   "museum": 53,
+   "park": 588,
+   "famous": 3,
+   "library": 36,
+   "market": 7,
+   "square": 188,
+   "campus_building": 88,
+   "bus_stop": 2094,
+   "t_stop": 92,
+   "station": 18,
+   "beach": 10,
+   "playground": 182,
+   "historic": 184,
+   "government": 150,
+   "school": 144,
+   "worship": 300
+  }
+ },
+ "oneCardPerPlace": {
+  "merged": 2,
+  "leftOut": 0,
+  "orphans": 4
+ },
+ "files": [
+  {
+   "file": "places-plus/allston.json",
+   "sha256": "1a3dac30c7c992752cf5d8a81f8455bc9e2878f4562a87dd770986478149fb1f",
+   "bytes": 35044,
+   "places": 52
+  },
+  {
+   "file": "places-plus/allston.stops.json",
+   "sha256": "831214fef0b990e9208b14f50d55d0f8fb091aca651d0ef108ef08ef5f9edc62",
+   "bytes": 27585,
+   "places": 51
+  },
+  {
+   "file": "places-plus/back-bay.json",
+   "sha256": "de82f6204e3b6ed0f5db00e119fc7e018642284a39bda88e0a70dc4a201663d8",
+   "bytes": 47679,
+   "places": 59
+  },
+  {
+   "file": "places-plus/back-bay.stops.json",
+   "sha256": "ac32e93e20335981a007ebe003300d17d7112d05aa8163859a04349def449406",
+   "bytes": 13302,
+   "places": 24
+  },
+  {
+   "file": "places-plus/bay-village.json",
+   "sha256": "1bafbca4c1af58b56c9b32a8d56209c0b9a2c795f72bf6052ee89427aafd0934",
+   "bytes": 6164,
+   "places": 8
+  },
+  {
+   "file": "places-plus/bay-village.stops.json",
+   "sha256": "451fbb106c6b50e084a23cd637e3728a0cdd373c2bb7b0c05ab281068ca8fccc",
+   "bytes": 1136,
+   "places": 2
+  },
+  {
+   "file": "places-plus/beacon-hill.json",
+   "sha256": "b1628ded468fd38895d38b5bac2e3ec56f787b33916b30b6f3e4cb3bbea1bdb0",
+   "bytes": 36179,
+   "places": 48
+  },
+  {
+   "file": "places-plus/beacon-hill.stops.json",
+   "sha256": "dfc11b057ea45560f242f4559131fa8dff6b66486ac6ba189fc3eeb785e3c82e",
+   "bytes": 2806,
+   "places": 5
+  },
+  {
+   "file": "places-plus/brighton.json",
+   "sha256": "1b9455807ca13bbceef58f120cf6de8a6f8ba2d6ebd804d5428860ee067eb1b1",
+   "bytes": 54338,
+   "places": 75
+  },
+  {
+   "file": "places-plus/brighton.stops.json",
+   "sha256": "961ee66f2051325f78d307d91e95415e4db7be45e97dc04d02454bb157d617cc",
+   "bytes": 47303,
+   "places": 87
+  },
+  {
+   "file": "places-plus/brookline.json",
+   "sha256": "6371b5df81a7979f3195a0542d1d11ebaabe7bfff743d69fc7f2d7adf9672a57",
+   "bytes": 92458,
+   "places": 140
+  },
+  {
+   "file": "places-plus/brookline.stops.json",
+   "sha256": "67a0d97675809a4c90b43b57fab967fbcc4fe57b794e9a608eb64f0d9ecf56ed",
+   "bytes": 55762,
+   "places": 103
+  },
+  {
+   "file": "places-plus/cambridge.json",
+   "sha256": "f65be1e9f64ff7c1bf763ad00ad9837a04ee6199a5023a284a742981536807f9",
+   "bytes": 233616,
+   "places": 344
+  },
+  {
+   "file": "places-plus/cambridge.stops.json",
+   "sha256": "2da386db6d292c977928fac76117b72696d22a66d4b1f5b61b609dd1a67f5578",
+   "bytes": 128727,
+   "places": 236
+  },
+  {
+   "file": "places-plus/charlestown.json",
+   "sha256": "8743fac8bd142e5558ffaeedd2e5aac0cc0e2631fd316af079c14c3a0ddfca1d",
+   "bytes": 51571,
+   "places": 78
+  },
+  {
+   "file": "places-plus/charlestown.stops.json",
+   "sha256": "2280050615320bf92cfed80b37fae0658f6d10ce8b2c80a84df3a99f13571f03",
+   "bytes": 31067,
+   "places": 57
+  },
+  {
+   "file": "places-plus/chinatown.json",
+   "sha256": "287fd7f905d11c74134d94043d62c2144fdbbcd044561faa5120a33794ce0b76",
+   "bytes": 8768,
+   "places": 13
+  },
+  {
+   "file": "places-plus/chinatown.stops.json",
+   "sha256": "1dafb085a1f29b8bb411070d51e5007f329bf21e4bc2f9760c2fae5072eb5d90",
+   "bytes": 2256,
+   "places": 4
+  },
+  {
+   "file": "places-plus/dorchester.json",
+   "sha256": "35002deae0b7b0829cbce1c6b408e39483e475dc2b8b932fff2bd768a89a17f7",
+   "bytes": 132860,
+   "places": 208
+  },
+  {
+   "file": "places-plus/dorchester.stops.json",
+   "sha256": "5ac2f30dc28e7500e9b69da6c88693e7e7e73dd7aa3afed55942f578d0a4e89d",
+   "bytes": 175087,
+   "places": 320
+  },
+  {
+   "file": "places-plus/downtown.json",
+   "sha256": "c4ea6b3d4f3358c6428ef59a58a701be48b87e66bdd306f781a1303752ad87fd",
+   "bytes": 112933,
+   "places": 128
+  },
+  {
+   "file": "places-plus/downtown.stops.json",
+   "sha256": "c18a12cbdd3e65aa1f2fddea01cb0de9d96b8168315a49a68d9c0f4f1e7b2ac2",
+   "bytes": 20410,
+   "places": 37
+  },
+  {
+   "file": "places-plus/east-boston.json",
+   "sha256": "6cf7ebeb697cad8f0bbe25f49baaa5485e6ce5fbd5a532477dd665ef7761da2a",
+   "bytes": 64095,
+   "places": 100
+  },
+  {
+   "file": "places-plus/east-boston.stops.json",
+   "sha256": "d6f11611db715ae58b78b83564cad351caf687f3ce21b5358f609fb4f6268c1a",
+   "bytes": 50407,
+   "places": 91
+  },
+  {
+   "file": "places-plus/fenway.json",
+   "sha256": "965b98949430077e059c68e0ec44adf29d1e238e07c4600cb229eaa976d1a680",
+   "bytes": 55808,
+   "places": 69
+  },
+  {
+   "file": "places-plus/fenway.stops.json",
+   "sha256": "1f66628a6cb5255a64ddf1f975ffcf862e637f8e4aebc38a9e4b1adaf0f500a0",
+   "bytes": 25706,
+   "places": 47
+  },
+  {
+   "file": "places-plus/harbor-islands.json",
+   "sha256": "23927384b98f298da44366a8d4d658f54195ba98e8a709004d04b547d6aa35ea",
+   "bytes": 5088,
+   "places": 5
+  },
+  {
+   "file": "places-plus/harbor-islands.stops.json",
+   "sha256": "b61b778dd20d1b0fc20e01b9897af01467063ab00cd5d5e7d32df04e894e34ae",
+   "bytes": 611,
+   "places": 1
+  },
+  {
+   "file": "places-plus/hyde-park.json",
+   "sha256": "637d9e7d6efe390f506e55a10b14d096b07dece7b9e9dc441978cf9176f384bf",
+   "bytes": 36612,
+   "places": 63
+  },
+  {
+   "file": "places-plus/hyde-park.stops.json",
+   "sha256": "ca85e91821dea30edf675bbdb5d94c3c422b265f2b54810f59b53cc63b9fe065",
+   "bytes": 77609,
+   "places": 143
+  },
+  {
+   "file": "places-plus/jamaica-plain.json",
+   "sha256": "b05c2269fad554c1fa2d8039e5cb03ada0a0e00b393936886be3bea14c23e7be",
+   "bytes": 58293,
+   "places": 100
+  },
+  {
+   "file": "places-plus/jamaica-plain.stops.json",
+   "sha256": "d2574da846aaaaa75cea802138b789ef23e574d174b9a6c0ca9c9e09228c3912",
+   "bytes": 50200,
+   "places": 91
+  },
+  {
+   "file": "places-plus/leather-district.json",
+   "sha256": "3cf565e77b5d4b3e07820e201ac2b4f5293c5e94469d2b26d3e4ebc558b0706a",
+   "bytes": 474,
+   "places": 1
+  },
+  {
+   "file": "places-plus/leather-district.stops.json",
+   "sha256": "2a2dd3291821a3a9d7b22163457cafdfd7b31f38a57a7caaaf5d28196e100661",
+   "bytes": 1163,
+   "places": 2
+  },
+  {
+   "file": "places-plus/longwood.json",
+   "sha256": "990d2ab88ef5de8b2ec6e7c5461b56f75903d6b4d4706992d1b26d6ed26777da",
+   "bytes": 14522,
+   "places": 15
+  },
+  {
+   "file": "places-plus/longwood.stops.json",
+   "sha256": "25db9e7115c1407942e62987377116d075cf886c99b60b49a94f798421333fdb",
+   "bytes": 10190,
+   "places": 18
+  },
+  {
+   "file": "places-plus/mattapan.json",
+   "sha256": "274f4c4e5a69c5735ba508f57764c775cf6e6b6b4553461655d4858d24228a19",
+   "bytes": 31900,
+   "places": 44
+  },
+  {
+   "file": "places-plus/mattapan.stops.json",
+   "sha256": "940729519018d4e8caad1f3c971498f9716e1dd8608b79c84bc5b56524e61f0f",
+   "bytes": 36045,
+   "places": 66
+  },
+  {
+   "file": "places-plus/medford-somerville.json",
+   "sha256": "afca99e323173adeec99879d887020d52b684ee36945184a4963290194052019",
+   "bytes": 8054,
+   "places": 7
+  },
+  {
+   "file": "places-plus/mission-hill.json",
+   "sha256": "1f3af725578b159be8dbbc62344baf6b580281b03fe9a6ef33926023f4324ae0",
+   "bytes": 28994,
+   "places": 36
+  },
+  {
+   "file": "places-plus/mission-hill.stops.json",
+   "sha256": "a0abcc484035f95ac67ee8968453346d6fa50d6f4b1c1f2ca5849109328780dc",
+   "bytes": 13937,
+   "places": 25
+  },
+  {
+   "file": "places-plus/north-end.json",
+   "sha256": "c1dcec55a1009b4f41b7bd328ccf71356c744817b292771fb5effbd2254d1666",
+   "bytes": 20022,
+   "places": 34
+  },
+  {
+   "file": "places-plus/north-end.stops.json",
+   "sha256": "5b5802671fac62e1c80d7e9b1dc2040a7a612d8a5e005dfd6c42c34de06ae261",
+   "bytes": 3285,
+   "places": 6
+  },
+  {
+   "file": "places-plus/roslindale.json",
+   "sha256": "235eeffb53ab5cb08e8a2587505956294dd456dd8ff5ac45c5ac4a9e4599a569",
+   "bytes": 25947,
+   "places": 38
+  },
+  {
+   "file": "places-plus/roslindale.stops.json",
+   "sha256": "bb0efcc4330cc07d089aaf4b1ee40167a013f7258e98263db3e1eae415b04586",
+   "bytes": 64800,
+   "places": 117
+  },
+  {
+   "file": "places-plus/roxbury.json",
+   "sha256": "bafd415d25f86d0224c7578d6b0926969a7f4d08c6b235198ed3136b9411150b",
+   "bytes": 94061,
+   "places": 151
+  },
+  {
+   "file": "places-plus/roxbury.stops.json",
+   "sha256": "ada63b14d3bed3ec81c5b0a54f5167ffb9671b8f07122e272a3534668f52f12d",
+   "bytes": 103094,
+   "places": 187
+  },
+  {
+   "file": "places-plus/south-boston.json",
+   "sha256": "30f870dfa0f2fefddbc90a563c0d2b0c096dcd5ea6076e97fe0476fb60dad28b",
+   "bytes": 42630,
+   "places": 58
+  },
+  {
+   "file": "places-plus/south-boston.stops.json",
+   "sha256": "c2a418f021c2a2d2e9b1caa067756a8dc450749e8682bd438dc0ff0eba25843c",
+   "bytes": 63369,
+   "places": 117
+  },
+  {
+   "file": "places-plus/south-boston-waterfront.json",
+   "sha256": "7f8eb2adc08d37b95d3eb7a6013a86f8dc3a2843766c9cd204520bab68e8a13a",
+   "bytes": 22619,
+   "places": 36
+  },
+  {
+   "file": "places-plus/south-boston-waterfront.stops.json",
+   "sha256": "bf7289ddcb4e7ef3a7810cb104fd9a258d2bdbe7114849a1d9e5de3f517e16da",
+   "bytes": 15401,
+   "places": 27
+  },
+  {
+   "file": "places-plus/south-end.json",
+   "sha256": "ca8ab7d5d5a436c36678fd6e0062269859439b118670d951c28008faa0fd72a1",
+   "bytes": 32109,
+   "places": 59
+  },
+  {
+   "file": "places-plus/south-end.stops.json",
+   "sha256": "12eeca8f4e4afcc63b3690e57823dee8fb8d0c276a2c0c97c0846532eddbaddc",
+   "bytes": 30434,
+   "places": 54
+  },
+  {
+   "file": "places-plus/west-end.json",
+   "sha256": "3cfbcc8f8e8c0df75aca0c9c395a42de12174a7c48e98db7d6027c475fe4e356",
+   "bytes": 20218,
+   "places": 24
+  },
+  {
+   "file": "places-plus/west-end.stops.json",
+   "sha256": "df4f49334f00b483253f7e812356162f7b31d5781e77a40d097ccea76ac22021",
+   "bytes": 2234,
+   "places": 4
+  },
+  {
+   "file": "places-plus/west-roxbury.json",
+   "sha256": "a151871b6e23be730f11fe3e228536e700bd9b3318f24ac9ba7cbe1d0acdaeee",
+   "bytes": 36546,
+   "places": 50
+  },
+  {
+   "file": "places-plus/west-roxbury.stops.json",
+   "sha256": "bc82a05e52a70a64880f3f3366b11fe99e7e3cf89da4f7fa94016cd20984874e",
+   "bytes": 93731,
+   "places": 172
+  },
+  {
+   "file": "places/allston.json",
+   "sha256": "529c584dd65a88ef8eb90d217eadd1dc991206aac557024daf2a88658447faa6",
+   "bytes": 540763,
+   "places": 476,
+   "cardsMerged": 88
+  },
+  {
+   "file": "places/back-bay.json",
+   "sha256": "c8dd7d87b5e685245f5af06fac22b559a0d3153e57db913358a6e194fca26236",
+   "bytes": 739364,
+   "places": 695,
+   "cardsMerged": 78
+  },
+  {
+   "file": "places/brighton.json",
+   "sha256": "009644be6de748d4110f127acc43ea471e8480c99fc62d527542c5dc4f514323",
+   "bytes": 365577,
+   "places": 250,
+   "cardsMerged": 21
+  },
+  {
+   "file": "places-plus/index.json",
+   "sha256": "158fe596627b3bde38ace5b89974c75eab6cffbcfd4883788fe322891accc283",
+   "bytes": 22590,
+   "places": 4137
+  }
+ ]
+}

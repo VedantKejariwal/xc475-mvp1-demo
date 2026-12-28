@@ -16,7 +16,10 @@
           the hosted API Worker (src/data/api.ts), OpenFreeMap vector tiles and glyphs
           (src/components/cityStyle.ts), the National Weather Service and its Open-Meteo fallback
           (src/live/weather.ts), the MBTA V3 API (src/live/mbta.ts) and the bike-share GBFS feed
-          (src/live/bluebikes.ts).
+          (src/live/bluebikes.ts). Job 3: bu.transloc.com, Boston University's own shuttle
+          tracker (src/live/buShuttle.ts): read-only GET requests for routes, live buses and
+          arrival times, asked only with the `buBus` map switch on and the BU campuses in view.
+          No key is sent and nothing from it is stored.
         worker-src / child-src 'self' blob:: the MapLibre worker.
         object-src, frame-src 'none': no plugins and no embedded pages. base-uri and form-action
           'self': an injected <base> or form cannot redirect the page's requests.
@@ -35,7 +38,7 @@
         style-src 'self';
         font-src 'self';
         img-src 'self' data: blob: https://tile.openstreetmap.org;
-        connect-src 'self' https://nestq-api.vedantkejariwal.workers.dev https://nestq-neighborhood-api.snowyoasis13.chatgpt.site https://tiles.openfreemap.org https://api.weather.gov https://api.open-meteo.com https://api-v3.mbta.com https://gbfs.lyft.com;
+        connect-src 'self' https://nestq-api.vedantkejariwal.workers.dev https://nestq-neighborhood-api.snowyoasis13.chatgpt.site https://tiles.openfreemap.org https://api.weather.gov https://api.open-meteo.com https://api-v3.mbta.com https://gbfs.lyft.com https://bu.transloc.com;
         worker-src 'self' blob:;
         child-src 'self' blob:;
         object-src 'none';
@@ -53,9 +56,18 @@
     -->
     <meta name="referrer" content="strict-origin" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!--
+      Syntax: the page description search results and link previews show. The canonical link, the
+        sharing (Open Graph / Twitter) tags and the WebSite + Organization JSON-LD are added just
+        before the end of the head at build time, and plain HTML for readers without JavaScript is placed
+        inside <div id="root">, both by the nestq-site plugin.
+      Logic: says what the site offers today: asking rents seen in September 2026, public building
+        records, transit and the living map. Keep it the same as `homeDescription` in content/site.mjs.
+      Connection: scripts/site/home.mjs (injectHome) via vite.config.ts; content/site.mjs.
+    -->
     <meta
       name="description"
-      content="NestQ — Where is your nest? A Boston student housing demo with sample homes, dated public evidence and comparisons."
+      content="Choose a Boston neighborhood before an apartment. Asking rents seen in September 2026, public building records, transit and a living map of the city."
     />
     <!--
       Syntax: / is replaced by Vite with the site base at build time.
@@ -63,14 +75,56 @@
       Connection: public/brand/nestq-app-icon.svg; allowed by img-src 'self' in the CSP above.
     -->
     <link rel="icon" type="image/svg+xml" href="/brand/nestq-app-icon.svg" />
-    <title>NestQ — Where is your nest?</title>
-    <script type="module" crossorigin src="/assets/index-DE1VHUEb.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/jsx-runtime-SuF8dMxa.js">
-    <link rel="modulepreload" crossorigin href="/assets/StatusLabel-0Z8Z_5h6.js">
+    <title>NestQ: choose a Boston neighborhood before an apartment</title>
+    <!--
+      Syntax: a stylesheet link inside <noscript>. A browser reads it only when scripting is off.
+      Logic (job 4): shows the plain HTML inside #root at once to a reader without JavaScript.
+        A visitor whose JavaScript runs never loads this file and never sees that block, unless
+        the app has still not started after 8 s (src/styles/static-home.css).
+      Connection: public/site/noscript.css; scripts/site/home.mjs writes the block; allowed by
+        style-src 'self' in the policy above; tests/site-pages.spec.ts.
+    -->
+    <noscript><link rel="stylesheet" href="/site/noscript.css" /></noscript>
+    <script type="module" crossorigin src="/assets/index-B8blr4cK.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/jsx-runtime-BVQXJMCF.js">
+    <link rel="modulepreload" crossorigin href="/assets/landlordLab-DDf3WbYT.js">
+    <link rel="modulepreload" crossorigin href="/assets/StatusLabel-gvxzDLhg.js">
     <link rel="modulepreload" crossorigin href="/assets/safe-Dfobf_9g.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-a6WxRAmu.css">
+    <link rel="modulepreload" crossorigin href="/assets/nextFlags-DHW3b7eY.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-DHkMrmAV.css">
+      <link rel="canonical" href="https://nestq.org/">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="NestQ">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="NestQ: choose a Boston neighborhood before an apartment">
+    <meta property="og:description" content="Choose a Boston neighborhood before an apartment. Asking rents seen in September 2026, public building records, transit and a living map of the city.">
+    <meta property="og:url" content="https://nestq.org/">
+    <meta property="og:image" content="https://nestq.org/brand/nestq-share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="NestQ: choose a Boston neighborhood before an apartment">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="NestQ: choose a Boston neighborhood before an apartment">
+    <meta name="twitter:description" content="Choose a Boston neighborhood before an apartment. Asking rents seen in September 2026, public building records, transit and a living map of the city.">
+    <meta name="twitter:image" content="https://nestq.org/brand/nestq-share.jpg">
+    <meta name="twitter:image:alt" content="NestQ: choose a Boston neighborhood before an apartment">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://nestq.org/#organization","name":"NestQ","url":"https://nestq.org/","logo":{"@type":"ImageObject","url":"https://nestq.org/brand/nestq-app-icon.svg"},"description":"NestQ helps someone new to Boston choose a neighborhood before an apartment, using dated asking rents, public building records and a living map.","founder":[{"@type":"Person","name":"Siyu Yang"},{"@type":"Person","name":"Vedant Kejariwal"},{"@type":"Person","name":"Dhruv Arora"}]},{"@type":"WebSite","@id":"https://nestq.org/#website","name":"NestQ","url":"https://nestq.org/","description":"NestQ helps someone new to Boston choose a neighborhood before an apartment, using dated asking rents, public building records and a living map.","inLanguage":"en","publisher":{"@id":"https://nestq.org/#organization"}}]}</script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><div id="nq-static" role="main">
+<p class="nq-static-brand"><img src="/brand/nestq-mark-nav.svg" alt="" width="25" height="28"> NestQ</p>
+<h1>Know the neighborhood before you sign the lease.</h1>
+<p class="nq-static-lead">NestQ helps someone new to Boston choose a neighborhood before an apartment, using dated asking rents, public building records and a living map.</p>
+<p>Rents are asking rents seen in listings in September 2026. Today&#39;s availability is unknown. Building records come from the City of Boston and are a dated snapshot. General information, not legal advice.</p>
+<h2>The five neighborhoods covered in depth</h2>
+<ul class="nq-static-areas"><li><a href="/neighborhoods/allston/">Allston</a></li><li><a href="/neighborhoods/brighton/">Brighton</a></li><li><a href="/neighborhoods/fenway/">Fenway</a></li><li><a href="/neighborhoods/back-bay/">Back Bay</a></li><li><a href="/neighborhoods/mission-hill/">Mission Hill</a></li></ul>
+<h2>Guides you can read without JavaScript</h2>
+<div class="nq-static-cols"><section><h3>Neighborhoods</h3><ul><li><a href="/neighborhoods/">All Boston neighborhoods</a></li><li><a href="/neighborhoods/allston/">Allston</a></li><li><a href="/neighborhoods/brighton/">Brighton</a></li><li><a href="/neighborhoods/fenway/">Fenway</a></li><li><a href="/neighborhoods/back-bay/">Back Bay</a></li><li><a href="/neighborhoods/mission-hill/">Mission Hill</a></li></ul></section><section><h3>Compare and schools</h3><ul><li><a href="/compare/allston-vs-brighton/">Allston vs Brighton</a></li><li><a href="/compare/fenway-vs-mission-hill/">Fenway vs Mission Hill</a></li><li><a href="/compare/back-bay-vs-fenway/">Back Bay vs Fenway</a></li><li><a href="/near/">Renting near Boston&#39;s colleges</a></li><li><a href="/near/boston-university/">Near Boston University</a></li><li><a href="/near/northeastern-university/">Near Northeastern University</a></li></ul></section><section><h3>Renting in Boston</h3><ul><li><a href="/renting/">How renting in Boston works</a></li><li><a href="/renting/september-1/">September 1</a></li><li><a href="/renting/broker-fees/">Broker fees</a></li><li><a href="/renting/security-deposits/">Security deposits</a></li><li><a href="/renting/heat-and-utilities/">Heat and utilities</a></li><li><a href="/renting/apartment-tour-questions/">Apartment tour questions</a></li><li><a href="/renting/check-a-building/">Check a building</a></li></ul></section><section><h3>NestQ</h3><ul><li><a href="/guides/">All guides</a></li><li><a href="/boston-rent-prices/">What Boston apartments ask</a></li><li><a href="/boston-place-names/">Boston place names</a></li><li><a href="/how-the-living-map-works/">How the living map works</a></li><li><a href="/about/">About NestQ</a></li><li><a href="/case-study/">Case study</a></li></ul></section></div>
+<h2>The app</h2>
+<p>The living map, the homes and the neighborhood comparison are a web app and need JavaScript turned on.</p>
+<ul class="nq-static-areas"><li><a href="/#map">Open the living map</a></li><li><a href="/#neighborhoods">Compare neighborhoods</a></li><li><a href="/#explore">Look through homes</a></li></ul>
+<p class="nq-static-team">Made by Siyu Yang, Vedant Kejariwal and Dhruv Arora.</p>
+</div></div>
   </body>
 </html>

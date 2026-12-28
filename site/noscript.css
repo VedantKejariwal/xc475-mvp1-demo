@@ -1,0 +1,20 @@
+/*
+  @summary Shows the home page's plain HTML at once to a reader whose browser runs no JavaScript.
+  Syntax: one rule. `html body #nq-static` is more specific than the `#nq-static` rule in the app's
+    stylesheet (src/styles/static-home.css), so it wins whichever file loads first. The file is
+    linked from index.html inside <noscript>, and a browser reads what is inside <noscript> only
+    when scripting is off, so a visitor whose JavaScript runs never downloads or applies it.
+  Logic (job 4): the plain HTML inside #root is for readers and crawlers without JavaScript. It
+    used to appear for everyone after 1.5 s, which on a slow phone connection was BEFORE the app
+    had started: such a visitor saw the plain page flash and then be replaced. Now a reader without
+    JavaScript gets it at once (no wait at all), and a visitor with JavaScript sees it only if the
+    app has still not started after 8 s (static-home.css), as a fallback instead of a blank page.
+  Connection: index.html (<noscript><link>), src/styles/static-home.css, scripts/site/home.mjs
+    (the block itself); tests/site-pages.spec.ts checks both kinds of visitor. Allowed by the CSP's
+    style-src 'self'. Served from /site/ beside the text pages' own stylesheet.
+*/
+html body #nq-static {
+  visibility: visible;
+  opacity: 1;
+  animation: none;
+}

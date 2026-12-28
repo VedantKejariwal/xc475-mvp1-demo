@@ -1,0 +1,953 @@
+{
+ "schemaVersion": 1,
+ "id": "cds",
+ "name": {
+  "full": "Duan Family Center for Computing & Data Sciences",
+  "short": "CDS",
+  "former": "Center for Computing & Data Sciences",
+  "nicknames": [
+   "the Jenga building",
+   "the Stack of Books building"
+  ],
+  "source": "bu.edu/data-sciences-center, the name since December 2024"
+ },
+ "address": "665 Commonwealth Ave, Boston, MA 02215",
+ "owner": "Boston University",
+ "campus": "bu",
+ "center": [
+  -71.1029017,
+  42.3500255
+ ],
+ "bbox": [
+  -71.103446,
+  42.3497727,
+  -71.1023574,
+  42.3502782
+ ],
+ "heightM": 93,
+ "heightSource": "OpenStreetMap height tags of the building parts",
+ "facts": {
+  "opened": "2022-12-08",
+  "openedNote": "2022-12-08 is the day of BU's opening celebration; BU Today (2022-12-06) wrote that the building would officially open in January 2023; BU Campus Planning & Operations says 'Opened in 2022'. The card shows the year only.",
+  "architect": "KPMB Architects",
+  "storeys": 19,
+  "storeysNote": "17 occupied floors above grade plus two levels of mechanical equipment (BU Campus Planning & Operations)",
+  "heightFt": 305,
+  "podiumStoreys": 5,
+  "blockShiftFt": 23,
+  "blockShiftNote": "every two or three floors the square volumes shift 23 feet clockwise round the core (Interior Design, 2023)",
+  "terraces": "eight (Interior Design, 2023); seven rooftop terraces (Azure, 2023): the two pages differ",
+  "louvres": "reddish-brown diagonal aluminum louvers and upright fins of mirrored sawtooth glass, alternating between volumes (Interior Design, 2023)",
+  "eventSpace": "an event space on the 17th floor (Azure, 2023)"
+ },
+ "outline": {
+  "osmWay": 277434241,
+  "version": 14,
+  "timestamp": "2024-10-14T06:01:44Z",
+  "tags": {
+   "access": "yes",
+   "addr:housenumber": "665",
+   "addr:street": "Commonwealth Avenue",
+   "building": "university",
+   "building:levels": "19",
+   "contact:website": "https://www.bu.edu/data-sciences-center/",
+   "fee": "yes",
+   "layer": "1",
+   "name": "Center for Computing & Data Sciences Building",
+   "roof:levels": "0"
+  },
+  "ring": [
+   [
+    -71.1033635,
+    42.3502782
+   ],
+   [
+    -71.1032801,
+    42.3502685
+   ],
+   [
+    -71.102936,
+    42.3502277
+   ],
+   [
+    -71.1028432,
+    42.3502167
+   ],
+   [
+    -71.1028563,
+    42.3501567
+   ],
+   [
+    -71.1028836,
+    42.3500323
+   ],
+   [
+    -71.1027243,
+    42.3500135
+   ],
+   [
+    -71.1024435,
+    42.3499802
+   ],
+   [
+    -71.1023574,
+    42.3499699
+   ],
+   [
+    -71.1024002,
+    42.3497727
+   ],
+   [
+    -71.1024822,
+    42.3497824
+   ],
+   [
+    -71.1029262,
+    42.3498351
+   ],
+   [
+    -71.103018,
+    42.3498459
+   ],
+   [
+    -71.1031055,
+    42.3498563
+   ],
+   [
+    -71.103363,
+    42.3498869
+   ],
+   [
+    -71.103446,
+    42.3498967
+   ],
+   [
+    -71.1034313,
+    42.3499644
+   ],
+   [
+    -71.1033762,
+    42.3502182
+   ],
+   [
+    -71.1033635,
+    42.3502782
+   ]
+  ]
+ },
+ "parts": [
+  {
+   "osmWay": 1323777973,
+   "version": 1,
+   "timestamp": "2024-10-14T05:57:50Z",
+   "role": "podium",
+   "minHeight": 0,
+   "height": 4.5,
+   "levels": 1,
+   "minLevel": null,
+   "roofMaterial": null,
+   "tags": {
+    "building:levels": "1",
+    "building:material": "glass",
+    "building:part": "yes",
+    "height": "4.5"
+   },
+   "ring": [
+    [
+     -71.1029195,
+     42.3500366
+    ],
+    [
+     -71.1028836,
+     42.3500323
+    ],
+    [
+     -71.1027243,
+     42.3500135
+    ],
+    [
+     -71.1024435,
+     42.3499802
+    ],
+    [
+     -71.102451,
+     42.3499461
+    ],
+    [
+     -71.1023964,
+     42.3499387
+    ],
+    [
+     -71.1023874,
+     42.3499296
+    ],
+    [
+     -71.1024099,
+     42.3498256
+    ],
+    [
+     -71.102423,
+     42.3498193
+    ],
+    [
+     -71.1024727,
+     42.3498257
+    ],
+    [
+     -71.1024822,
+     42.3497824
+    ],
+    [
+     -71.1031055,
+     42.3498563
+    ],
+    [
+     -71.1030953,
+     42.3499027
+    ],
+    [
+     -71.1033614,
+     42.3499346
+    ],
+    [
+     -71.1033709,
+     42.3499438
+    ],
+    [
+     -71.1033266,
+     42.3501511
+    ],
+    [
+     -71.1033104,
+     42.3501611
+    ],
+    [
+     -71.1032291,
+     42.3501513
+    ],
+    [
+     -71.1032185,
+     42.3501995
+    ],
+    [
+     -71.102949,
+     42.3501676
+    ],
+    [
+     -71.1028926,
+     42.3501609
+    ],
+    [
+     -71.1029195,
+     42.3500366
+    ]
+   ]
+  },
+  {
+   "osmWay": 1323777974,
+   "version": 1,
+   "timestamp": "2024-10-14T05:57:50Z",
+   "role": "podium",
+   "minHeight": 4.5,
+   "height": 21.2,
+   "levels": 4,
+   "minLevel": 1,
+   "roofMaterial": "grass",
+   "tags": {
+    "building:levels": "4",
+    "building:material": "glass",
+    "building:min_level": "1",
+    "building:part": "yes",
+    "height": "21.2",
+    "min_height": "4.5",
+    "roof:material": "grass"
+   },
+   "ring": [
+    [
+     -71.1033762,
+     42.3502182
+    ],
+    [
+     -71.1032932,
+     42.3502084
+    ],
+    [
+     -71.1032185,
+     42.3501995
+    ],
+    [
+     -71.102949,
+     42.3501676
+    ],
+    [
+     -71.1028926,
+     42.3501609
+    ],
+    [
+     -71.1029195,
+     42.3500366
+    ],
+    [
+     -71.1028836,
+     42.3500323
+    ],
+    [
+     -71.1027243,
+     42.3500135
+    ],
+    [
+     -71.1024435,
+     42.3499802
+    ],
+    [
+     -71.1023574,
+     42.3499699
+    ],
+    [
+     -71.1024002,
+     42.3497727
+    ],
+    [
+     -71.1024822,
+     42.3497824
+    ],
+    [
+     -71.1029262,
+     42.3498351
+    ],
+    [
+     -71.103018,
+     42.3498459
+    ],
+    [
+     -71.1031055,
+     42.3498563
+    ],
+    [
+     -71.103363,
+     42.3498869
+    ],
+    [
+     -71.103446,
+     42.3498967
+    ],
+    [
+     -71.1034313,
+     42.3499644
+    ],
+    [
+     -71.1033762,
+     42.3502182
+    ]
+   ]
+  },
+  {
+   "osmWay": 1323777975,
+   "version": 1,
+   "timestamp": "2024-10-14T05:57:50Z",
+   "role": "podium",
+   "minHeight": 21.2,
+   "height": 26,
+   "levels": 5,
+   "minLevel": 4,
+   "roofMaterial": "grass",
+   "tags": {
+    "building:levels": "5",
+    "building:material": "glass",
+    "building:min_level": "4",
+    "building:part": "yes",
+    "height": "26.0",
+    "min_height": "21.2",
+    "roof:material": "grass"
+   },
+   "ring": [
+    [
+     -71.1028836,
+     42.3500323
+    ],
+    [
+     -71.1027243,
+     42.3500135
+    ],
+    [
+     -71.1027269,
+     42.3500022
+    ],
+    [
+     -71.102436,
+     42.3499657
+    ],
+    [
+     -71.102422,
+     42.3499533
+    ],
+    [
+     -71.1024421,
+     42.3498572
+    ],
+    [
+     -71.1024592,
+     42.3498467
+    ],
+    [
+     -71.1028118,
+     42.3498884
+    ],
+    [
+     -71.1028263,
+     42.3499004
+    ],
+    [
+     -71.1028203,
+     42.3499268
+    ],
+    [
+     -71.102904,
+     42.3499374
+    ],
+    [
+     -71.1029959,
+     42.349949
+    ],
+    [
+     -71.1029759,
+     42.3500421
+    ],
+    [
+     -71.1029195,
+     42.3500366
+    ],
+    [
+     -71.1028836,
+     42.3500323
+    ]
+   ]
+  },
+  {
+   "osmWay": 1323777976,
+   "version": 1,
+   "timestamp": "2024-10-14T05:57:50Z",
+   "role": "tower",
+   "minHeight": 21.2,
+   "height": 30.1,
+   "levels": 6,
+   "minLevel": 4,
+   "roofMaterial": "grass",
+   "tags": {
+    "building:levels": "6",
+    "building:material": "glass",
+    "building:min_level": "4",
+    "building:part": "yes",
+    "height": "30.1",
+    "min_height": "21.2",
+    "roof:material": "grass"
+   },
+   "ring": [
+    [
+     -71.102936,
+     42.3502277
+    ],
+    [
+     -71.1032801,
+     42.3502685
+    ],
+    [
+     -71.1033635,
+     42.3502782
+    ],
+    [
+     -71.1033762,
+     42.3502182
+    ],
+    [
+     -71.1034313,
+     42.3499644
+    ],
+    [
+     -71.1033483,
+     42.3499547
+    ],
+    [
+     -71.1030034,
+     42.3499137
+    ],
+    [
+     -71.1029959,
+     42.349949
+    ],
+    [
+     -71.1029759,
+     42.3500421
+    ],
+    [
+     -71.102949,
+     42.3501676
+    ],
+    [
+     -71.102936,
+     42.3502277
+    ]
+   ]
+  },
+  {
+   "osmWay": 1323777977,
+   "version": 1,
+   "timestamp": "2024-10-14T05:57:50Z",
+   "role": "tower",
+   "minHeight": 30.1,
+   "height": 43.7,
+   "levels": 9,
+   "minLevel": 6,
+   "roofMaterial": "grass",
+   "tags": {
+    "building:levels": "9",
+    "building:material": "glass",
+    "building:min_level": "6",
+    "building:part": "yes",
+    "height": "43.7",
+    "min_height": "30.1",
+    "roof:material": "grass"
+   },
+   "ring": [
+    [
+     -71.1028432,
+     42.3502167
+    ],
+    [
+     -71.102936,
+     42.3502277
+    ],
+    [
+     -71.1032801,
+     42.3502685
+    ],
+    [
+     -71.1032932,
+     42.3502084
+    ],
+    [
+     -71.1033483,
+     42.3499547
+    ],
+    [
+     -71.1030034,
+     42.3499137
+    ],
+    [
+     -71.1029115,
+     42.3499028
+    ],
+    [
+     -71.102904,
+     42.3499374
+    ],
+    [
+     -71.1028836,
+     42.3500323
+    ],
+    [
+     -71.1028563,
+     42.3501567
+    ],
+    [
+     -71.1028432,
+     42.3502167
+    ]
+   ]
+  },
+  {
+   "osmWay": 1323777978,
+   "version": 1,
+   "timestamp": "2024-10-14T05:57:50Z",
+   "role": "tower",
+   "minHeight": 43.7,
+   "height": 52.6,
+   "levels": 11,
+   "minLevel": 9,
+   "roofMaterial": "grass",
+   "tags": {
+    "building:levels": "11",
+    "building:material": "glass",
+    "building:min_level": "9",
+    "building:part": "yes",
+    "height": "52.6",
+    "min_height": "43.7",
+    "roof:material": "grass"
+   },
+   "ring": [
+    [
+     -71.102949,
+     42.3501676
+    ],
+    [
+     -71.1032185,
+     42.3501995
+    ],
+    [
+     -71.1032932,
+     42.3502084
+    ],
+    [
+     -71.1033483,
+     42.3499547
+    ],
+    [
+     -71.103363,
+     42.3498869
+    ],
+    [
+     -71.1031055,
+     42.3498563
+    ],
+    [
+     -71.103018,
+     42.3498459
+    ],
+    [
+     -71.1029262,
+     42.3498351
+    ],
+    [
+     -71.1029115,
+     42.3499028
+    ],
+    [
+     -71.102904,
+     42.3499374
+    ],
+    [
+     -71.1028836,
+     42.3500323
+    ],
+    [
+     -71.1028563,
+     42.3501567
+    ],
+    [
+     -71.1028926,
+     42.3501609
+    ],
+    [
+     -71.102949,
+     42.3501676
+    ]
+   ]
+  },
+  {
+   "osmWay": 1323777979,
+   "version": 1,
+   "timestamp": "2024-10-14T05:57:50Z",
+   "role": "tower",
+   "minHeight": 52.6,
+   "height": 65.9,
+   "levels": 14,
+   "minLevel": 11,
+   "roofMaterial": "grass",
+   "tags": {
+    "building:levels": "14",
+    "building:material": "glass",
+    "building:min_level": "11",
+    "building:part": "yes",
+    "height": "65.9",
+    "min_height": "52.6",
+    "roof:material": "grass"
+   },
+   "ring": [
+    [
+     -71.103446,
+     42.3498967
+    ],
+    [
+     -71.103363,
+     42.3498869
+    ],
+    [
+     -71.1031055,
+     42.3498563
+    ],
+    [
+     -71.103018,
+     42.3498459
+    ],
+    [
+     -71.1030034,
+     42.3499137
+    ],
+    [
+     -71.1029959,
+     42.349949
+    ],
+    [
+     -71.1029759,
+     42.3500421
+    ],
+    [
+     -71.102949,
+     42.3501676
+    ],
+    [
+     -71.1032185,
+     42.3501995
+    ],
+    [
+     -71.1032932,
+     42.3502084
+    ],
+    [
+     -71.1033762,
+     42.3502182
+    ],
+    [
+     -71.1034313,
+     42.3499644
+    ],
+    [
+     -71.103446,
+     42.3498967
+    ]
+   ]
+  },
+  {
+   "osmWay": 1323777980,
+   "version": 1,
+   "timestamp": "2024-10-14T05:57:50Z",
+   "role": "tower",
+   "minHeight": 65.9,
+   "height": 74.7,
+   "levels": 16,
+   "minLevel": 14,
+   "roofMaterial": "grass",
+   "tags": {
+    "building:levels": "16",
+    "building:material": "glass",
+    "building:min_level": "14",
+    "building:part": "yes",
+    "height": "74.7",
+    "min_height": "65.9",
+    "roof:material": "grass"
+   },
+   "ring": [
+    [
+     -71.1033635,
+     42.3502782
+    ],
+    [
+     -71.1033762,
+     42.3502182
+    ],
+    [
+     -71.1034313,
+     42.3499644
+    ],
+    [
+     -71.1033483,
+     42.3499547
+    ],
+    [
+     -71.1030034,
+     42.3499137
+    ],
+    [
+     -71.1029959,
+     42.349949
+    ],
+    [
+     -71.1029759,
+     42.3500421
+    ],
+    [
+     -71.102949,
+     42.3501676
+    ],
+    [
+     -71.102936,
+     42.3502277
+    ],
+    [
+     -71.1032801,
+     42.3502685
+    ],
+    [
+     -71.1033635,
+     42.3502782
+    ]
+   ]
+  },
+  {
+   "osmWay": 1323777981,
+   "version": 1,
+   "timestamp": "2024-10-14T05:57:50Z",
+   "role": "top",
+   "minHeight": 74.7,
+   "height": 88.1,
+   "levels": 19,
+   "minLevel": 16,
+   "roofMaterial": null,
+   "tags": {
+    "building:levels": "19",
+    "building:material": "glass",
+    "building:min_level": "16",
+    "building:part": "yes",
+    "height": "88.1",
+    "min_height": "74.7",
+    "roof:colour": "white"
+   },
+   "ring": [
+    [
+     -71.1032801,
+     42.3502685
+    ],
+    [
+     -71.1032932,
+     42.3502084
+    ],
+    [
+     -71.1033483,
+     42.3499547
+    ],
+    [
+     -71.1030034,
+     42.3499137
+    ],
+    [
+     -71.1029115,
+     42.3499028
+    ],
+    [
+     -71.102904,
+     42.3499374
+    ],
+    [
+     -71.1028836,
+     42.3500323
+    ],
+    [
+     -71.1028563,
+     42.3501567
+    ],
+    [
+     -71.1028432,
+     42.3502167
+    ],
+    [
+     -71.102936,
+     42.3502277
+    ],
+    [
+     -71.1032801,
+     42.3502685
+    ]
+   ]
+  },
+  {
+   "osmWay": 1323777972,
+   "version": 1,
+   "timestamp": "2024-10-14T05:57:50Z",
+   "role": "cap",
+   "minHeight": 88.1,
+   "height": 93,
+   "levels": 20,
+   "minLevel": 19,
+   "roofMaterial": null,
+   "tags": {
+    "building:colour": "white",
+    "building:levels": "20",
+    "building:min_level": "19",
+    "building:part": "yes",
+    "height": "93.0",
+    "min_height": "88.1",
+    "roof:colour": "white"
+   },
+   "ring": [
+    [
+     -71.1031541,
+     42.350132
+    ],
+    [
+     -71.103186,
+     42.3499865
+    ],
+    [
+     -71.1030604,
+     42.3499714
+    ],
+    [
+     -71.1030285,
+     42.350117
+    ],
+    [
+     -71.1031541,
+     42.350132
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors (the outline and the ten building parts with their heights)",
+   "url": "https://www.openstreetmap.org/way/277434241",
+   "licence": "ODbL 1.0",
+   "readOn": "2026-12-25"
+  },
+  {
+   "name": "Boston University, Duan Family Center for Computing & Data Sciences",
+   "url": "https://www.bu.edu/data-sciences-center/",
+   "licence": "not specified (facts only, our own wording)",
+   "readOn": "2026-12-25"
+  },
+  {
+   "name": "Boston University Campus Planning & Operations, 665 Commonwealth Ave",
+   "url": "https://www.bu.edu/cpo/project/center-for-computing-data-sciences",
+   "licence": "not specified (facts only, our own wording)",
+   "readOn": "2026-12-25"
+  },
+  {
+   "name": "BU Today, Iconic or Ugly? Architects of BU's Data Science Building Explain Their Design (2022-12-06)",
+   "url": "https://www.bu.edu/articles/2022/architects-of-bu-data-science-building-explain-their-design",
+   "licence": "not specified (facts only, our own wording)",
+   "readOn": "2026-12-25"
+  },
+  {
+   "name": "Interior Design, KPMB Architects' Boston University design (2023-07-03)",
+   "url": "https://interiordesign.net/projects/kpmb-architects-boston-university-design/",
+   "licence": "not specified (facts only, our own wording)",
+   "readOn": "2026-12-25"
+  },
+  {
+   "name": "Azure Magazine, Boston University Centre for Computing & Data Sciences (2023-11-14)",
+   "url": "https://www.azuremagazine.com/article/boston-university-centre-computing-data-sciences-kpmb/",
+   "licence": "not specified (facts only, our own wording)",
+   "readOn": "2026-12-25"
+  },
+  {
+   "name": "ArchDaily, Boston University Center for Computing & Data Sciences / KPMB Architects (2024-11-13)",
+   "url": "https://www.archdaily.com/1005192/boston-university-center-for-computing-and-data-sciences-kpmb-architects",
+   "licence": "not specified (facts only, our own wording)",
+   "readOn": "2026-12-25"
+  }
+ ],
+ "sourcesNotRead": [
+  {
+   "name": "Dezeen, KPMB stacked tower in Boston (2022-12-13)",
+   "url": "https://www.dezeen.com/2022/12/13/kpmb-boston-university-cantilevered-science-center/",
+   "why": "the page refused automated reading (HTTP 403); only a search summary was seen (diagonal louvres on a triple-glazed curtain wall), so nothing is taken from it"
+  },
+  {
+   "name": "STRUCTURE magazine, Center for Computing & Data Sciences Building",
+   "url": "https://structuremag.org/?p=19458",
+   "why": "the page showed a browser check instead of the article; nothing is taken from it"
+  }
+ ],
+ "estimated": [
+  "Every colour of the drawing (louvre red-brown, glass blue, metal grey, terrace green): chosen by eye to match the published descriptions; no colour was measured.",
+  "Which walls carry diagonal louvres and which carry upright fins: the published text says they alternate between volumes; the drawing alternates them block by block, not wall by wall as built.",
+  "The louvre angle (about 45 degrees) and spacing in the drawing.",
+  "The 17th-floor band of clear glass with posts at the foot of the top block (74.7 m to about 79 m): its height and look are estimated; the published text gives only 'an event space on the 17th floor'.",
+  "The planted look of the stepped roofs: OpenStreetMap tags those roofs roof:material=grass; how much of each terrace is planted is not known.",
+  "The roles podium / tower / top / cap given to the parts: our reading of the heights.",
+  "The share of windows lit at night (45%): the map's own rule for every building, not an observation."
+ ],
+ "credit": "Shape © OpenStreetMap contributors (ODbL 1.0)",
+ "observedAt": "2024-10-14T06:01:44Z",
+ "retrievedAt": "2026-12-25T13:56:01.876Z"
+}

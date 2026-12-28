@@ -1,0 +1,115 @@
+# NestQ
+
+> NestQ helps someone new to Boston choose a neighborhood before an apartment, using dated asking rents, public building records and a living map.
+
+Rents are asking rents seen in listings in September 2026. Today's availability is unknown. Building records come from the City of Boston and are a dated snapshot. General information, not legal advice.
+
+The guides below are plain HTML pages that need no JavaScript. The living map, the listings and the neighborhood comparison are a web app at the home page and need JavaScript.
+
+## Neighborhood guides
+
+- [Boston neighborhoods, compared](https://nestq.org/neighborhoods/): Every Boston neighborhood in one table: median asking rent in September 2026, listings counted, buildings with a City record and T stations. Five full guides.
+- [Renting in Allston](https://nestq.org/neighborhoods/allston/): Allston asked the lowest rents of the five Boston areas we cover: a median of $2,600 in September 2026. Rent by size, the Green Line, time to BU, City records.
+- [Renting in Back Bay](https://nestq.org/neighborhoods/back-bay/): Back Bay asked the highest rents of our five Boston areas in September 2026: a median of $3,600 from 80 listings. Rent by size, stations and City records.
+- [Renting in Brighton](https://nestq.org/neighborhoods/brighton/): Brighton had the most listings of any Boston neighborhood in September 2026: 522, with a median asking rent of $2,795. Rent by size, T stops, commutes, records.
+- [Renting in Fenway](https://nestq.org/neighborhoods/fenway/): From the middle Fenway listing, BU is an 18 minute walk and Northeastern 20. Median asking rent in September 2026: $3,250. Rent by size, stations, records.
+- [Renting in Mission Hill](https://nestq.org/neighborhoods/mission-hill/): The middle Mission Hill listing is a 14 minute walk from the Longwood Medical Area. Median asking rent in September 2026: $3,000. Rent by size, T stops, records.
+
+## Comparisons
+
+- [Allston vs Brighton](https://nestq.org/compare/allston-vs-brighton/): Allston and Brighton asked the same median for a one-bedroom in September 2026 ($2,350). They differ in distance, transit and housing type. The numbers side by side.
+- [Back Bay vs Fenway](https://nestq.org/compare/back-bay-vs-fenway/): A one-bedroom asked $3,655 in Back Bay and $2,875 in Fenway in September 2026, but studios were about level. Rent, walk times, transit and records side by side.
+- [Fenway vs Mission Hill](https://nestq.org/compare/fenway-vs-mission-hill/): Both are a walk from Northeastern and Longwood. In September 2026 a one-bedroom asked $2,875 in Fenway and $2,350 in Mission Hill. The same measures side by side.
+
+## Renting near colleges
+
+- [Renting near Boston's colleges](https://nestq.org/near/): Which Boston neighborhoods are closest to each college, and what they asked in September 2026. Routed walk times for six places, straight-line distance for 12 more.
+- [Renting near Boston University](https://nestq.org/near/boston-university/): Fenway is closest to BU's Charles River Campus: 18 minutes on foot from the middle listing. Allston asks less and is 15 minutes by bike. Rents from September 2026.
+- [Renting near Northeastern University](https://nestq.org/near/northeastern-university/): Fenway (20 min), Mission Hill (24) and Back Bay (25) are a walk from Northeastern. One-bedrooms asked $2,350 to $3,655 in September 2026. Times and rents.
+
+## How renting in Boston works
+
+- [How renting in Boston works](https://nestq.org/renting/): Boston renting in order: why leases start September 1, what a landlord may charge up front, who pays the broker, who pays for heat, and how to check a building.
+- [Questions to ask on an apartment tour](https://nestq.org/renting/apartment-tour-questions/): A grouped list of questions for a Boston apartment tour: money, heat, the building, the unit, the lease and getting around, each with where to check the answer.
+- [Who pays the broker fee in Massachusetts](https://nestq.org/renting/broker-fees/): Since August 1, 2025, a Massachusetts rental broker's fee is paid by whoever hired the broker. The statute, what the City of Boston says, and what to ask.
+- [How to check a Boston building before you sign](https://nestq.org/renting/check-a-building/): Look up any Boston address before you rent: RentSmart, 311, Inspectional Services and the assessing record. What each record means, and what it does not.
+- [Heat and utilities: who pays, and what the law requires](https://nestq.org/renting/heat-and-utilities/): In Massachusetts the owner pays for heat and hot water unless it is metered to your unit alone and a written agreement says you pay. Temperatures, dates, questions.
+- [Security deposits and what a landlord may collect up front](https://nestq.org/renting/security-deposits/): A Massachusetts landlord may ask for first month, last month, a deposit of one month and a lock fee, and nothing else. Receipts, interest and the 30-day return.
+- [Why Boston leases start September 1](https://nestq.org/renting/september-1/): Most Boston leases turn over on September 1. What that means for your search, the City's moving truck permit rules and fees, and the streets with move-in limits.
+
+## Rent data, place names, method and about
+
+- [About NestQ](https://nestq.org/about/): NestQ helps someone new to Boston choose a neighborhood before an apartment, using dated public records and asking rents. Meet the team and see every source.
+- [How to pronounce Boston place names](https://nestq.org/boston-place-names/): Worcester, Gloucester, Quincy, Tremont, Faneuil and more: how Boston and Massachusetts place names are said, each with its source, plus local renting words.
+- [What Boston apartments ask](https://nestq.org/boston-rent-prices/): The median asking rent in Boston was $3,000 in September 2026, from 2,352 listings: $2,575 for one bedroom. By size and neighborhood, with method.
+- [How the living map works](https://nestq.org/how-the-living-map-works/): How NestQ draws Boston in 3D in a browser: real footprints and measured heights, a binary tile format, meshing in a worker, live MBTA vehicles, and honest limits.
+
+## The app
+
+- [NestQ: choose a Boston neighborhood before an apartment](https://nestq.org/): Choose a Boston neighborhood before an apartment. Asking rents seen in September 2026, public building records, transit and a living map of the city.
+- [Open the living map](https://nestq.org/#map): a screen of the app; needs JavaScript
+- [Compare neighborhoods](https://nestq.org/#neighborhoods): a screen of the app; needs JavaScript
+- [Look through homes](https://nestq.org/#explore): a screen of the app; needs JavaScript
+
+## Public sources the pages cite
+
+- [Metro Boston Rental Listings (Metropolitan Area Planning Council (MAPC))](https://mapc-org.sharefile.com/public/share/web-s38a116d15d4249b4a8b3a104bcb4f443): Ads seen in September 2026; file retrieved December 5, 2026; licence: No public terms found for this file. Shown here only as totals and medians, with credit to the Metropolitan Area Planning Council (MAPC).
+- [Small Area Fair Market Rents, fiscal year 2027 (U.S. Department of Housing and Urban Development (HUD USER))](https://www.huduser.gov/portal/datasets/fmr/smallarea/index.html): Effective October 1, 2026; licence: Not specified (U.S. federal government data)
+- [Property Assessment, fiscal year 2026, and Parcels 2025 (City of Boston (Analyze Boston))](https://data.boston.gov/dataset/property-assessment): Index built December 5, 2026; licence: PDDL (Open Data Commons Public Domain Dedication and License)
+- [RentSmart (City of Boston)](https://data.boston.gov/dataset/rentsmart): December 30, 2021 to December 3, 2026; licence: PDDL (Open Data Commons Public Domain Dedication and License)
+- [Building and Property Violations (City of Boston Inspectional Services)](https://data.boston.gov/dataset/building-and-property-violations1): December 1, 2009 to December 2, 2026; licence: PDDL (Open Data Commons Public Domain Dedication and License)
+- [Crime Incident Reports (Boston Police Department)](https://data.boston.gov/dataset/crime-incident-reports-august-2015-to-date-source-new-system): December 1, 2025 to November 30, 2026; licence: PDDL (Open Data Commons Public Domain Dedication and License)
+- [311 Service Requests (City of Boston)](https://data.boston.gov/dataset/311-service-requests): January 1, 2026 to November 30, 2026; licence: PDDL (Open Data Commons Public Domain Dedication and License)
+- [Open Space (City of Boston)](https://data.boston.gov/dataset/open-space): Retrieved December 5, 2026; licence: PDDL (Open Data Commons Public Domain Dedication and License)
+- [American Community Survey, 2020 to 2024 five-year estimates (U.S. Census Bureau)](https://www.census.gov/programs-surveys/acs): Retrieved December 5, 2026; licence: Not specified (U.S. Census Bureau public data)
+- [OpenStreetMap (OpenStreetMap contributors)](https://www.openstreetmap.org/copyright): Routes computed December 5, 2026; places retrieved December 11, 2026; licence: ODbL 1.0, © OpenStreetMap contributors
+- [MBTA stations and live vehicle positions (V3 API) (Massachusetts Bay Transportation Authority (MBTA) and MassDOT)](https://www.mbta.com/developers/v3-api): Stations retrieved December 5, 2026; vehicles are live; licence: MassDOT Developers License Agreement. Data provided by MassDOT/MBTA.
+- [Building Structures (2-D) (MassGIS, Commonwealth of Massachusetts)](https://www.mass.gov/info-details/massgis-data-building-structures-2-d): Retrieved November 9, 2026; licence: Not specified
+- [Boston Buildings with Roof Breaks (City of Boston Planning Department)](https://data.boston.gov/dataset/boston-buildings-with-roof-breaks): Retrieved November 9, 2026; licence: PDDL (Open Data Commons Public Domain Dedication and License)
+- [Bike-share station status (GBFS feed) (Bluebikes)](https://bluebikes.com/data-license-agreement): Live, not stored; licence: Bluebikes Data License Agreement
+- [Aircraft positions (adsb.lol (adsb.fi as the backup))](https://adsb.lol/): Live, not stored; licence: adsb.lol: ODbL 1.0. adsb.fi: non-commercial use with credit
+- [Weather observations and forecast (National Weather Service (Open-Meteo as the backup))](https://www.weather.gov/documentation/services-web-api): Live, not stored; licence: U.S. Government work, public domain (Open-Meteo: CC BY 4.0)
+- [Merriam-Webster.com Dictionary, geographical and biographical name entries (linked beside each word)](https://www.merriam-webster.com/): read December 25, 2026; licence: Copyright Merriam-Webster. Cited as a source for facts; no text copied. Respellings are ours.
+- [Wikipedia, articles linked beside each word (IPA pronunciations and name origins)](https://en.wikipedia.org/): read December 25, 2026; licence: Text under Creative Commons Attribution-ShareAlike 4.0. Cited for facts; no text copied.
+- [Boston Public Library, Boston street names research guide](https://guides.bpl.org/streetnames): read December 25, 2026; licence: not specified (library research guide)
+- [Massachusetts Historical Society, Beehive blog: It's Pronounced HOW? (July 20, 2010)](https://www.masshist.org/beehiveblog/2010/07/its-pronounced-how/): read December 25, 2026; licence: not specified
+- [City of Boston, Moving guide](https://www.boston.gov/moving): read December 25, 2026; licence: not specified (official City of Boston page)
+- [Boston University Off-Campus Services, Common rental terms and abbreviations (last updated September 1, 2022)](https://bu.helpscoutdocs.com/article/1043-common-rental-terms-abbreviations): read December 25, 2026; licence: not specified (university help page)
+- [UMass Boston, Common housing abbreviations](https://umass-boston.helpscoutdocs.com/article/3290-common-housing-abbreviations): read December 25, 2026; licence: not specified (university help page)
+- [Boston Planning Department neighborhood boundaries](https://data.boston.gov/dataset/bpda-neighborhood-boundaries): Layer updated November 8, 2026; licence: not specified in our manifest (City of Boston open data portal)
+- [Routed walk and bike times: FOSSGIS OSRM over OpenStreetMap](https://routing.openstreetmap.de/): Routes computed December 5, 2026; licence: © OpenStreetMap contributors, Open Database License (ODbL) 1.0
+- [MapLibre GL JS](https://maplibre.org/maplibre-gl-js/docs/): version 6; licence: BSD-3-Clause
+- [three.js](https://threejs.org/): release 0.187; licence: MIT
+- [OpenFreeMap vector tiles (OpenStreetMap data)](https://openfreemap.org/): live; licence: ODbL 1.0, © OpenStreetMap contributors
+- [City of Cambridge GIS, basemap buildings](https://github.com/cambridgegis/cambridgegis_data_basemap): Retrieved December 25, 2026; licence: PDDL 1.0
+- [Town of Brookline GIS, building footprints](https://services1.arcgis.com/Oknk0tvfHOElpgGU/arcgis/rest/services/BuildingFootprint/FeatureServer/0): Retrieved December 25, 2026; licence: Not specified
+- [City of Boston, Top ten things tenants and landlords need to know](https://www.boston.gov/departments/housing/top-ten-things-tenants-and-landlords-need-know): read December 25, 2026; licence: not specified (official City of Boston page)
+- [City of Boston, Renting in Boston (page last updated December 23, 2026)](https://www.boston.gov/renting-boston): read December 25, 2026; licence: not specified (official City of Boston page)
+- [City of Boston Inspectional Services, Tenant rights and responsibilities](https://www.boston.gov/departments/inspectional-services/tenant-rights-and-responsibilities): read December 25, 2026; licence: not specified (official City of Boston page)
+- [City of Boston Inspectional Services, Housing code in Boston](https://www.boston.gov/departments/inspectional-services/housing-code-boston): read December 25, 2026; licence: not specified (official City of Boston page)
+- [105 CMR 410, State Sanitary Code chapter II, as published June 9, 2023 (copy hosted by the City of Boston)](https://www.boston.gov/sites/default/files/file/2023/12/2023%20San%20Code.pdf): read December 25, 2026; licence: not specified (state regulation, copy on boston.gov)
+- [Massachusetts General Laws chapter 186, section 15B (payments at the start of a tenancy, security deposits)](https://malegislature.gov/Laws/GeneralLaws/PartII/TitleI/Chapter186/Section15B): read December 25, 2026; licence: not specified (text of the law, published by the Massachusetts Legislature)
+- [Massachusetts General Laws chapter 112, section 87DDD½ (who pays a rental broker's fee)](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter112/Section87DDD%201~2): read December 25, 2026; licence: not specified (text of the law, published by the Massachusetts Legislature)
+- [Acts of 2025, chapter 9 (fiscal year 2026 budget), sections 43, 54, 55 and 136](https://malegislature.gov/Laws/SessionLaws/Acts/2025/Chapter9): read December 25, 2026; licence: not specified (text of the law, published by the Massachusetts Legislature)
+- [City of Boston, Broker fees: what to know about the new law](https://www.boston.gov/departments/housing/office-housing-stability/broker-fees-3-things-know-about-new-law): read December 25, 2026; licence: not specified (official City of Boston page)
+- [City of Boston, Office of Housing Stability](https://www.boston.gov/departments/housing/office-housing-stability): read December 25, 2026; licence: not specified (official City of Boston page)
+- [Commonwealth of Massachusetts, Frequently asked questions about residential rental broker's fees (the state's explanation of the law; statements taken from it are marked in the text)](https://www.mass.gov/info-details/frequently-asked-questions-about-residential-rental-brokers-fees): read December 25, 2026; licence: not specified (official Commonwealth of Massachusetts page)
+- [Northeastern University off-campus housing, Rental costs](https://offcampus.housing.northeastern.edu/rental-costs/): read December 25, 2026; licence: not specified (university page, quoted briefly)
+- [City of Boston, RentSmart Boston](https://www.boston.gov/departments/analytics-team/rentsmart-boston): read December 25, 2026; licence: not specified (official City of Boston page)
+- [City of Boston Assessing Department, Boston Property Lookup](https://properties.boston.gov/): read December 25, 2026; licence: not specified (official City of Boston page)
+- [City of Boston, Boston 311](https://www.boston.gov/departments/boston-311): read December 25, 2026; licence: not specified (official City of Boston page)
+- [City of Boston Inspectional Services, How to register a rental property](https://www.boston.gov/departments/inspectional-services/how-register-rental-property): read December 25, 2026; licence: not specified (official City of Boston page)
+- [105 CMR 410, State Sanitary Code chapter II, the state's online copy (Massachusetts Register 1498, June 23, 2023; published by the Trial Court Law Libraries, which say the official version is the printed one)](https://www.mass.gov/regulations/105-CMR-41000-minimum-standards-of-fitness-for-human-habitation-state-sanitary-code-chapter-ii): read December 25, 2026; licence: not specified (official Commonwealth of Massachusetts page)
+- [Massachusetts General Laws chapter 186, section 22 (billing tenants for water)](https://malegislature.gov/Laws/GeneralLaws/PartII/TitleI/Chapter186/Section22): read December 25, 2026; licence: not specified (text of the law, published by the Massachusetts Legislature)
+- [City of Boston, Home heating help for tenants](https://www.boston.gov/departments/311/home-heating-help-tenants): read December 25, 2026; licence: not specified (official City of Boston page)
+- [Massachusetts Department of Public Health, Guidance on heating season and minimum temperatures (dated May 21, 2018; it describes the regulation as it stood before the 2023 revision)](https://www.mass.gov/guidance/guidance-on-heating-season-and-min-temps): read December 25, 2026; licence: not specified (official Commonwealth of Massachusetts page)
+- [Massachusetts Attorney General, Guide to landlord and tenant rights (2025 guide)](https://www.mass.gov/guides/the-attorney-generals-guide-to-landlord-and-tenant-rights): read December 25, 2026; licence: not specified (official Commonwealth of Massachusetts page)
+- [City of Boston, Reserve a parking spot for your moving truck](https://www.boston.gov/departments/parking-clerk/reserve-parking-spot-your-moving-truck): read December 25, 2026; licence: not specified (official City of Boston page)
+- [City of Boston, Moving truck permit FAQs](https://www.boston.gov/departments/parking-clerk/moving-truck-permit-faqs): read December 25, 2026; licence: not specified (official City of Boston page)
+- [City of Boston, Traffic advisory for 2026 student move-in (last updated August 28, 2026)](https://www.boston.gov/news/traffic-advisory-2026-student-move): read December 25, 2026; licence: not specified (official City of Boston page)
+- [Boston University, Off-campus housing FAQs for graduate and professional students](https://www.bu.edu/grad/grad-student-life/living-in-boston/finding-housing/off-campus-faqs/): read December 25, 2026; licence: not specified (university page, quoted briefly)
+- [Massachusetts General Laws chapter 186, section 12 (notice to end a tenancy at will)](https://malegislature.gov/Laws/GeneralLaws/PartII/TitleI/Chapter186/Section12): read December 25, 2026; licence: not specified (text of the law, published by the Massachusetts Legislature)
+
+## Optional
+
+- [NestQ case study](https://nestq.org/case-study/): How a three-person team designed NestQ: research, design decisions, final screens and reflections.

@@ -1,0 +1,817 @@
+{
+  "schemaVersion": 1,
+  "builtAt": "2026-12-25T06:03:10.641Z",
+  "partial": false,
+  "what": "Building tiles for the Greater Boston map: every Boston neighborhood, Brookline and Cambridge, plus Tufts' Medford/Somerville campus.",
+  "method": {
+    "footprints": "MassGIS Building Structures (2-D) for TOWN_ID 35, 46 and 49; footprints under 20 m² dropped; @turf/simplify tolerance 0.000005; coordinates rounded to 6 decimals. The five areas already on the site (Fenway, Allston, Brighton, Mission Hill, Back Bay) are copied unchanged from backend/data/footprints/ (see its manifest). Large buildings MassGIS lacks are added from OpenStreetMap (see gapfill).",
+    "gapfill": "An OpenStreetMap building (a way or a multipolygon relation with a building tag; building:part pieces are never asked for) is added with its own outline when ALL of this holds: it is a standing above-ground building (not building=construction|proposed|planned|demolished|collapsed|ruins and the like, no bridge, tunnel, underground or negative layer, no demolished/abandoned/disused marker); its ground area is 400 m² or more, or its own tags make it 20 m or taller with at least 150 m²; its inside point lies in Boston, Brookline or Cambridge (or in the Tufts box, where it is kept only as a matched campus building); it is not in scripts/region/gapfill-exclusions.json, not an OSM way named in public/landmarks/index.json and its inside point is in no landmark box; its inside point lies in no MassGIS footprint and less than 12% of its area lies under MassGIS footprints (measured with a grid of points 1 m apart, wider above 900 m²; every MassGIS footprint counts, drawn or not, plus the five existing areas' files); it is 'confirmed' (the City of Boston's, City of Cambridge's or Town of Brookline's roof outlines cover 60% or more of it) or, if unconfirmed, its OSM object is not old (way id 150000000 and up, relation id 2000000 and up: created after about early 2012, an estimate from the id); of two such buildings that overlap, the larger is kept. A MassGIS footprint whose inside point lies inside an added outline is a piece of the same building (or of what stood there before) and is left out so the spot is not drawn twice, except in the five existing areas, whose files stay unchanged (both are listed in gapfill.json). Ids: 0_<OSM way id>, 1_<OSM relation id>. Height: a confirmed building takes the measured roof height of step 3's ordinary join when one is found in a roof polygon at most 1.5 times its own ground area; otherwise, and always for an unconfirmed building, the OSM height tag ('osm-height'), else building:levels × 3.2 m ('osm-levels', an estimate), else 'default' = 10 m, not a measurement. Name: the building's own OSM name, else (confirmed only) the City's or Town's. Address: the City roof part's (confirmed, Boston), else the OSM tags when the building has both a house number and a street; in Brookline and Cambridge a MassGIS address point inside the outline replaces the OSM address. City parcel records are joined by the same rule as for every building. Every added building is listed in public/region/gapfill.json.",
+    "areas": "Boston: the first planning neighborhood polygon (backend/data/neighborhoods.json) holding the footprint's box centre or any corner, the five existing areas first; a Boston footprint outside every polygon goes to the nearest polygon. Brookline and Cambridge: the town the MassGIS record names.",
+    "heights": "Metres, rounded to 0.1. First source with a usable value wins: 'boston-roofprints' (City of Boston roof part Bld_Height_Ft × 0.3048); 'cambridge-gis' (City of Cambridge TOP_GL, highest point above ground, feet × 0.3048); 'brookline-gis' (Town of Brookline TOP_GL, the same); 'osm-height' (OpenStreetMap height tag); 'osm-levels' (building:levels × 3.2 m); else 'default' = 10 m, not a measurement. Join: the largest source polygon whose inside point lies in the footprint, else the largest source polygon containing the footprint's inside point; OSM by its centre point only. Values ≤ 0 or > 300 m are discarded.",
+    "use": "City of Boston roof part Bld_Use where joined, else the OpenStreetMap building tag, else unknown. Used only to choose a drawing style; never shown as a fact about a home.",
+    "names": "City of Boston roof part Name; Town of Brookline building NAME; else the OpenStreetMap name of the building whose centre lies in the footprint.",
+    "addresses": "Boston: the City roof part's Address. Brookline: the Town's building ADDRESSFUL, else MassGIS. Cambridge: MassGIS master address points inside the footprint (one street: lowest to highest number).",
+    "cityRecords": "Each residential parcel point of public/buildings/<zip>.json is joined to the Boston footprint containing it, else the nearest within 12 m; unjoined parcels are not shown on the map.",
+    "campuses": "A building is a campus building when (1) its inside point lies in an OpenStreetMap campus outline (amenity=university|college) whose name or operator names the school and it is not a home (a City-recorded one- to three-family house never counts; a multifamily, mixed-use or OSM-tagged residential building counts only if OpenStreetMap also tags it dormitory, university or college, or names the school as operator), or (2) outside every outline, OpenStreetMap names the school as the building's operator or tags it building=university|college|dormitory with the school in its name (never a building tagged house or apartments). or (3) MassGIS's Colleges and Universities layer lists the school at that very building (its point lies in the building or within 20 m) and the building is not a home. Ownership records are not used. Sites are groups of a school's buildings within 350 m, split by region area; site names come from campusConfig.ts, else the outline, else the school and the area. A site without an outline gets a hull drawn 18 m round its buildings, flagged `drawn`. School names, colours and match rules: src/map/region/campusConfig.ts.",
+    "tiles": "Detail tiles at web-map zoom 15 (5 cm units, MassGIS ids kept) and far tiles at zoom 13 (25 cm units; buildings under 90 m² and under 15 m left out; under 450 m² drawn as their smallest bounding rectangle; larger ones simplified with tolerance 0.00003; each building flagged big (400 m² or 20 m and up) or small, so the city view can draw the big ones only). Format: src/map/region/tileCodec.ts."
+  },
+  "counts": {
+    "buildings": 129457,
+    "byTown": {
+      "Boston": 106932,
+      "Brookline": 8979,
+      "Cambridge": 13400,
+      "Medford / Somerville": 146
+    },
+    "byHeightSource": {
+      "Boston": {
+        "boston-roofprints": 105090,
+        "default": 1772,
+        "osm-levels": 64,
+        "osm-height": 6
+      },
+      "Brookline": {
+        "brookline-gis": 8467,
+        "default": 510,
+        "osm-levels": 2
+      },
+      "Cambridge": {
+        "cambridge-gis": 13083,
+        "default": 273,
+        "osm-levels": 40,
+        "osm-height": 4
+      },
+      "Medford / Somerville": {
+        "default": 142,
+        "osm-levels": 4
+      }
+    },
+    "byUse": {
+      "house": 38750,
+      "apartments": 23795,
+      "mixed-use": 2823,
+      "commercial": 5756,
+      "parking": 1166,
+      "industrial": 1356,
+      "education": 1034,
+      "unknown": 15560,
+      "three-family": 14725,
+      "institutional": 1719,
+      "recreation": 455,
+      "transport": 438,
+      "other": 187,
+      "government": 294,
+      "two-family": 21399
+    },
+    "withCityRecord": 76139,
+    "withName": 3298,
+    "withAddress": 113191,
+    "campusBuildings": 1354,
+    "gapfill": {
+      "buildings": 200,
+      "byTown": {
+        "Boston": 190,
+        "Cambridge": 8,
+        "Brookline": 1,
+        "Medford / Somerville": 1
+      },
+      "byHeightSource": {
+        "boston-roofprints": 146,
+        "default": 44,
+        "cambridge-gis": 4,
+        "osm-levels": 4,
+        "osm-height": 2
+      },
+      "confirmedBySecondSource": 172,
+      "unconfirmed": 28,
+      "byArea": {
+        "brighton": 15,
+        "hyde-park": 7,
+        "dorchester": 15,
+        "east-boston": 48,
+        "south-boston-waterfront": 13,
+        "cambridge": 8,
+        "jamaica-plain": 15,
+        "charlestown": 6,
+        "longwood": 2,
+        "roxbury": 18,
+        "fenway": 4,
+        "south-end": 3,
+        "west-roxbury": 3,
+        "allston": 8,
+        "back-bay": 3,
+        "mattapan": 4,
+        "downtown": 6,
+        "mission-hill": 6,
+        "chinatown": 1,
+        "south-boston": 10,
+        "brookline": 1,
+        "bay-village": 1,
+        "west-end": 1,
+        "roslindale": 1,
+        "medford-somerville": 1
+      },
+      "withName": 67,
+      "withAddress": 136,
+      "withCityRecord": 63,
+      "campusBuildings": 18,
+      "massgisPiecesLeftOut": 12,
+      "fiveAreaPiecesKept": 5,
+      "search": {
+        "osmBuildings": 246176,
+        "skippedByTag": {
+          "sports ground": 7,
+          "building=shed": 629,
+          "demolished, abandoned or disused": 80,
+          "underground": 18,
+          "building=roof": 371,
+          "building=construction": 73,
+          "building=storage_tank": 14,
+          "building=no": 7,
+          "building=train_station": 82,
+          "building=demolished": 2,
+          "building=bridge": 33,
+          "building=greenhouse": 20,
+          "building=canopy": 6,
+          "building=container": 5,
+          "building=grandstand": 6,
+          "building=hut": 4,
+          "building=carport": 4,
+          "building=ruins": 5,
+          "bridge": 3,
+          "under construction or proposed": 2,
+          "building=tent": 2,
+          "building=pavilion": 2,
+          "building=ship": 2
+        },
+        "noUsableShape": 2,
+        "notLarge": 231358,
+        "outsideTheRegion": 4217,
+        "excludedAsLandmark": 1,
+        "insidePointInMassgis": 8690,
+        "partlyUnderMassgis": 322,
+        "oldAndUnconfirmed": 8,
+        "overlapsAKeptOne": 1,
+        "added": 200,
+        "confirmedBySecondSource": 172,
+        "unconfirmed": 28
+      }
+    },
+    "dropped": {
+      "small": 13931,
+      "invalid": 0,
+      "duplicate": 13335,
+      "underGapFill": 12
+    },
+    "fiveExistingAreas": 13363,
+    "areas": {
+      "roslindale": 8063,
+      "jamaica-plain": 7953,
+      "mission-hill": 1257,
+      "longwood": 168,
+      "bay-village": 218,
+      "leather-district": 60,
+      "chinatown": 229,
+      "north-end": 1132,
+      "roxbury": 6590,
+      "south-end": 2886,
+      "back-bay": 1846,
+      "east-boston": 6732,
+      "charlestown": 2952,
+      "west-end": 195,
+      "beacon-hill": 1426,
+      "downtown": 677,
+      "fenway": 1148,
+      "brighton": 6615,
+      "west-roxbury": 11023,
+      "hyde-park": 9226,
+      "mattapan": 5207,
+      "dorchester": 21863,
+      "south-boston-waterfront": 356,
+      "south-boston": 6413,
+      "allston": 2533,
+      "harbor-islands": 164,
+      "brookline": 8979,
+      "cambridge": 13400,
+      "medford-somerville": 146
+    },
+    "campuses": {
+      "bu": {
+        "buildings": 352,
+        "byOutline": 349,
+        "byTag": 3,
+        "byRecord": 0,
+        "leftOutAsHomes": 107
+      },
+      "harvard": {
+        "buildings": 380,
+        "byOutline": 375,
+        "byTag": 5,
+        "byRecord": 0,
+        "leftOutAsHomes": 46
+      },
+      "mit": {
+        "buildings": 109,
+        "byOutline": 105,
+        "byTag": 4,
+        "byRecord": 0,
+        "leftOutAsHomes": 2
+      },
+      "northeastern": {
+        "buildings": 99,
+        "byOutline": 98,
+        "byTag": 1,
+        "byRecord": 0,
+        "leftOutAsHomes": 39
+      },
+      "tufts": {
+        "buildings": 161,
+        "byOutline": 159,
+        "byTag": 1,
+        "byRecord": 1,
+        "leftOutAsHomes": 2
+      },
+      "bc": {
+        "buildings": 64,
+        "byOutline": 64,
+        "byTag": 0,
+        "byRecord": 0,
+        "leftOutAsHomes": 7
+      },
+      "emerson": {
+        "buildings": 13,
+        "byOutline": 12,
+        "byTag": 1,
+        "byRecord": 0,
+        "leftOutAsHomes": 8
+      },
+      "suffolk": {
+        "buildings": 10,
+        "byOutline": 9,
+        "byTag": 1,
+        "byRecord": 0,
+        "leftOutAsHomes": 2
+      },
+      "berklee": {
+        "buildings": 25,
+        "byOutline": 24,
+        "byTag": 1,
+        "byRecord": 0,
+        "leftOutAsHomes": 9
+      },
+      "simmons": {
+        "buildings": 17,
+        "byOutline": 17,
+        "byTag": 0,
+        "byRecord": 0,
+        "leftOutAsHomes": 0
+      },
+      "wentworth": {
+        "buildings": 25,
+        "byOutline": 25,
+        "byTag": 0,
+        "byRecord": 0,
+        "leftOutAsHomes": 15
+      },
+      "massart": {
+        "buildings": 7,
+        "byOutline": 7,
+        "byTag": 0,
+        "byRecord": 0,
+        "leftOutAsHomes": 1
+      },
+      "emmanuel": {
+        "buildings": 13,
+        "byOutline": 13,
+        "byTag": 0,
+        "byRecord": 0,
+        "leftOutAsHomes": 0
+      },
+      "umb": {
+        "buildings": 29,
+        "byOutline": 29,
+        "byTag": 0,
+        "byRecord": 0,
+        "leftOutAsHomes": 1
+      },
+      "lesley": {
+        "buildings": 50,
+        "byOutline": 50,
+        "byTag": 0,
+        "byRecord": 0,
+        "leftOutAsHomes": 4
+      }
+    },
+    "parcels": {
+      "parcels": 79812,
+      "inside": 50127,
+      "nearest": 28633,
+      "unjoined": 1052
+    },
+    "addresses": {
+      "points": 32814,
+      "joined": 28387,
+      "buildings": 16354
+    },
+    "heights": {
+      "bostonRoofprints": {
+        "parts": 128712,
+        "withHeight": 126392,
+        "discarded": {
+          "noGeometry": 0,
+          "noHeight": 241,
+          "implausible": 2079
+        },
+        "matched": {
+          "sourceInsideFootprint": 102732,
+          "footprintInsideSource": 1262,
+          "unmatched": 1768
+        },
+        "factsMatched": 105746
+      },
+      "cambridgeGis": {
+        "parts": 18235,
+        "usable": 17946,
+        "skipped": 289,
+        "matched": {
+          "sourceInsideFootprint": 12861,
+          "footprintInsideSource": 222,
+          "unmatched": 315
+        }
+      },
+      "brooklineGis": {
+        "parts": 13708,
+        "usable": 13668,
+        "skipped": 40,
+        "matched": {
+          "sourceInsideFootprint": 8332,
+          "footprintInsideSource": 135,
+          "unmatched": 511
+        },
+        "named": 76,
+        "addressed": 2414
+      },
+      "osm": {
+        "slices": 6,
+        "taggedBuildings": 247467,
+        "matched": 120378,
+        "used": {
+          "height": 8,
+          "levels": 138,
+          "use": 8303,
+          "name": 2499
+        }
+      }
+    },
+    "places": {
+      "slices": 6,
+      "places": 3291,
+      "perArea": {
+        "bay-village": 8,
+        "beacon-hill": 115,
+        "brookline": 252,
+        "cambridge": 892,
+        "charlestown": 55,
+        "chinatown": 73,
+        "dorchester": 158,
+        "downtown": 440,
+        "east-boston": 412,
+        "harbor-islands": 1,
+        "hyde-park": 30,
+        "jamaica-plain": 174,
+        "leather-district": 11,
+        "longwood": 20,
+        "mattapan": 10,
+        "north-end": 108,
+        "roslindale": 38,
+        "roxbury": 62,
+        "south-boston": 77,
+        "south-boston-waterfront": 103,
+        "south-end": 124,
+        "west-end": 80,
+        "west-roxbury": 48
+      },
+      "sha256": "49534ec58d125e095c577227af922148c4c6f6ef9c86521a417fa50f65c32e1c"
+    }
+  },
+  "output": {
+    "detailTiles": 276,
+    "farTiles": 30,
+    "bytes": {
+      "detail": 5359955,
+      "info": 8357474,
+      "far": 2047430
+    },
+    "largestFileBytes": 247132,
+    "sha256": {
+      "detail": "0a4291e8208f5cb458b05e723a16b78fc9b3e988aa6ffd71197e8a375a00885e",
+      "info": "26b2d14e7392e256128812640a4d1926641870375bf1d4b18298b10e02fce827",
+      "far": "2250125fd76dd157bdf3d3bb11873321cc7dd65076b12292af11d577b1277f04"
+    }
+  },
+  "observedAt": {
+    "osm": "2026-12-25T05:29:11Z",
+    "osmOutlines": "2026-12-25T05:40:36Z",
+    "note": "MassGIS, City of Boston and City of Cambridge publish no per-building survey date in these layers; each source entry carries the layer's last edit date where the service gives one."
+  },
+  "sources": [
+    {
+      "name": "osm-outlines-0.json",
+      "retrievedAt": "2026-12-25T05:42:47.361Z",
+      "bytes": 24053344,
+      "sha256": "1152688cdcb4b6df0606e958e4a3fc9f7065e5bbfdc5ebc7ca47c7ef2988defa",
+      "rows": 39317,
+      "source": "OpenStreetMap (buildings: tags and outline) via the Overpass API",
+      "sourceUrl": "https://overpass.openstreetmap.fr/api/interpreter",
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "observedAt": "2026-12-25T05:40:36Z",
+      "query": "[out:json][timeout:300];way[\"building\"](42.22500,-71.19500,42.41500,-71.16000);out tags geom;relation[\"building\"](42.22500,-71.19500,42.41500,-71.16000);out geom;"
+    },
+    {
+      "name": "osm-outlines-1.json",
+      "retrievedAt": "2026-12-25T05:42:54.327Z",
+      "bytes": 29405439,
+      "sha256": "f083f5b978a2e75aa626dbcb82a7e81a80c9bcb4e872bfaab2506f11ff4d0321",
+      "rows": 47765,
+      "source": "OpenStreetMap (buildings: tags and outline) via the Overpass API",
+      "sourceUrl": "https://overpass.openstreetmap.fr/api/interpreter",
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "observedAt": "2026-12-25T05:40:36Z",
+      "query": "[out:json][timeout:300];way[\"building\"](42.22500,-71.16000,42.41500,-71.12500);out tags geom;relation[\"building\"](42.22500,-71.16000,42.41500,-71.12500);out geom;"
+    },
+    {
+      "name": "osm-outlines-2.json",
+      "retrievedAt": "2026-12-25T05:43:01.463Z",
+      "bytes": 33303960,
+      "sha256": "4d59ca5bbe39eeb9b8657d1af809eb15e3b227eae5977c8af8cc67c7540c9a06",
+      "rows": 51692,
+      "source": "OpenStreetMap (buildings: tags and outline) via the Overpass API",
+      "sourceUrl": "https://overpass.openstreetmap.fr/api/interpreter",
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "observedAt": "2026-12-25T05:41:10Z",
+      "query": "[out:json][timeout:300];way[\"building\"](42.22500,-71.12500,42.41500,-71.09000);out tags geom;relation[\"building\"](42.22500,-71.12500,42.41500,-71.09000);out geom;"
+    },
+    {
+      "name": "osm-outlines-3.json",
+      "retrievedAt": "2026-12-25T05:43:08.755Z",
+      "bytes": 31841045,
+      "sha256": "8e431defcc7fc25fd956596e37e175e7a61e578799ab4a48297aaba90cd0660f",
+      "rows": 47369,
+      "source": "OpenStreetMap (buildings: tags and outline) via the Overpass API",
+      "sourceUrl": "https://overpass.openstreetmap.fr/api/interpreter",
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "observedAt": "2026-12-25T05:41:10Z",
+      "query": "[out:json][timeout:300];way[\"building\"](42.22500,-71.09000,42.41500,-71.05500);out tags geom;relation[\"building\"](42.22500,-71.09000,42.41500,-71.05500);out geom;"
+    },
+    {
+      "name": "osm-outlines-4.json",
+      "retrievedAt": "2026-12-25T05:43:15.543Z",
+      "bytes": 24340641,
+      "sha256": "600a78d9a9025bfc1747dbea1e4a34d65e1360585ace6b60ed9c38bf4ed2c85e",
+      "rows": 37466,
+      "source": "OpenStreetMap (buildings: tags and outline) via the Overpass API",
+      "sourceUrl": "https://overpass.openstreetmap.fr/api/interpreter",
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "observedAt": "2026-12-25T05:41:10Z",
+      "query": "[out:json][timeout:300];way[\"building\"](42.22500,-71.05500,42.41500,-71.02000);out tags geom;relation[\"building\"](42.22500,-71.05500,42.41500,-71.02000);out geom;"
+    },
+    {
+      "name": "osm-outlines-5.json",
+      "retrievedAt": "2026-12-25T05:43:21.719Z",
+      "bytes": 14041000,
+      "sha256": "09b52bedbc61085aca492c6153bbb57d64f4c1343afed7dca14adb143e1cdb74",
+      "rows": 23857,
+      "source": "OpenStreetMap (buildings: tags and outline) via the Overpass API",
+      "sourceUrl": "https://overpass.openstreetmap.fr/api/interpreter",
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "observedAt": "2026-12-25T05:41:10Z",
+      "query": "[out:json][timeout:300];way[\"building\"](42.22500,-71.02000,42.41500,-70.98500);out tags geom;relation[\"building\"](42.22500,-71.02000,42.41500,-70.98500);out geom;"
+    },
+    {
+      "name": "massgis-structures.geojson",
+      "retrievedAt": "2026-12-25T05:36:02.383Z",
+      "bytes": 80749955,
+      "sha256": "af90deca8aee52298aaf1144fe21c31a68ac4b12417b1941a017db86ea845711",
+      "rows": 142961,
+      "serviceCount": 143077,
+      "source": "MassGIS Building Structures (2-D)",
+      "sourceUrl": "https://services1.arcgis.com/hGdibHYSPO59RG1h/arcgis/rest/services/Building_Structures/FeatureServer/0",
+      "docsUrl": "https://www.mass.gov/info-details/massgis-data-building-structures-2-d",
+      "license": "not specified",
+      "licenseNote": "The feature service states no licence; MassGIS publishes its data for public use (see docsUrl).",
+      "query": "TOWN_ID IN (35 Boston, 46 Brookline, 49 Cambridge) inside -71.195,42.225,-70.92,42.405",
+      "sourceLastEdited": "2026-05-22T04:15:03.228Z",
+      "copyright": "Rolta, MassGIS, City of Boston"
+    },
+    {
+      "name": "massgis-structures-harbor.geojson",
+      "retrievedAt": "2026-12-25T05:37:41.161Z",
+      "bytes": 1552,
+      "sha256": "278ac26f711ff02e7c5ddeebf76511a1eba5cbb65870621a8b201b14056a005c",
+      "rows": 4,
+      "source": "MassGIS Building Structures (2-D)",
+      "sourceUrl": "https://services1.arcgis.com/hGdibHYSPO59RG1h/arcgis/rest/services/Building_Structures/FeatureServer/0",
+      "docsUrl": "https://www.mass.gov/info-details/massgis-data-building-structures-2-d",
+      "license": "not specified",
+      "query": "TOWN_ID = 35 inside -70.92,42.27,-70.86,42.36",
+      "sourceLastEdited": "2026-05-22T04:15:03.228Z",
+      "copyright": "Rolta, MassGIS, City of Boston"
+    },
+    {
+      "name": "tufts-structures.geojson",
+      "retrievedAt": "2026-12-25T05:37:19.817Z",
+      "bytes": 1357305,
+      "sha256": "530f8ffe12aaae559d952b2a898184f93e081101a49ade31b9efb87f45560070",
+      "rows": 3504,
+      "source": "MassGIS Building Structures (2-D)",
+      "sourceUrl": "https://services1.arcgis.com/hGdibHYSPO59RG1h/arcgis/rest/services/Building_Structures/FeatureServer/0",
+      "docsUrl": "https://www.mass.gov/info-details/massgis-data-building-structures-2-d",
+      "license": "not specified",
+      "query": "envelope -71.1285,42.4005,-71.1085,42.4125",
+      "sourceLastEdited": "2026-05-22T04:15:03.228Z",
+      "copyright": "Rolta, MassGIS, City of Boston"
+    },
+    {
+      "name": "boston-roofprints.geojson",
+      "retrievedAt": "2026-12-25T05:36:31.821Z",
+      "bytes": 85530496,
+      "sha256": "da783cb237a7e83a1b9ec414a6777e55af59c1013e37e8c38026eee22fd24a06",
+      "rows": 128712,
+      "source": "City of Boston Planning Department: Boston Buildings with Roof Breaks (Building Roofprints layer)",
+      "sourceUrl": "https://gis.bostonplans.org/hosting/rest/services/Boston_Building_Roofprints/FeatureServer/15",
+      "itemUrl": "https://www.arcgis.com/sharing/rest/content/items/08e73b746cac46efbf12a3ea37ad49cd",
+      "docsUrl": "https://data.boston.gov/dataset/boston-buildings-with-roof-breaks",
+      "license": "Open Data Commons Public Domain Dedication and License (PDDL).",
+      "attribution": "City of Boston Planning Department GIS, Infotech Enterprises, CyberCity3D, Nearmap.",
+      "itemModified": "2026-12-07T19:32:13.000Z",
+      "sourceLastEdited": null,
+      "copyright": ""
+    },
+    {
+      "name": "cambridge-buildings.geojson",
+      "retrievedAt": "2026-12-25T05:36:34.143Z",
+      "bytes": 19003134,
+      "sha256": "0c0919b156f7727b12f988e0d9d1ef1cfaade89345739f8e198b874e2f2f872f",
+      "rows": 18235,
+      "source": "City of Cambridge GIS: basemap Buildings (April 2018 flyover)",
+      "sourceUrl": "https://raw.githubusercontent.com/cambridgegis/cambridgegis_data_basemap/main/Buildings/BASEMAP_Buildings.geojson",
+      "docsUrl": "https://github.com/cambridgegis/cambridgegis_data_basemap/tree/main/Buildings",
+      "license": "This data is made available under the Public Domain Dedication and License v1.0 whose full text can be found at: [http://opendatacommons.org/licenses/pddl/1.0/]([http://opendatacommons.org/licenses/pd",
+      "licenseUrl": "http://opendatacommons.org/licenses/pddl/1.0/",
+      "licenseNote": "First line of the LICENSE file in the publisher's repository (github.com/cambridgegis/cambridgegis_data_basemap), read 2026-12-25."
+    },
+    {
+      "name": "brookline-buildings.geojson",
+      "retrievedAt": "2026-12-25T05:36:39.071Z",
+      "bytes": 8177227,
+      "sha256": "192c92d505c09ec17db91aaf85760bba6eb33472e36ba856eb150d23d2f1096a",
+      "rows": 13708,
+      "source": "Town of Brookline GIS: Building Footprints",
+      "sourceUrl": "https://services1.arcgis.com/Oknk0tvfHOElpgGU/arcgis/rest/services/BuildingFootprint/FeatureServer/0",
+      "itemUrl": "https://www.arcgis.com/home/item.html?id=300675629413477b80a91fad263d2503",
+      "license": "not specified",
+      "licenseNote": "The layer and its ArcGIS item state no licence; it is a public layer of the Town of Brookline's GIS.",
+      "attribution": "Town of Brookline, Massachusetts",
+      "itemModified": "2026-07-10T15:23:19.000Z",
+      "sourceLastEdited": "2026-07-10T15:23:15.461Z",
+      "copyright": ""
+    },
+    {
+      "name": "massgis-towns.geojson",
+      "retrievedAt": "2026-12-25T05:36:39.477Z",
+      "bytes": 19943,
+      "sha256": "6b597bd85c52b7fb96911d926c01c318d1a35bdb18b3adee106906af290b638b",
+      "rows": 2,
+      "source": "MassGIS Municipalities (survey boundaries)",
+      "sourceUrl": "https://services1.arcgis.com/hGdibHYSPO59RG1h/arcgis/rest/services/TOWNSSURVEY_POLYM/FeatureServer/0",
+      "docsUrl": "https://www.mass.gov/info-details/massgis-data-municipalities",
+      "license": "not specified",
+      "licenseNote": "MassGIS publishes its data for public use (see docsUrl).",
+      "sourceLastEdited": "2020-03-05T16:37:56.910Z",
+      "copyright": ""
+    },
+    {
+      "name": "massgis-colleges.geojson",
+      "retrievedAt": "2026-12-25T05:36:44.880Z",
+      "bytes": 17284,
+      "sha256": "3b50a426d0c4b59f77ed1317cbcf94c49bcbfd42bffc8ba9c83e9f4ec45fa639",
+      "rows": 56,
+      "source": "MassGIS Colleges and Universities",
+      "sourceUrl": "https://services1.arcgis.com/hGdibHYSPO59RG1h/arcgis/rest/services/Colleges_and_Universities/FeatureServer/0",
+      "docsUrl": "https://www.mass.gov/info-details/massgis-data-colleges-and-universities",
+      "license": "not specified",
+      "licenseNote": "MassGIS publishes its data for public use (see docsUrl).",
+      "sourceLastEdited": "2026-10-22T15:06:15.920Z",
+      "copyright": "MassGIS\nNational Center for Education Statistics\nMassachusetts Office of Consumer Affairs and Business Regulation Division of Professional Licensure"
+    },
+    {
+      "name": "massgis-addresses.geojson",
+      "retrievedAt": "2026-12-25T05:53:52.882Z",
+      "bytes": 8702809,
+      "sha256": "3097ad3daf1e5d75c475fd4064ff753a7790ef21d7ff0336aaec8d9baf71b609",
+      "rows": 32831,
+      "source": "MassGIS Master Address Data: address points",
+      "sourceUrl": "https://services1.arcgis.com/hGdibHYSPO59RG1h/arcgis/rest/services/MAD_Address_Pts_for_NG911_Address_Finder_Hosted/FeatureServer/1",
+      "docsUrl": "https://www.mass.gov/info-details/massgis-data-master-address-data",
+      "license": "not specified",
+      "licenseNote": "MassGIS publishes its data for public use (see docsUrl).",
+      "query": "COMMUNITY IN ('BROOKLINE','CAMBRIDGE')",
+      "sourceLastEdited": "2026-12-20T18:01:21.687Z",
+      "copyright": ""
+    },
+    {
+      "name": "osm-campuses.json",
+      "retrievedAt": "2026-12-25T05:27:59.850Z",
+      "bytes": 381348,
+      "sha256": "6a6ce30ed90e5b2eb6a0fa808ca0738d240d537470c796e22d8f76c163be1301",
+      "rows": 72,
+      "source": "OpenStreetMap (amenity=university|college outlines) via the Overpass API",
+      "sourceUrl": "https://overpass.openstreetmap.fr/api/interpreter",
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "observedAt": "2026-12-25T05:26:19Z",
+      "query": "[out:json][timeout:180];(way[\"amenity\"~\"^(university|college)$\"](42.225,-71.195,42.415,-70.985);relation[\"amenity\"~\"^(university|college)$\"](42.225,-71.195,42.415,-70.985););out geom;"
+    },
+    {
+      "name": "osm-buildings-0.json",
+      "retrievedAt": "2026-12-25T05:29:10.760Z",
+      "bytes": 7823742,
+      "sha256": "251dc98f80d9cc07907181eb803fb672a6b629b1d0313493ea2bc657ca756266",
+      "rows": 39317,
+      "source": "OpenStreetMap (buildings: tags and centre) via the Overpass API",
+      "sourceUrl": "https://overpass.openstreetmap.fr/api/interpreter",
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "observedAt": "2026-12-25T05:27:19Z",
+      "query": "[out:json][timeout:240];(way[\"building\"](42.22500,-71.19500,42.41500,-71.16000);relation[\"building\"](42.22500,-71.19500,42.41500,-71.16000););out center tags;"
+    },
+    {
+      "name": "osm-buildings-1.json",
+      "retrievedAt": "2026-12-25T05:29:17.410Z",
+      "bytes": 10026693,
+      "sha256": "e9d5c1af74d78b0707d62e75f87d1afdedb00572bb8c0efd4247eb901e128470",
+      "rows": 47765,
+      "source": "OpenStreetMap (buildings: tags and centre) via the Overpass API",
+      "sourceUrl": "https://overpass.openstreetmap.fr/api/interpreter",
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "observedAt": "2026-12-25T05:27:19Z",
+      "query": "[out:json][timeout:240];(way[\"building\"](42.22500,-71.16000,42.41500,-71.12500);relation[\"building\"](42.22500,-71.16000,42.41500,-71.12500););out center tags;"
+    },
+    {
+      "name": "osm-buildings-2.json",
+      "retrievedAt": "2026-12-25T05:30:01.250Z",
+      "bytes": 11423750,
+      "sha256": "9ae0df0c11422d78dc9f0d3c643f3407bb44a028c8d50c7cfb450606f71be342",
+      "rows": 51692,
+      "source": "OpenStreetMap (buildings: tags and centre) via the Overpass API",
+      "sourceUrl": "https://overpass.openstreetmap.fr/api/interpreter",
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "observedAt": "2026-12-25T05:28:20Z",
+      "query": "[out:json][timeout:240];(way[\"building\"](42.22500,-71.12500,42.41500,-71.09000);relation[\"building\"](42.22500,-71.12500,42.41500,-71.09000););out center tags;"
+    },
+    {
+      "name": "osm-buildings-3.json",
+      "retrievedAt": "2026-12-25T05:30:17.503Z",
+      "bytes": 11583350,
+      "sha256": "630e3383d2e76672916547ef31abb7f3990afecbea8f5810a067bbf8140e45a5",
+      "rows": 47370,
+      "source": "OpenStreetMap (buildings: tags and centre) via the Overpass API",
+      "sourceUrl": "https://overpass.private.coffee/api/interpreter",
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "observedAt": "2026-12-22T17:24:21Z",
+      "query": "[out:json][timeout:240];(way[\"building\"](42.22500,-71.09000,42.41500,-71.05500);relation[\"building\"](42.22500,-71.09000,42.41500,-71.05500););out center tags;"
+    },
+    {
+      "name": "osm-buildings-4.json",
+      "retrievedAt": "2026-12-25T05:30:33.248Z",
+      "bytes": 8755631,
+      "sha256": "dad7c6124b09b8fad3f998d5e06da09d7a0263ac4e0e0809fe5600a00e9f098d",
+      "rows": 37466,
+      "source": "OpenStreetMap (buildings: tags and centre) via the Overpass API",
+      "sourceUrl": "https://overpass.openstreetmap.fr/api/interpreter",
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "observedAt": "2026-12-25T05:29:11Z",
+      "query": "[out:json][timeout:240];(way[\"building\"](42.22500,-71.05500,42.41500,-71.02000);relation[\"building\"](42.22500,-71.05500,42.41500,-71.02000););out center tags;"
+    },
+    {
+      "name": "osm-buildings-5.json",
+      "retrievedAt": "2026-12-25T05:30:42.436Z",
+      "bytes": 4736879,
+      "sha256": "9d4a1121680b4e7cfa598ac28525a83945a2c8a2c72441d8d8d85f6a84efa54e",
+      "rows": 23857,
+      "source": "OpenStreetMap (buildings: tags and centre) via the Overpass API",
+      "sourceUrl": "https://overpass.openstreetmap.fr/api/interpreter",
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "observedAt": "2026-12-25T05:29:11Z",
+      "query": "[out:json][timeout:240];(way[\"building\"](42.22500,-71.02000,42.41500,-70.98500);relation[\"building\"](42.22500,-71.02000,42.41500,-70.98500););out center tags;"
+    },
+    {
+      "name": "osm-places-0.json",
+      "retrievedAt": "2026-12-25T05:30:58.350Z",
+      "bytes": 215088,
+      "sha256": "6711fe9826e3da38ebaf3bf24224eca32b2a0992846e467db037d91cd0c380dc",
+      "rows": 567,
+      "source": "OpenStreetMap (named shops, food, drink, hotels and sights) via the Overpass API",
+      "sourceUrl": "https://overpass.openstreetmap.fr/api/interpreter",
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "observedAt": "2026-12-25T05:29:11Z",
+      "query": "[out:json][timeout:240];(nwr[\"name\"][\"amenity\"~\"^(restaurant|cafe|fast_food|bar|pub|ice_cream|bakery|pharmacy|library|cinema|theatre|bank|post_office)$\"](42.22500,-71.19500,42.41500,-71.16000);nwr[\"name\"][\"shop\"](42.22500,-71.19500,42.41500,-71.16000);nwr[\"name\"][\"tourism\"~\"^(hotel|museum|gallery|attraction)$\"](42.22500,-71.19500,42.41500,-71.16000););out center tags;"
+    },
+    {
+      "name": "osm-places-1.json",
+      "retrievedAt": "2026-12-25T05:31:37.385Z",
+      "bytes": 434438,
+      "sha256": "c5e1fbf2bfc2123315f3fc90b4da815e737499256d2e13910ada19750f0102c9",
+      "rows": 997,
+      "source": "OpenStreetMap (named shops, food, drink, hotels and sights) via the Overpass API",
+      "sourceUrl": "https://overpass.openstreetmap.fr/api/interpreter",
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "observedAt": "2026-12-25T05:30:20Z",
+      "query": "[out:json][timeout:240];(nwr[\"name\"][\"amenity\"~\"^(restaurant|cafe|fast_food|bar|pub|ice_cream|bakery|pharmacy|library|cinema|theatre|bank|post_office)$\"](42.22500,-71.16000,42.41500,-71.12500);nwr[\"name\"][\"shop\"](42.22500,-71.16000,42.41500,-71.12500);nwr[\"name\"][\"tourism\"~\"^(hotel|museum|gallery|attraction)$\"](42.22500,-71.16000,42.41500,-71.12500););out center tags;"
+    },
+    {
+      "name": "osm-places-2.json",
+      "retrievedAt": "2026-12-25T05:36:53.630Z",
+      "bytes": 945976,
+      "sha256": "e4a92aad92d6a4e9454db4f2ef12504f9af1c55e9908fdcc8826c5f5ee907c50",
+      "rows": 2051,
+      "source": "OpenStreetMap (named shops, food, drink, hotels and sights) via the Overpass API",
+      "sourceUrl": "https://overpass.private.coffee/api/interpreter",
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "observedAt": "2026-12-23T16:33:21Z",
+      "query": "[out:json][timeout:240];(nwr[\"name\"][\"amenity\"~\"^(restaurant|cafe|fast_food|bar|pub|ice_cream|bakery|pharmacy|library|cinema|theatre|bank|post_office)$\"](42.22500,-71.12500,42.41500,-71.09000);nwr[\"name\"][\"shop\"](42.22500,-71.12500,42.41500,-71.09000);nwr[\"name\"][\"tourism\"~\"^(hotel|museum|gallery|attraction)$\"](42.22500,-71.12500,42.41500,-71.09000););out center tags;"
+    },
+    {
+      "name": "osm-places-3.json",
+      "retrievedAt": "2026-12-25T05:37:13.579Z",
+      "bytes": 1156123,
+      "sha256": "cd7bedd2b1e7b1a1b002af44f57269017e99a2829384fc7b602ed20d3e7dc445",
+      "rows": 2429,
+      "source": "OpenStreetMap (named shops, food, drink, hotels and sights) via the Overpass API",
+      "sourceUrl": "https://overpass.private.coffee/api/interpreter",
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "observedAt": "2026-12-23T16:33:21Z",
+      "query": "[out:json][timeout:240];(nwr[\"name\"][\"amenity\"~\"^(restaurant|cafe|fast_food|bar|pub|ice_cream|bakery|pharmacy|library|cinema|theatre|bank|post_office)$\"](42.22500,-71.09000,42.41500,-71.05500);nwr[\"name\"][\"shop\"](42.22500,-71.09000,42.41500,-71.05500);nwr[\"name\"][\"tourism\"~\"^(hotel|museum|gallery|attraction)$\"](42.22500,-71.09000,42.41500,-71.05500););out center tags;"
+    },
+    {
+      "name": "osm-places-4.json",
+      "retrievedAt": "2026-12-25T05:37:22.789Z",
+      "bytes": 412550,
+      "sha256": "0473134d622ada35acbb9c3fd6572aed5fad8dc6e139339a7fff48f31ae78225",
+      "rows": 1057,
+      "source": "OpenStreetMap (named shops, food, drink, hotels and sights) via the Overpass API",
+      "sourceUrl": "https://overpass.openstreetmap.fr/api/interpreter",
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "observedAt": "2026-12-25T05:35:27Z",
+      "query": "[out:json][timeout:240];(nwr[\"name\"][\"amenity\"~\"^(restaurant|cafe|fast_food|bar|pub|ice_cream|bakery|pharmacy|library|cinema|theatre|bank|post_office)$\"](42.22500,-71.05500,42.41500,-71.02000);nwr[\"name\"][\"shop\"](42.22500,-71.05500,42.41500,-71.02000);nwr[\"name\"][\"tourism\"~\"^(hotel|museum|gallery|attraction)$\"](42.22500,-71.05500,42.41500,-71.02000););out center tags;"
+    },
+    {
+      "name": "osm-places-5.json",
+      "retrievedAt": "2026-12-25T05:37:31.098Z",
+      "bytes": 158129,
+      "sha256": "89d763df331a0b77539ead4126cda57d51ab33bf8409858d3b206ba367eca4fa",
+      "rows": 398,
+      "source": "OpenStreetMap (named shops, food, drink, hotels and sights) via the Overpass API",
+      "sourceUrl": "https://overpass.openstreetmap.fr/api/interpreter",
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "observedAt": "2026-12-25T05:35:27Z",
+      "query": "[out:json][timeout:240];(nwr[\"name\"][\"amenity\"~\"^(restaurant|cafe|fast_food|bar|pub|ice_cream|bakery|pharmacy|library|cinema|theatre|bank|post_office)$\"](42.22500,-71.02000,42.41500,-70.98500);nwr[\"name\"][\"shop\"](42.22500,-71.02000,42.41500,-70.98500);nwr[\"name\"][\"tourism\"~\"^(hotel|museum|gallery|attraction)$\"](42.22500,-71.02000,42.41500,-70.98500););out center tags;"
+    }
+  ]
+}

@@ -9,11 +9,30 @@
 <script>if(!/\/$|\.html$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NestQ · Case study</title>
-<meta name="claude:search" content="A long-form design case study for NestQ, a student housing website for Boston. Readers scroll through eight sections: overview, problem, research, process, design decisions, final screens, reflections and team credits. Warm beige page with brown and green accents, product screenshots, Figma process boards, an animated timeline and a before and after slider. A portfolio case study or project write-up.">
 <meta name="description" content="How a three-person BU Spark! team designed NestQ, a site that helps students moving to Boston understand a neighborhood before they sign a lease.">
 <meta property="og:title" content="NestQ · Case study">
 <meta property="og:description" content="Know the neighborhood before you sign the lease. The design story behind NestQ, BU Spark! XC475, Fall 2026.">
-<meta property="og:image" content="img/poster-a.webp">
+<!-- Syntax: head tags for search and link previews; every address is absolute.
+     Logic: the canonical link names this page's one public address; sharing previews need an
+     absolute image, so the card is https://nestq.org/share/case-study.jpg (1200 x 630, made by
+     scripts/site/make-share-image.mjs from the brand files), not a relative path.
+     Connection: content/site.mjs lists this page for the sitemap and llms.txt. -->
+<link rel="canonical" href="https://nestq.org/case-study/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="NestQ">
+<meta property="og:url" content="https://nestq.org/case-study/">
+<meta property="og:image" content="https://nestq.org/share/case-study.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="NestQ case study: know the neighborhood before you sign the lease">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Syntax: the card's own title, text and image. Logic (job 4): most preview services fall back to
+     the og: tags above, but some read only these; the values are the same as the og: ones.
+     Connection: tests/site-pages.spec.ts (the case study test) and backend/site-pages.test.mjs. -->
+<meta name="twitter:title" content="NestQ · Case study">
+<meta name="twitter:description" content="Know the neighborhood before you sign the lease. The design story behind NestQ, BU Spark! XC475, Fall 2026.">
+<meta name="twitter:image" content="https://nestq.org/share/case-study.jpg">
+<meta name="twitter:image:alt" content="NestQ case study: know the neighborhood before you sign the lease">
 <link rel="icon" href="img/nestq-mark.svg" type="image/svg+xml">
 <!--
   Syntax: one static page. Styles live in <style>, behaviour in one <script> at the end.

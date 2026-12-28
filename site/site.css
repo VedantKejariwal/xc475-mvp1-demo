@@ -1,0 +1,666 @@
+/*
+  @summary The one stylesheet of NestQ's text pages (guides, 404). Copied to <outDir>/site/site.css.
+  Syntax: plain CSS, custom properties on :root, no @import, no url() to another site. Pages link it
+    with a fingerprint (?v=...), and carry no inline style at all (the CSP forbids it).
+  Logic: the tokens are NestQ's own, copied from src/styles/redesign.css (the v4 interface) and
+    public/case-study/index.html: warm page #f8f4f0, brown #6e5546 for the navigation island and
+    brand moments, forest green #1f6b45 for actions and links, the system font stack the app uses
+    (so a text page downloads no font file), heading sizes 32 / 24 / 18, body 17. Relief is kept
+    to cards and the one button; everything inside a card is flat (.ux-profile.md).
+    Page pattern: article / long-form detail. One eyebrow, one h1, one lead, then sections.
+  Connection: classes are written by scripts/site/template.mjs and blocks.mjs. Checked at 375 px and
+    1280 px. Contrast: body #2e2e2e on #f8f4f0 12.4:1; muted #5f5b57 on #f8f4f0 6.2:1; green
+    #1f6b45 on #f8f4f0 5.9:1 and on white 6.5:1; white on brown #6e5546 6.9:1; white on green 6.5:1.
+*/
+:root {
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --ink: #2e2e2e;
+  --muted: #5f5b57;
+  --line: #e8e1da;
+  --brown: #6e5546;
+  --tan: #f0e6df;
+  --sand: #e5d1c4;
+  --orange: #daa275;
+  --green: #1f6b45;
+  --green-hover: #185a39;
+  --green-pressed: #134a2e;
+  --green-tint: #e6f0ea;
+  --amber-text: #94621c;
+  --amber-tint: #fbf3e4;
+  --page: #f8f4f0;
+  --card: #fff;
+  --shadow-card: 0 1px 0 rgba(0, 0, 0, 0.03), 0 12px 32px rgba(0, 0, 0, 0.05);
+  --radius: 20px;
+  --wrap: 760px;
+}
+
+/* Syntax: a small reset. Logic: border-box sizing, no page-level sideways scroll at 375 px,
+   long words (addresses, URLs) wrap rather than push the page wide. Connection: every page. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: 24px;
+}
+body {
+  margin: 0;
+  font: 400 17px/1.65 var(--font);
+  color: var(--ink);
+  background: var(--page);
+  -webkit-font-smoothing: antialiased;
+  overflow-wrap: break-word;
+}
+img,
+svg {
+  max-width: 100%;
+}
+a {
+  color: var(--green);
+  text-underline-offset: 3px;
+}
+a:hover {
+  color: var(--green-hover);
+}
+/* Syntax: :focus-visible shows only for keyboard focus. Logic: a 3 px outline, never a shadow
+   change alone (.ux-profile.md). Connection: every link, the button, scrollable tables. */
+:focus-visible {
+  outline: 3px solid var(--green);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+.wrap {
+  width: min(var(--wrap), calc(100% - 40px));
+  margin-inline: auto;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+/* Syntax: off-screen until focused. Logic: the first Tab stop jumps past the navigation.
+   Connection: <a class="skip" href="#content"> in template.mjs. */
+.skip {
+  position: absolute;
+  left: -999px;
+  top: 8px;
+  z-index: 10;
+  padding: 10px 16px;
+  background: #fff;
+  border-radius: 10px;
+}
+.skip:focus {
+  left: 16px;
+}
+
+/* Navigation island.
+   Syntax: a centred flex row with a pill radius; on narrow screens it wraps and the radius drops.
+   Logic: the app's brown floating island (src/TopNav.tsx, redesign.css section 3) as plain links:
+     brand mark = Home, white 15 px links, an orange underline under the current section. It is
+     not fixed: a long article should not lose a strip of a small screen. Links are 44 px tall.
+   Connection: siteHeader() in template.mjs. */
+.site-head {
+  padding: 16px 16px 0;
+}
+.nav-island {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0 8px;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
+  min-height: 56px;
+  padding: 4px 12px 4px 20px;
+  background: var(--brown);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 28px;
+  box-shadow:
+    0 10px 28px rgba(89, 69, 58, 0.22),
+    0 2px 6px rgba(89, 69, 58, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+.nav-island a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+}
+.nav-island a:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+}
+.nav-island a:active {
+  background: rgba(255, 255, 255, 0.2);
+}
+.nav-island a:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+  border-radius: 999px;
+}
+.nav-brand {
+  font-weight: 600;
+}
+.nav-brand img {
+  display: block;
+  width: 25px;
+  height: 28px;
+}
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.nav-links a[aria-current="page"] {
+  text-decoration: underline;
+  text-decoration-color: var(--orange);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 8px;
+}
+
+/* Breadcrumbs. Syntax: an inline list with "/" separators drawn by ::before. Logic: small and
+   quiet; the last item is the page itself. Connection: breadcrumbs() in template.mjs. */
+.crumbs {
+  margin: 20px 0 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+.crumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.crumbs li + li::before {
+  content: "/";
+  margin-right: 8px;
+  color: var(--muted);
+}
+.crumbs a,
+.crumbs li[aria-current] {
+  display: inline-block;
+  padding: 11px 0; /* 44 px tall on touch screens */
+}
+
+/* Page head. Syntax: block flow. Logic: one eyebrow (sentence case, not capitals), one h1 at the
+   Figma title size 32 (44 on wide screens, as the app's --text-title), one lead, then the review
+   date. Connection: renderPage() in template.mjs. */
+.page {
+  padding: 8px 0 56px;
+}
+.page-head {
+  margin: 12px 0 28px;
+}
+.kicker {
+  margin: 0 0 8px;
+  color: var(--brown);
+  font-size: 14px;
+  font-weight: 600;
+}
+h1 {
+  margin: 0 0 16px;
+  font-size: 32px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+.lead {
+  margin: 0 0 12px;
+  font-size: 19px;
+  line-height: 1.55;
+}
+.reviewed {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+@media (min-width: 900px) {
+  h1 {
+    font-size: 44px;
+    line-height: 52px;
+  }
+}
+
+/* Prose. Syntax: element selectors inside .prose and the end sections. Logic: headings 24 and 18,
+   a comfortable measure (the 760 px wrap is about 75 characters), lists with room to tap links.
+   Connection: blocks.mjs. */
+.prose > * + * {
+  margin-top: 16px;
+}
+h2 {
+  margin: 44px 0 12px;
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 600;
+}
+h3 {
+  margin: 28px 0 8px;
+  font-size: 18px;
+  line-height: 26px;
+  font-weight: 600;
+}
+p {
+  margin: 0 0 16px;
+}
+ul,
+ol {
+  margin: 0 0 16px;
+  padding-left: 22px;
+}
+.page li + li {
+  margin-top: 6px;
+}
+code {
+  font: 0.9em var(--mono);
+  background: var(--tan);
+  padding: 1px 5px;
+  border-radius: 5px;
+}
+.code {
+  margin: 0 0 16px;
+  padding: 16px;
+  overflow-x: auto;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.55;
+}
+.code code {
+  background: none;
+  padding: 0;
+}
+
+/* Figures: tables and charts.
+   Syntax: .table-wrap is the only sideways-scrolling box, and only when a table is wider than a
+     phone; it is focusable so a keyboard can scroll it.
+   Logic: a white card with a hairline (border first, then the soft shadow); numbers right-read
+     with tabular figures; the caption is the figure's title.
+   Connection: tableHtml() and the bars renderer in blocks.mjs. */
+.figure {
+  margin: 24px 0;
+  padding: 20px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+}
+.table-wrap {
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  line-height: 1.45;
+  font-variant-numeric: tabular-nums;
+}
+caption,
+figcaption {
+  margin-bottom: 12px;
+  text-align: left;
+  font-size: 16px;
+  font-weight: 600;
+}
+th,
+td {
+  padding: 10px 12px 10px 0;
+  text-align: left;
+  vertical-align: top;
+  border-top: 1px solid var(--line);
+}
+thead th {
+  border-top: 0;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 600;
+}
+tbody th {
+  font-weight: 600;
+}
+.table-note,
+.figure-source {
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* Bar chart.
+   Syntax: a three-column grid per row: label, bar (an <svg> that fills its column), value. The
+     bar's colours are set on the SVG rect classes with `fill`.
+   Logic: one series, so one colour (forest green) on a tan track; labels and values are text in
+     the ink colour, never the bar colour; values are right beside the bars, so no axis is needed.
+     The value column has a fixed width so every bar in a chart is drawn on the same scale.
+     On a phone the label sits above its bar. Connection: renderers.bars in blocks.mjs. */
+.bar-rows {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.bar-row {
+  display: grid;
+  grid-template-columns: minmax(96px, 30%) 1fr 104px;
+  align-items: center;
+  gap: 4px 12px;
+  padding: 6px 0;
+  font-size: 15px;
+}
+.page .bar-row + .bar-row {
+  margin-top: 0;
+}
+.bar {
+  display: block;
+  height: 14px;
+}
+.bar-track {
+  fill: var(--tan);
+}
+.bar-fill {
+  fill: var(--green);
+}
+.bar-value {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+.bar-note {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 400;
+}
+.bars-table {
+  margin-top: 12px;
+  font-size: 14px;
+}
+.bars-table summary {
+  display: inline-block;
+  padding: 11px 0;
+  color: var(--green);
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.bars-table caption {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+@media (max-width: 520px) {
+  .bar-row {
+    grid-template-columns: 1fr 96px;
+  }
+  .bar-label {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Stat tiles. Syntax: an auto-fit grid of flat tiles inside no card. Logic: the value is the
+   hero (26 px), the label above it, a short note under it. Connection: renderers.facts. */
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(156px, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+}
+.fact {
+  padding: 16px 18px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+.fact dt {
+  color: var(--muted);
+  font-size: 14px;
+}
+.fact dd {
+  margin: 4px 0 0;
+}
+.fact-value {
+  display: block;
+  font-size: 26px;
+  line-height: 32px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.fact-note {
+  display: block;
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+/* Callouts. Syntax: a tinted box with a left rule; the tone class changes the tint.
+   Logic: the title says what kind of note it is, so colour is never the only signal. Amber for
+     limits, green tint for notes, tan for legal notes. Connection: renderers.callout. */
+.callout {
+  margin: 24px 0;
+  padding: 16px 18px;
+  background: var(--green-tint);
+  border-left: 4px solid var(--green);
+  border-radius: 12px;
+}
+.callout p {
+  margin: 0;
+}
+.callout .callout-title {
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+.callout-limit {
+  background: var(--amber-tint);
+  border-left-color: var(--amber-text);
+}
+.callout-legal {
+  background: var(--tan);
+  border-left-color: var(--brown);
+}
+
+/* Pros and cons. Syntax: two columns that stack on a phone. Logic: two flat panels with their
+   own headings; no relief inside. Connection: renderers.proscons. */
+.proscons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+}
+.pc {
+  padding: 16px 18px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+.pc h3 {
+  margin: 0 0 8px;
+}
+.pc ul {
+  margin: 0;
+}
+
+/* Steps and glossary. Syntax: ordinary lists. Logic: a bold step title then its text; glossary
+   terms in bold with the respelling beside them. Connection: renderers.steps, renderers.glossary. */
+.steps li + li {
+  margin-top: 14px;
+}
+.steps p {
+  margin: 0;
+}
+.step-title {
+  font-weight: 600;
+}
+.glossary {
+  margin: 24px 0;
+}
+.term {
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+}
+.term dt {
+  font-weight: 600;
+}
+.say {
+  margin-left: 6px;
+  color: var(--brown);
+  font-weight: 500;
+}
+.term dd {
+  margin: 4px 0 0;
+}
+.term-source {
+  display: block;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* Link lists (related pages, link blocks, 404). Syntax: a plain list without bullets; each link is
+   a 44 px row with an optional one-line note. Logic: real links, easy to tap. Connection:
+   renderers.links, relatedSection(), renderNotFound(). */
+.link-list {
+  padding: 0;
+  list-style: none;
+}
+.link-list li {
+  padding: 4px 0 10px;
+  border-top: 1px solid var(--line);
+}
+.page .link-list li + li {
+  margin-top: 0;
+}
+.link-list a {
+  display: inline-block;
+  padding: 9px 0; /* 44 px tall on touch screens */
+  font-weight: 600;
+}
+.link-note {
+  display: block;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+/* The one button. Syntax: a link styled as the app's primary button. Logic: forest green, white
+   text, raised a little on hover and pressed in while held (100 to 150 ms); the motion is dropped
+   for people who ask for reduced motion. Connection: page.cta in renderPage(). */
+.cta {
+  margin: 36px 0 8px;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 24px;
+  background: var(--green);
+  color: #fff;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    background-color 150ms ease-out,
+    box-shadow 150ms ease-out,
+    transform 100ms ease-out;
+}
+.button:hover {
+  background: var(--green-hover);
+  color: #fff;
+  box-shadow: 0 6px 16px rgba(31, 107, 69, 0.28);
+}
+.button:active {
+  background: var(--green-pressed);
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.18);
+  transform: translateY(1px);
+}
+@media (prefers-reduced-motion: reduce) {
+  .button {
+    transition: none;
+  }
+  .button:active {
+    transform: none;
+  }
+}
+
+/* Sources. Syntax: a quiet list at the end. Logic: name, date and licence of every source, in
+   smaller type. Connection: sourcesSection(). */
+.sources ul {
+  padding-left: 20px;
+  font-size: 15px;
+}
+.licence {
+  color: var(--muted);
+}
+
+/* Footer. Syntax: a tan band with a responsive grid of link columns. Logic: every section of the
+   site, then what the numbers are, then the name and tagline. Connection: siteFooter(). */
+.site-foot {
+  padding: 40px 0 48px;
+  background: var(--tan);
+  border-top: 1px solid var(--line);
+  font-size: 15px;
+}
+.site-foot .wrap {
+  width: min(1040px, calc(100% - 40px));
+}
+.foot-cols {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 24px;
+}
+.foot-col h2 {
+  margin: 0 0 8px;
+  font-size: 15px;
+  line-height: 24px;
+}
+.foot-col ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.foot-col a {
+  display: inline-block;
+  padding: 10px 0; /* 44 px tall on touch screens */
+  color: var(--ink);
+}
+.foot-limits {
+  margin: 28px 0 8px;
+  max-width: 760px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.foot-brand {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* Print. Syntax: @media print. Logic: a guide is worth printing: drop the navigation and the
+   footer links, keep the text and the sources. Connection: every text page. */
+@media print {
+  .site-head,
+  .site-foot .foot-cols,
+  .skip,
+  .cta {
+    display: none;
+  }
+  body {
+    background: #fff;
+  }
+}

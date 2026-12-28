@@ -1,3 +1,14 @@
 {
-  "mapNext": "on"
+  "mapNext": "on",
+  "greaterBoston": "off",
+  "campuses": "off",
+  "phoneFull": "off",
+  "smoothNext": "off",
+  "skyline": "off",
+  "landmarks": "off",
+  "controllerNext": "off",
+  "tintLevels": "off",
+  "buBus": "off",
+  "filterBy": "off",
+  "placeCardsPlus": "off"
 }
