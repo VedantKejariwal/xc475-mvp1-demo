@@ -93,19 +93,19 @@ w.f64(upm);</code></pre>
 <p>Everything a visitor gets is set in one config file, <code>src/map/nextConfig.ts</code>. The site also publishes a small JSON file, <code>site-flags.json</code>, that every page load reads. Changing one word in the published file turns the 3D map off for new page loads within about a minute, or turns one preview on, with no build. If the file is missing, broken or slow (two seconds), the map stays on: a failed check must never take the map away.</p>
 <pre class="code" tabindex="0" data-lang="json"><code>{
   &quot;mapNext&quot;: &quot;on&quot;,
-  &quot;greaterBoston&quot;: &quot;off&quot;,
-  &quot;campuses&quot;: &quot;off&quot;,
-  &quot;phoneFull&quot;: &quot;off&quot;,
-  &quot;smoothNext&quot;: &quot;off&quot;,
-  &quot;skyline&quot;: &quot;off&quot;,
-  &quot;landmarks&quot;: &quot;off&quot;,
-  &quot;controllerNext&quot;: &quot;off&quot;,
-  &quot;tintLevels&quot;: &quot;off&quot;,
+  &quot;greaterBoston&quot;: &quot;on&quot;,
+  &quot;campuses&quot;: &quot;on&quot;,
+  &quot;phoneFull&quot;: &quot;on&quot;,
+  &quot;smoothNext&quot;: &quot;on&quot;,
+  &quot;skyline&quot;: &quot;on&quot;,
+  &quot;landmarks&quot;: &quot;on&quot;,
+  &quot;controllerNext&quot;: &quot;on&quot;,
+  &quot;tintLevels&quot;: &quot;on&quot;,
   &quot;buBus&quot;: &quot;off&quot;,
-  &quot;filterBy&quot;: &quot;off&quot;,
-  &quot;placeCardsPlus&quot;: &quot;off&quot;
+  &quot;filterBy&quot;: &quot;on&quot;,
+  &quot;placeCardsPlus&quot;: &quot;on&quot;
 }</code></pre>
-<p>That is the file as it stands in the repository: the 3D map on, and 11 of 11 preview switches off. For one switch, the strongest answer wins: the address of the visit, then the published file, then the config.</p>
+<p>That is the file as it stands in the repository: the 3D map on, and 1 of 11 preview switches off. For one switch, the strongest answer wins: the address of the visit, then the published file, then the config.</p>
 <pre class="code" tabindex="0" data-lang="ts"><code>out[id] = one === &quot;on&quot; ? true : one === &quot;off&quot; ? false : all === &quot;greater&quot; ? true : all === &quot;off&quot; ? false : file === &quot;on&quot; ? true : file === &quot;off&quot; ? false : config.preview[id];</code></pre>
 <p>The switches are frozen when the map mounts, so they cannot change in the middle of a visit. Visitors have no control over any of this. The address overrides exist for the team's own testing.</p>
 <h2 id="csp">A strict content security policy on a static host</h2>
