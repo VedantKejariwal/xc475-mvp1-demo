@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "what": "MBTA route shapes and colours for the map's transit lines: subway, light rail, Commuter Rail, Silver Line and bus routes inside the map's region.",
+  "source": {
+    "name": "Massachusetts Bay Transportation Authority, V3 API",
+    "url": "https://api-v3.mbta.com",
+    "endpoints": [
+      "/routes?filter[type]=0,1,2,3",
+      "/route_patterns?filter[route]=…&include=representative_trip.shape"
+    ],
+    "docs": "https://www.mbta.com/developers/v3-api"
+  },
+  "license": "MassDOT Developers License Agreement (https://www.mbta.com/developers/license-agreement). Credit shown on the map: \"Data provided by MassDOT/MBTA\".",
+  "retrievedAt": "2026-12-30T20:00:37.435Z",
+  "observedAt": "The MBTA's current schedule on the retrieval date; shapes are the representative trip of each route pattern with typicality 1 (the route's normal patterns).",
+  "method": "Cut to [-71.205,42.215,-70.91,42.425]; simplified to 2.5 m; coordinates to 5 decimals. `draw`: lines of one colour sharing a track or road within 9 m are kept once; train colours within 14 m of each other get a side-by-side slot. Nothing is invented: a route without a normal pattern in the region is left out.",
+  "counts": {
+    "routes": 159,
+    "trains": 27,
+    "buses": 132,
+    "frequentBuses": 19,
+    "drawnPieces": 760
+  },
+  "files": {
+    "lines.json": {
+      "bytes": 182789,
+      "sha256": "a6e6b7f67747dfd2b5bac3f84e33f9166f5ca0aa0e51a4f9900a55df190954ba"
+    }
+  }
+}

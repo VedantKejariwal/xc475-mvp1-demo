@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "what": "Plain low blocks standing for the buildings outside the five areas, for the Home page's small map.",
+  "source": {
+    "name": "This repository's far building tiles, public/region/f (see public/region/manifest.json for their sources and licences: MassGIS, City of Boston, City of Cambridge, Town of Brookline, OpenStreetMap contributors)",
+    "builtAt": "2026-12-25T06:03:10.641Z"
+  },
+  "license": "As the building tiles: see public/region/manifest.json. OpenStreetMap data © OpenStreetMap contributors, ODbL.",
+  "retrievedAt": "2026-12-25T06:03:10.641Z",
+  "builtAt": "2026-12-30T19:52:24.471Z",
+  "method": "Each zoom-15 tile is cut into 8 x 8 squares. Buildings under 30 m whose box centre lies in a square become one square block at their area-weighted centre: floor area = the sum of their footprint areas (at most 92% of the square), height = their area-weighted height, whole metres, at least 4. Buildings of 30 m and more keep their far-tile outline and height. The five areas (fenway, allston, brighton, mission-hill, back-bay) are left out. Coordinates to 5 decimals. Far tiles leave out buildings under 90 m² that are under 15 m, so the blocks do too.",
+  "counts": {
+    "buildingsRead": 82493,
+    "blocks": 8503,
+    "towers": 827,
+    "files": 9,
+    "bytes": 2130011
+  },
+  "files": {
+    "1238/1514": {
+      "blocks": 913,
+      "bytes": 213592,
+      "sha256": "aa1241e30159c257a026805f79c33a08f54f3bc296f3a9da7c37e4dd35cde10f"
+    },
+    "1238/1515": {
+      "blocks": 1861,
+      "bytes": 419456,
+      "sha256": "b1fb8ff3782d07627777f44e16a8ed1c7dee9f9a259cfdad5f2a3ce4023553fa"
+    },
+    "1238/1516": {
+      "blocks": 1812,
+      "bytes": 398619,
+      "sha256": "679bcc3afa32a358ea83fadc326fcc68bd69c2dcfdc2c9c238f5f35e0927f9a4"
+    },
+    "1239/1514": {
+      "blocks": 1138,
+      "bytes": 279139,
+      "sha256": "a8d056a1f4b91b6f2889ee5a55a3b89a0d0b279bca21c57ab9db282177a9e054"
+    },
+    "1239/1515": {
+      "blocks": 2508,
+      "bytes": 577055,
+      "sha256": "1452eaecd907c897b383519ee335f76603887b1817b064f2f75701204e1ea10f"
+    },
+    "1239/1516": {
+      "blocks": 889,
+      "bytes": 195955,
+      "sha256": "d7b7b78081de903410e08c6a1e1243f3fa1ca99bdc017b95c51c7f2731306ff8"
+    },
+    "1240/1514": {
+      "blocks": 140,
+      "bytes": 30884,
+      "sha256": "3ea2b510e8069688651605ebfa8c0ae4e5eb68f35abe0695bf07279dd4a39b6b"
+    },
+    "1240/1515": {
+      "blocks": 64,
+      "bytes": 14162,
+      "sha256": "31fc93e9c67588e0ce7512816706d9f5a0dbda42c59065dc950d4ce30facb436"
+    },
+    "1241/1515": {
+      "blocks": 5,
+      "bytes": 1149,
+      "sha256": "bad400109b9d71a57449c1c9c6f1941550899cb07cdd4ef3d620aeabae5ffdb2"
+    }
+  }
+}

@@ -10,5 +10,8 @@
   "tintLevels": "on",
   "buBus": "off",
   "filterBy": "on",
-  "placeCardsPlus": "on"
+  "placeCardsPlus": "on",
+  "transitLines": "on",
+  "natureLook": "on",
+  "homeNeighbours": "on"
 }
