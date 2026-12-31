@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-31T09:11:08.300Z",
+ "builtAt": "2026-12-31T09:28:34.168Z",
  "what": "Place cards for the new kinds of places (famous places, campus buildings, stations and stops, parks, historic and public buildings, places of worship) and written cards for ordinary shops and food places.",
  "method": "Each fact and each sentence passed backend/places-check.mjs against exact passages saved from the cited pages (backend/data/places-plus/written/). Wording is published only after a second helper's review. Stored passages are never published.",
  "sources": [
@@ -335,27 +335,28 @@
    "name": "Web pages read by helpers with scripts/places/page.mjs, cited per place",
    "url": null,
    "licence": "Each page belongs to its publisher; only facts and our own wording are published, with a link",
-   "pages": 905,
-   "retrievedAt": "2026-12-31T09:10:47.050Z",
+   "pages": 1071,
+   "retrievedAt": "2026-12-31T09:28:33.610Z",
    "observedAt": "each source's `retrieved` day (the day the page was read)"
   }
  ],
  "counts": {
   "rows": 7726,
   "cards": 4133,
-  "written": 2925,
-  "withDescription": 654,
-  "withGoodToKnow": 285,
+  "written": 3111,
+  "withDescription": 814,
+  "withGoodToKnow": 289,
   "awaitingReview": 0,
-  "knownFactsOnly": 1208,
+  "knownFactsOnly": 1022,
   "stops": 2094,
   "shopsMerged": 175,
   "byStatus": {
-   "full": 88,
-   "partial": 572,
-   "closed": 3,
-   "known-facts": 2804,
-   "osm-only": 666
+   "full": 101,
+   "partial": 704,
+   "closed": 4,
+   "known-facts": 2685,
+   "osm-only": 620,
+   "unconfirmed": 19
   },
   "byCategory": {
    "museum": 53,
@@ -384,8 +385,8 @@
  "files": [
   {
    "file": "places-plus/allston.json",
-   "sha256": "dd5605c1fb10b6848303deab7b791fc03f2bbb0bec0d77cb442c3e5553328f49",
-   "bytes": 35044,
+   "sha256": "6daec3794e3cf395e0e1273ad8f9ddd7dfaa3399620f7cb94946e00204afdd6b",
+   "bytes": 37455,
    "places": 52
   },
   {
@@ -396,8 +397,8 @@
   },
   {
    "file": "places-plus/back-bay.json",
-   "sha256": "26b0b6997638ad814bd79b4ea1c487e01db708bf56ed5a6238d8166ab9e22572",
-   "bytes": 53675,
+   "sha256": "c266b45755472ac0be32a56b20f398b4c46a7f448d7504c91a05d0466d3d6f25",
+   "bytes": 54836,
    "places": 59
   },
   {
@@ -408,8 +409,8 @@
   },
   {
    "file": "places-plus/bay-village.json",
-   "sha256": "e0639ee4e2052c1bfbb79c41ddb06de77ef8fb99ca5730ad79e30993514f1389",
-   "bytes": 6164,
+   "sha256": "d4c046978c8a8196edd5000a3401cc28cc89446afcf0a467dd3bf698c2bd4fbe",
+   "bytes": 6975,
    "places": 8
   },
   {
@@ -420,8 +421,8 @@
   },
   {
    "file": "places-plus/beacon-hill.json",
-   "sha256": "eab45fb4a20a1972a9e06192840e09d1da84092f40b38d35c526badead1b014c",
-   "bytes": 43460,
+   "sha256": "6df58d6f46427949ecd31dfb823efa3bdca09466658d5494d73d0cc2f2864a5b",
+   "bytes": 44225,
    "places": 47
   },
   {
@@ -432,8 +433,8 @@
   },
   {
    "file": "places-plus/brighton.json",
-   "sha256": "3b1c59426688ca3ecb3d7ceca3881c96c3f71d2ac0a9b3a3bde0102ac07c10eb",
-   "bytes": 54949,
+   "sha256": "150f5eea54b08cf30f25f8ce791df85292afcfb4d7e0319f2a3f502b54871541",
+   "bytes": 58303,
    "places": 75
   },
   {
@@ -444,8 +445,8 @@
   },
   {
    "file": "places-plus/brookline.json",
-   "sha256": "563ea8941fc2797c176ef511817936b4004eb8396005215ae8854da0a95142d1",
-   "bytes": 93265,
+   "sha256": "7cfe4c186f65eccf5ec109a9b4e451bb13a5e4dd249649fe5a483d4b05ca64bb",
+   "bytes": 100270,
    "places": 140
   },
   {
@@ -456,8 +457,8 @@
   },
   {
    "file": "places-plus/cambridge.json",
-   "sha256": "58f2fc3ba7ccbc177bd7a648ae245af3539bc191d1d06237150dec8f4d016b6b",
-   "bytes": 238602,
+   "sha256": "1df6bf1b7f8e7dd8c53b57d90eda3b9fe01e84b7d8f6ee8e94903163241597fb",
+   "bytes": 248809,
    "places": 344
   },
   {
@@ -468,8 +469,8 @@
   },
   {
    "file": "places-plus/charlestown.json",
-   "sha256": "5d5dc6c3b87826bcf4035a4f394c5a268baef445cff73e3ddd332426b5c9ed75",
-   "bytes": 54123,
+   "sha256": "4da93567ba9b88c7f820a7dc4c75a410a6497dc93c0a40d341726ed514218e70",
+   "bytes": 57393,
    "places": 76
   },
   {
@@ -480,8 +481,8 @@
   },
   {
    "file": "places-plus/chinatown.json",
-   "sha256": "1d4280611f9ba5a5a97094a3bde49a2f6397fdf8f7393f0890285e783d139cbe",
-   "bytes": 8768,
+   "sha256": "ad95044bef29fb487329e484b5fd86946250f8f38d29c1fc29883c11d4ab93a4",
+   "bytes": 9414,
    "places": 13
   },
   {
@@ -492,8 +493,8 @@
   },
   {
    "file": "places-plus/dorchester.json",
-   "sha256": "ac4df73786eb3d2fa9180a899a6b01cd75a8e45893ef44d00b7e525a0d16392c",
-   "bytes": 135696,
+   "sha256": "038988a68a0fe9f1376bc3116721e104afd93f244df370d0116ad72b693a3eb9",
+   "bytes": 153640,
    "places": 208
   },
   {
@@ -504,8 +505,8 @@
   },
   {
    "file": "places-plus/downtown.json",
-   "sha256": "104f437d23057afe1e2b5dbfab67b3875abb58bd39dec843a5f455832231a9fe",
-   "bytes": 119427,
+   "sha256": "7db6adc46796c229fb13fcaa21fa44792726b89ae0b9a8ad4dcbaf75e8c31c56",
+   "bytes": 119934,
    "places": 128
   },
   {
@@ -516,8 +517,8 @@
   },
   {
    "file": "places-plus/east-boston.json",
-   "sha256": "1b2738b8e504f3a767691ee60f8097798f80c38a277d396a2892b70dd7789afc",
-   "bytes": 65705,
+   "sha256": "61b50b22d1603d1b7afb0dc6a4033c54f9b29e77fbf177af72a1cf06d756d2a9",
+   "bytes": 71696,
    "places": 99
   },
   {
@@ -528,8 +529,8 @@
   },
   {
    "file": "places-plus/fenway.json",
-   "sha256": "d1fb6b19725fa20a4de2425a51fdca238bcddbba7c290d333026f05014379622",
-   "bytes": 57023,
+   "sha256": "5b86a573d30ac7a1d35705f0785b4b48cae994ab8733124c85a496f0ad848588",
+   "bytes": 58667,
    "places": 69
   },
   {
@@ -552,8 +553,8 @@
   },
   {
    "file": "places-plus/hyde-park.json",
-   "sha256": "694403895295985209b298903b1944df5e50db49c896911fd1ff8660d25a77b5",
-   "bytes": 37395,
+   "sha256": "c39a998683245cd7e969002d21763fc5468e9934d09c9d558b98a7096a88d498",
+   "bytes": 42559,
    "places": 63
   },
   {
@@ -564,8 +565,8 @@
   },
   {
    "file": "places-plus/jamaica-plain.json",
-   "sha256": "5c85004aae2ffc26ebb1579f045b17ee7d4da934d2e705bf79af07ce32e8af81",
-   "bytes": 58856,
+   "sha256": "e52fad31d5fcdae02387d0cedca45504236333f4d801a992c18cc83591f3989f",
+   "bytes": 68313,
    "places": 100
   },
   {
@@ -600,8 +601,8 @@
   },
   {
    "file": "places-plus/mattapan.json",
-   "sha256": "274f4c4e5a69c5735ba508f57764c775cf6e6b6b4553461655d4858d24228a19",
-   "bytes": 31900,
+   "sha256": "99cb8987a300f56b2c96db54edd075f2dfcd5c21e052064743da9a6d7ef5f2d2",
+   "bytes": 35106,
    "places": 44
   },
   {
@@ -618,8 +619,8 @@
   },
   {
    "file": "places-plus/mission-hill.json",
-   "sha256": "5eb8b89048dba7d8ec3fe96d91fbf84eaa7d0647b8d63c7f18522729dc365a96",
-   "bytes": 28994,
+   "sha256": "8433ab643eb68bd6fb134ba44b249cfc4d1c4e18d24e5134f361a10b39ae35bd",
+   "bytes": 31836,
    "places": 36
   },
   {
@@ -630,8 +631,8 @@
   },
   {
    "file": "places-plus/north-end.json",
-   "sha256": "96a094a1167211e26515442bd447ecabb1e58d1151c40fbdd70e70afdbdbaa69",
-   "bytes": 21119,
+   "sha256": "d37a31f4f47ee953456e437dbc32e98faf5ff3a913dbb3220d6a1521dc5ab371",
+   "bytes": 22165,
    "places": 34
   },
   {
@@ -642,8 +643,8 @@
   },
   {
    "file": "places-plus/roslindale.json",
-   "sha256": "235eeffb53ab5cb08e8a2587505956294dd456dd8ff5ac45c5ac4a9e4599a569",
-   "bytes": 25947,
+   "sha256": "c2b16ea8ad8ad324d5b3b5b8bf460cee249d7c9abc37747a95a0871a3b4def00",
+   "bytes": 30194,
    "places": 38
   },
   {
@@ -654,8 +655,8 @@
   },
   {
    "file": "places-plus/roxbury.json",
-   "sha256": "ed05961f1f8933eeb64219128925321eebe6d1860f212d16fca6016a1a66e3c1",
-   "bytes": 95844,
+   "sha256": "30c707804464b5b4f32a8a23de8ee170aba1bc20920c1edca7ed9a0946b47d7d",
+   "bytes": 104484,
    "places": 151
   },
   {
@@ -666,8 +667,8 @@
   },
   {
    "file": "places-plus/south-boston.json",
-   "sha256": "a976fb1e1c23be075dad784c7bae1cf93c816b817f6596895f33f9673baea560",
-   "bytes": 45245,
+   "sha256": "9cc36051dd76a0ed43992702dcbefb35fa59441f40be97198b3f58835b321fba",
+   "bytes": 48777,
    "places": 58
   },
   {
@@ -690,8 +691,8 @@
   },
   {
    "file": "places-plus/south-end.json",
-   "sha256": "5ecfad3bd2bb54a6295399105ed897d044f01d219ad89756be580f860035ff87",
-   "bytes": 32643,
+   "sha256": "4300c2776daf6a42548055c977c4b870a4a97b260847e02c9e7f6506eb519784",
+   "bytes": 36113,
    "places": 59
   },
   {
@@ -714,8 +715,8 @@
   },
   {
    "file": "places-plus/west-roxbury.json",
-   "sha256": "37018f5e34463d15dee62c404df50c672bc2e7247fcc49aa1b2b6d9a14e6abf2",
-   "bytes": 36546,
+   "sha256": "7522a8cdb5e98815f4aacb511caf869138130e7ee97807de4e3f2a63b26852a6",
+   "bytes": 39281,
    "places": 50
   },
   {
@@ -747,8 +748,8 @@
   },
   {
    "file": "places-plus/index.json",
-   "sha256": "d8700c08aa93d0571129a4e40bfe48c3ba1a211ce4b34bf9199e2e7de38c45d9",
-   "bytes": 22793,
+   "sha256": "0264c499a2c6a4992b84488642847d75bc6012cca06dbfaaa34930bdd42c0874",
+   "bytes": 22816,
    "places": 4133
   }
  ]
