@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-28T05:46:35.763Z",
+ "builtAt": "2026-12-31T09:11:08.300Z",
  "what": "Place cards for the new kinds of places (famous places, campus buildings, stations and stops, parks, historic and public buildings, places of worship) and written cards for ordinary shops and food places.",
  "method": "Each fact and each sentence passed backend/places-check.mjs against exact passages saved from the cited pages (backend/data/places-plus/written/). Wording is published only after a second helper's review. Stored passages are never published.",
  "sources": [
@@ -214,38 +214,38 @@
   {
    "name": "Worklist 5-historic",
    "file": "backend/data/places-plus/worklists/5-historic.json",
-   "rows": 185,
-   "builtAt": "2026-12-28T05:46:20.232Z",
+   "rows": 181,
+   "builtAt": "2026-12-31T09:11:02.331Z",
    "sources": [
     {
      "name": "OpenStreetMap (civic) via the Overpass API",
      "url": "https://overpass.openstreetmap.fr/api/interpreter",
      "licence": "© OpenStreetMap contributors. Open Data Commons Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright",
-     "retrievedAt": "2026-12-25T06:46:40.167Z",
-     "observedAt": "2026-12-25T06:45:58Z",
-     "sha256": "a5a25a47f16bde3ecefc8f3d397f97736c261d7f9b685744db8935d58c9ce36e"
+     "retrievedAt": "2026-12-31T09:11:00.953Z",
+     "observedAt": "2026-12-31T09:08:52Z",
+     "sha256": "7773e26fc8ac87bfede5b343ee78ffc55ad8781c3d45fc7d3d57b6797c741aed"
     },
     {
      "name": "OpenStreetMap (buildings) via the Overpass API",
      "url": "https://overpass.openstreetmap.fr/api/interpreter",
      "licence": "© OpenStreetMap contributors. Open Data Commons Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright",
-     "retrievedAt": "2026-12-25T06:44:20.756Z",
-     "observedAt": "2026-12-25T06:42:47Z",
-     "sha256": "e0e08e8d1bef5eb1f8d91fb771358b2777b26fd1843b06f1ffa9d2ebdbf553ff"
+     "retrievedAt": "2026-12-31T09:11:01.304Z",
+     "observedAt": "2026-12-31T09:08:52Z",
+     "sha256": "d88ba2b1f6199ecb59a13acb944f79e5bf9449254de3c2484a052a560b17b01d"
     },
     {
      "name": "OpenStreetMap (heritage) via the Overpass API",
      "url": "https://overpass.openstreetmap.fr/api/interpreter",
      "licence": "© OpenStreetMap contributors. Open Data Commons Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright",
-     "retrievedAt": "2026-12-25T07:03:52.847Z",
-     "observedAt": "2026-12-25T07:02:21Z",
-     "sha256": "06e20cc84a284ca73974f0648bee0ccce23be5356b35e985bfaa9722650d03a0"
+     "retrievedAt": "2026-12-31T09:11:01.576Z",
+     "observedAt": "2026-12-31T09:08:52Z",
+     "sha256": "656ab24366e43e787f7c16efaa70ec2bcf7501a9e80d333891bd375e61220286"
     },
     {
      "name": "Boston Landmarks Commission (BLC) Landmarks, City of Boston open data",
      "url": "https://data.boston.gov/dataset/92137315-e846-4c75-8c3d-2b7e93e38d03/resource/3660f6e1-4633-4c9f-aa21-1e6939626069/download/boston_landmarks_commission_blc_landmarks.geojson",
      "licence": "Open Data Commons Public Domain Dedication and License (PDDL)",
-     "retrievedAt": "2026-12-25T07:04:47.533Z",
+     "retrievedAt": "2026-12-31T09:11:02.220Z",
      "observedAt": null,
      "sha256": "7a731e7cfb22b975b584eeceb4796531aaccf7466fb590589825f7b77d0ab9a2"
     }
@@ -335,27 +335,27 @@
    "name": "Web pages read by helpers with scripts/places/page.mjs, cited per place",
    "url": null,
    "licence": "Each page belongs to its publisher; only facts and our own wording are published, with a link",
-   "pages": 824,
-   "retrievedAt": "2026-12-28T05:46:35.187Z",
+   "pages": 905,
+   "retrievedAt": "2026-12-31T09:10:47.050Z",
    "observedAt": "each source's `retrieved` day (the day the page was read)"
   }
  ],
  "counts": {
-  "rows": 7730,
-  "cards": 4137,
-  "written": 2840,
-  "withDescription": 579,
-  "withGoodToKnow": 276,
+  "rows": 7726,
+  "cards": 4133,
+  "written": 2925,
+  "withDescription": 654,
+  "withGoodToKnow": 285,
   "awaitingReview": 0,
-  "knownFactsOnly": 1297,
+  "knownFactsOnly": 1208,
   "stops": 2094,
   "shopsMerged": 175,
   "byStatus": {
-   "full": 87,
-   "partial": 498,
+   "full": 88,
+   "partial": 572,
    "closed": 3,
    "known-facts": 2804,
-   "osm-only": 745
+   "osm-only": 666
   },
   "byCategory": {
    "museum": 53,
@@ -370,7 +370,7 @@
    "station": 18,
    "beach": 10,
    "playground": 182,
-   "historic": 184,
+   "historic": 180,
    "government": 150,
    "school": 144,
    "worship": 300
@@ -379,12 +379,12 @@
  "oneCardPerPlace": {
   "merged": 2,
   "leftOut": 0,
-  "orphans": 4
+  "orphans": 8
  },
  "files": [
   {
    "file": "places-plus/allston.json",
-   "sha256": "1a3dac30c7c992752cf5d8a81f8455bc9e2878f4562a87dd770986478149fb1f",
+   "sha256": "dd5605c1fb10b6848303deab7b791fc03f2bbb0bec0d77cb442c3e5553328f49",
    "bytes": 35044,
    "places": 52
   },
@@ -396,8 +396,8 @@
   },
   {
    "file": "places-plus/back-bay.json",
-   "sha256": "de82f6204e3b6ed0f5db00e119fc7e018642284a39bda88e0a70dc4a201663d8",
-   "bytes": 47679,
+   "sha256": "26b0b6997638ad814bd79b4ea1c487e01db708bf56ed5a6238d8166ab9e22572",
+   "bytes": 53675,
    "places": 59
   },
   {
@@ -408,7 +408,7 @@
   },
   {
    "file": "places-plus/bay-village.json",
-   "sha256": "1bafbca4c1af58b56c9b32a8d56209c0b9a2c795f72bf6052ee89427aafd0934",
+   "sha256": "e0639ee4e2052c1bfbb79c41ddb06de77ef8fb99ca5730ad79e30993514f1389",
    "bytes": 6164,
    "places": 8
   },
@@ -420,9 +420,9 @@
   },
   {
    "file": "places-plus/beacon-hill.json",
-   "sha256": "b1628ded468fd38895d38b5bac2e3ec56f787b33916b30b6f3e4cb3bbea1bdb0",
-   "bytes": 36179,
-   "places": 48
+   "sha256": "eab45fb4a20a1972a9e06192840e09d1da84092f40b38d35c526badead1b014c",
+   "bytes": 43460,
+   "places": 47
   },
   {
    "file": "places-plus/beacon-hill.stops.json",
@@ -432,8 +432,8 @@
   },
   {
    "file": "places-plus/brighton.json",
-   "sha256": "1b9455807ca13bbceef58f120cf6de8a6f8ba2d6ebd804d5428860ee067eb1b1",
-   "bytes": 54338,
+   "sha256": "3b1c59426688ca3ecb3d7ceca3881c96c3f71d2ac0a9b3a3bde0102ac07c10eb",
+   "bytes": 54949,
    "places": 75
   },
   {
@@ -444,8 +444,8 @@
   },
   {
    "file": "places-plus/brookline.json",
-   "sha256": "6371b5df81a7979f3195a0542d1d11ebaabe7bfff743d69fc7f2d7adf9672a57",
-   "bytes": 92458,
+   "sha256": "563ea8941fc2797c176ef511817936b4004eb8396005215ae8854da0a95142d1",
+   "bytes": 93265,
    "places": 140
   },
   {
@@ -456,8 +456,8 @@
   },
   {
    "file": "places-plus/cambridge.json",
-   "sha256": "f65be1e9f64ff7c1bf763ad00ad9837a04ee6199a5023a284a742981536807f9",
-   "bytes": 233616,
+   "sha256": "58f2fc3ba7ccbc177bd7a648ae245af3539bc191d1d06237150dec8f4d016b6b",
+   "bytes": 238602,
    "places": 344
   },
   {
@@ -468,9 +468,9 @@
   },
   {
    "file": "places-plus/charlestown.json",
-   "sha256": "8743fac8bd142e5558ffaeedd2e5aac0cc0e2631fd316af079c14c3a0ddfca1d",
-   "bytes": 51571,
-   "places": 78
+   "sha256": "5d5dc6c3b87826bcf4035a4f394c5a268baef445cff73e3ddd332426b5c9ed75",
+   "bytes": 54123,
+   "places": 76
   },
   {
    "file": "places-plus/charlestown.stops.json",
@@ -480,7 +480,7 @@
   },
   {
    "file": "places-plus/chinatown.json",
-   "sha256": "287fd7f905d11c74134d94043d62c2144fdbbcd044561faa5120a33794ce0b76",
+   "sha256": "1d4280611f9ba5a5a97094a3bde49a2f6397fdf8f7393f0890285e783d139cbe",
    "bytes": 8768,
    "places": 13
   },
@@ -492,8 +492,8 @@
   },
   {
    "file": "places-plus/dorchester.json",
-   "sha256": "35002deae0b7b0829cbce1c6b408e39483e475dc2b8b932fff2bd768a89a17f7",
-   "bytes": 132860,
+   "sha256": "ac4df73786eb3d2fa9180a899a6b01cd75a8e45893ef44d00b7e525a0d16392c",
+   "bytes": 135696,
    "places": 208
   },
   {
@@ -504,8 +504,8 @@
   },
   {
    "file": "places-plus/downtown.json",
-   "sha256": "c4ea6b3d4f3358c6428ef59a58a701be48b87e66bdd306f781a1303752ad87fd",
-   "bytes": 112933,
+   "sha256": "104f437d23057afe1e2b5dbfab67b3875abb58bd39dec843a5f455832231a9fe",
+   "bytes": 119427,
    "places": 128
   },
   {
@@ -516,9 +516,9 @@
   },
   {
    "file": "places-plus/east-boston.json",
-   "sha256": "6cf7ebeb697cad8f0bbe25f49baaa5485e6ce5fbd5a532477dd665ef7761da2a",
-   "bytes": 64095,
-   "places": 100
+   "sha256": "1b2738b8e504f3a767691ee60f8097798f80c38a277d396a2892b70dd7789afc",
+   "bytes": 65705,
+   "places": 99
   },
   {
    "file": "places-plus/east-boston.stops.json",
@@ -528,8 +528,8 @@
   },
   {
    "file": "places-plus/fenway.json",
-   "sha256": "965b98949430077e059c68e0ec44adf29d1e238e07c4600cb229eaa976d1a680",
-   "bytes": 55808,
+   "sha256": "d1fb6b19725fa20a4de2425a51fdca238bcddbba7c290d333026f05014379622",
+   "bytes": 57023,
    "places": 69
   },
   {
@@ -552,8 +552,8 @@
   },
   {
    "file": "places-plus/hyde-park.json",
-   "sha256": "637d9e7d6efe390f506e55a10b14d096b07dece7b9e9dc441978cf9176f384bf",
-   "bytes": 36612,
+   "sha256": "694403895295985209b298903b1944df5e50db49c896911fd1ff8660d25a77b5",
+   "bytes": 37395,
    "places": 63
   },
   {
@@ -564,8 +564,8 @@
   },
   {
    "file": "places-plus/jamaica-plain.json",
-   "sha256": "b05c2269fad554c1fa2d8039e5cb03ada0a0e00b393936886be3bea14c23e7be",
-   "bytes": 58293,
+   "sha256": "5c85004aae2ffc26ebb1579f045b17ee7d4da934d2e705bf79af07ce32e8af81",
+   "bytes": 58856,
    "places": 100
   },
   {
@@ -618,7 +618,7 @@
   },
   {
    "file": "places-plus/mission-hill.json",
-   "sha256": "1f3af725578b159be8dbbc62344baf6b580281b03fe9a6ef33926023f4324ae0",
+   "sha256": "5eb8b89048dba7d8ec3fe96d91fbf84eaa7d0647b8d63c7f18522729dc365a96",
    "bytes": 28994,
    "places": 36
   },
@@ -630,8 +630,8 @@
   },
   {
    "file": "places-plus/north-end.json",
-   "sha256": "c1dcec55a1009b4f41b7bd328ccf71356c744817b292771fb5effbd2254d1666",
-   "bytes": 20022,
+   "sha256": "96a094a1167211e26515442bd447ecabb1e58d1151c40fbdd70e70afdbdbaa69",
+   "bytes": 21119,
    "places": 34
   },
   {
@@ -654,8 +654,8 @@
   },
   {
    "file": "places-plus/roxbury.json",
-   "sha256": "bafd415d25f86d0224c7578d6b0926969a7f4d08c6b235198ed3136b9411150b",
-   "bytes": 94061,
+   "sha256": "ed05961f1f8933eeb64219128925321eebe6d1860f212d16fca6016a1a66e3c1",
+   "bytes": 95844,
    "places": 151
   },
   {
@@ -666,8 +666,8 @@
   },
   {
    "file": "places-plus/south-boston.json",
-   "sha256": "30f870dfa0f2fefddbc90a563c0d2b0c096dcd5ea6076e97fe0476fb60dad28b",
-   "bytes": 42630,
+   "sha256": "a976fb1e1c23be075dad784c7bae1cf93c816b817f6596895f33f9673baea560",
+   "bytes": 45245,
    "places": 58
   },
   {
@@ -678,8 +678,8 @@
   },
   {
    "file": "places-plus/south-boston-waterfront.json",
-   "sha256": "7f8eb2adc08d37b95d3eb7a6013a86f8dc3a2843766c9cd204520bab68e8a13a",
-   "bytes": 22619,
+   "sha256": "3226d0d5f8a89f5b73d500e1c51f3821c59a486794f2a731c836e589c1f8e972",
+   "bytes": 22627,
    "places": 36
   },
   {
@@ -690,8 +690,8 @@
   },
   {
    "file": "places-plus/south-end.json",
-   "sha256": "ca8ab7d5d5a436c36678fd6e0062269859439b118670d951c28008faa0fd72a1",
-   "bytes": 32109,
+   "sha256": "5ecfad3bd2bb54a6295399105ed897d044f01d219ad89756be580f860035ff87",
+   "bytes": 32643,
    "places": 59
   },
   {
@@ -702,8 +702,8 @@
   },
   {
    "file": "places-plus/west-end.json",
-   "sha256": "3cfbcc8f8e8c0df75aca0c9c395a42de12174a7c48e98db7d6027c475fe4e356",
-   "bytes": 20218,
+   "sha256": "fe3255c78d93392214e75cecbf6f2d4d938b859abf61366c26afea179c647238",
+   "bytes": 20839,
    "places": 24
   },
   {
@@ -714,7 +714,7 @@
   },
   {
    "file": "places-plus/west-roxbury.json",
-   "sha256": "a151871b6e23be730f11fe3e228536e700bd9b3318f24ac9ba7cbe1d0acdaeee",
+   "sha256": "37018f5e34463d15dee62c404df50c672bc2e7247fcc49aa1b2b6d9a14e6abf2",
    "bytes": 36546,
    "places": 50
   },
@@ -747,9 +747,9 @@
   },
   {
    "file": "places-plus/index.json",
-   "sha256": "158fe596627b3bde38ace5b89974c75eab6cffbcfd4883788fe322891accc283",
-   "bytes": 22590,
-   "places": 4137
+   "sha256": "d8700c08aa93d0571129a4e40bfe48c3ba1a211ce4b34bf9199e2e7de38c45d9",
+   "bytes": 22793,
+   "places": 4133
   }
  ]
 }
