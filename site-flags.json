@@ -13,5 +13,6 @@
   "placeCardsPlus": "on",
   "transitLines": "on",
   "natureLook": "on",
-  "homeNeighbours": "on"
+  "homeNeighbours": "on",
+  "walkEyeLevel": "on"
 }
