@@ -106,8 +106,8 @@
     "rewritten": 71,
     "dropped": 6
    },
-   "sha256": "785179073468904cc356b7c0dd1545b48c73081827bef0b37ea42c66db01c261",
-   "plusCards": 88
+   "sha256": "629a9e37cdc688fc371940f9f2efed1d00393634fc1e5b1b023fc38d7bf796b2",
+   "plusCards": 204
   },
   "brighton": {
    "file": "places/brighton.json",
@@ -143,8 +143,8 @@
     "rewritten": 47,
     "dropped": 4
    },
-   "sha256": "082b43976dff1e80547e2d3aae4f44ad9510f8c505f32b1d4cc5198ed07adf27",
-   "plusCards": 21
+   "sha256": "5f13baf115f387890d293bffd89667584e8994477fd2686f0b3861c2fb777826",
+   "plusCards": 23
   },
   "back-bay": {
    "file": "places/back-bay.json",
@@ -180,8 +180,8 @@
     "rewritten": 163,
     "dropped": 14
    },
-   "sha256": "c8dd7d87b5e685245f5af06fac22b559a0d3153e57db913358a6e194fca26236",
-   "plusCards": 78
+   "sha256": "d4ef622658f900f3bb25daa50a39ea4e8a430e9f2e1455164bb3b4852cf003b0",
+   "plusCards": 266
   }
  }
 }

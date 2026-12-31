@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-31T10:18:59.900Z",
+ "builtAt": "2026-12-31T13:03:55.202Z",
  "what": "Place cards for the new kinds of places (famous places, campus buildings, stations and stops, parks, historic and public buildings, places of worship) and written cards for ordinary shops and food places.",
  "method": "Each fact and each sentence passed backend/places-check.mjs against exact passages saved from the cited pages (backend/data/places-plus/written/). Wording is published only after a second helper's review. Stored passages are never published.",
  "sources": [
@@ -335,8 +335,8 @@
    "name": "Web pages read by helpers with scripts/places/page.mjs, cited per place",
    "url": null,
    "licence": "Each page belongs to its publisher; only facts and our own wording are published, with a link",
-   "pages": 1613,
-   "retrievedAt": "2026-12-31T10:18:52.948Z",
+   "pages": 3739,
+   "retrievedAt": "2026-12-31T13:03:53.812Z",
    "observedAt": "each source's `retrieved` day (the day the page was read)"
   }
  ],
@@ -349,7 +349,7 @@
   "awaitingReview": 0,
   "knownFactsOnly": 0,
   "stops": 2094,
-  "shopsMerged": 175,
+  "shopsMerged": 3587,
   "byStatus": {
    "full": 117,
    "partial": 1385,
@@ -727,29 +727,190 @@
   },
   {
    "file": "places/allston.json",
-   "sha256": "529c584dd65a88ef8eb90d217eadd1dc991206aac557024daf2a88658447faa6",
-   "bytes": 540763,
+   "sha256": "629a9e37cdc688fc371940f9f2efed1d00393634fc1e5b1b023fc38d7bf796b2",
+   "bytes": 573780,
    "places": 476,
-   "cardsMerged": 88
+   "cardsMerged": 204
   },
   {
    "file": "places/back-bay.json",
-   "sha256": "c8dd7d87b5e685245f5af06fac22b559a0d3153e57db913358a6e194fca26236",
-   "bytes": 739364,
+   "sha256": "d4ef622658f900f3bb25daa50a39ea4e8a430e9f2e1455164bb3b4852cf003b0",
+   "bytes": 824922,
    "places": 695,
-   "cardsMerged": 78
+   "cardsMerged": 266
+  },
+  {
+   "file": "places/bay-village.json",
+   "sha256": "b40be29f1a4c52deb0b551587774b4e319538792ffcf27286ab02ad5483f4c4c",
+   "bytes": 7319,
+   "places": 8,
+   "cardsMerged": 8
+  },
+  {
+   "file": "places/beacon-hill.json",
+   "sha256": "9c83b76ea395156db7442d182e579bf02efda8234473e1384eaa716f450095a7",
+   "bytes": 113245,
+   "places": 115,
+   "cardsMerged": 114
   },
   {
    "file": "places/brighton.json",
-   "sha256": "009644be6de748d4110f127acc43ea471e8480c99fc62d527542c5dc4f514323",
-   "bytes": 365577,
+   "sha256": "5f13baf115f387890d293bffd89667584e8994477fd2686f0b3861c2fb777826",
+   "bytes": 346446,
    "places": 250,
-   "cardsMerged": 21
+   "cardsMerged": 23
+  },
+  {
+   "file": "places/brookline.json",
+   "sha256": "106befc835297817494d272cce3d34c24a2ac6c9eb474f1b79320976d1651e8f",
+   "bytes": 244239,
+   "places": 252,
+   "cardsMerged": 252
+  },
+  {
+   "file": "places/cambridge.json",
+   "sha256": "4962a54d7eaf86e874eb1bf7b5d2b7e9964e97dd716cd4c6b7c093c06227ef78",
+   "bytes": 879470,
+   "places": 892,
+   "cardsMerged": 883
+  },
+  {
+   "file": "places/charlestown.json",
+   "sha256": "8ab26cf80f2595930291717f2068856f6e88528312d296a8a0f4ab61c16d4200",
+   "bytes": 47267,
+   "places": 55,
+   "cardsMerged": 54
+  },
+  {
+   "file": "places/chinatown.json",
+   "sha256": "b4e11f8eaaf5d279e3137bb5202f7475f4dec41c36eae2192d88e24733b91a1e",
+   "bytes": 69668,
+   "places": 73,
+   "cardsMerged": 72
+  },
+  {
+   "file": "places/dorchester.json",
+   "sha256": "c52493872f7780a3e85af84f56ddadc029bb9c28eb08b8cb112825f8ed3fe952",
+   "bytes": 142464,
+   "places": 158,
+   "cardsMerged": 156
+  },
+  {
+   "file": "places/downtown.json",
+   "sha256": "16a8193008e4c5d5b7d70222bdae8994899031ae0f033bfc0c2b81d6b0988328",
+   "bytes": 391873,
+   "places": 440,
+   "cardsMerged": 433
+  },
+  {
+   "file": "places/east-boston.json",
+   "sha256": "2ec406275006d690252539e0a64ed97cda428cddd5fa93221d262c1f8a0a9333",
+   "bytes": 265750,
+   "places": 412,
+   "cardsMerged": 409
+  },
+  {
+   "file": "places/harbor-islands.json",
+   "sha256": "2b3884c07e1525f3c10f3ae1104cc972c5b834df1ecb2b54ab8ace039c9cc0a9",
+   "bytes": 1110,
+   "places": 1,
+   "cardsMerged": 1
+  },
+  {
+   "file": "places/hyde-park.json",
+   "sha256": "83d15e0d76ccd26c411bd828de0afb938445362b8e2a5a68f6640d24e091a7dc",
+   "bytes": 29324,
+   "places": 30,
+   "cardsMerged": 29
+  },
+  {
+   "file": "places/jamaica-plain.json",
+   "sha256": "21c4860b76da1af7ee4020021c8f5a37801b127674add14ab04e6befa5fd51e5",
+   "bytes": 172992,
+   "places": 174,
+   "cardsMerged": 172
+  },
+  {
+   "file": "places/leather-district.json",
+   "sha256": "0d7f21db3f09abb1f37e4bf47fa1ce92cff6b6e3914fc26b6bf01a7f9ae85fc5",
+   "bytes": 10672,
+   "places": 11,
+   "cardsMerged": 11
+  },
+  {
+   "file": "places/longwood.json",
+   "sha256": "1a618e72d487a743c329ff89b3bb60eb46720128e32830fdee9c49292812bb32",
+   "bytes": 18654,
+   "places": 20,
+   "cardsMerged": 20
+  },
+  {
+   "file": "places/mattapan.json",
+   "sha256": "7d8acf2a296c8f4f591494ce4c50ca388153e7f48527169d2e210155d7eb9e31",
+   "bytes": 10822,
+   "places": 10,
+   "cardsMerged": 10
+  },
+  {
+   "file": "places/north-end.json",
+   "sha256": "60ceb39d64738d4ab1de68ff7a4106086dc27c9e24fb8573fd5b5925e25a183a",
+   "bytes": 93470,
+   "places": 108,
+   "cardsMerged": 108
+  },
+  {
+   "file": "places/roslindale.json",
+   "sha256": "a9c6f2027beb7750e317c9ebee92bba1053c6a6a6e3590318a243e389f3015c9",
+   "bytes": 37525,
+   "places": 38,
+   "cardsMerged": 37
+  },
+  {
+   "file": "places/roxbury.json",
+   "sha256": "cd1ef87296b3c41d1ccd343aacb62dc9cd6ad1aa9bfbd28a6210dbfcfb078fd9",
+   "bytes": 45232,
+   "places": 62,
+   "cardsMerged": 60
+  },
+  {
+   "file": "places/south-boston-waterfront.json",
+   "sha256": "21c9e5d0f057f1e02a316d4a75fbd8d09bbcb0d22e0b2c85d6180d4b2e25eb65",
+   "bytes": 98234,
+   "places": 103,
+   "cardsMerged": 101
+  },
+  {
+   "file": "places/south-boston.json",
+   "sha256": "752cce57ff59b8bec1ab30bb88084a2e7f90e3c4a7afd49b672d7b9e75f4cdd9",
+   "bytes": 80166,
+   "places": 77,
+   "cardsMerged": 77
+  },
+  {
+   "file": "places/south-end.json",
+   "sha256": "6bb1b59534e28d7d941f35786d7d1d0da3520a5044a7b1f25a8ac5a9a40a881b",
+   "bytes": 117113,
+   "places": 124,
+   "cardsMerged": 124
+  },
+  {
+   "file": "places/west-end.json",
+   "sha256": "8434eb444dd66250875f378fa129c00f8056dafac321c5c0edfa510fb2b6f1c7",
+   "bytes": 70208,
+   "places": 80,
+   "cardsMerged": 79
+  },
+  {
+   "file": "places/west-roxbury.json",
+   "sha256": "0a9b7be77e8d1233ee31d8ff4f261237db100b35e2b81205ec39a58c5e742165",
+   "bytes": 46163,
+   "places": 48,
+   "cardsMerged": 47
   },
   {
    "file": "places-plus/index.json",
-   "sha256": "09c3a96f18380814d6eda3c109c37500c2712db7c3c398ad634ee1e7724c8c77",
-   "bytes": 23018,
+   "sha256": "ddbc2529cce2838c58942781fae932f01e85f1845a893602824bdc476494bdb6",
+   "bytes": 23019,
    "places": 4130
   }
  ]
