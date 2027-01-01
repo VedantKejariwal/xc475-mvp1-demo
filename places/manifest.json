@@ -2,10 +2,10 @@
  "areas": {
   "fenway": {
    "file": "places/fenway.json",
-   "places": 472,
+   "places": 471,
    "counts": {
     "full": 232,
-    "partial": 148,
+    "partial": 147,
     "osm-only": 28,
     "unconfirmed": 32,
     "closed": 32,
@@ -34,14 +34,15 @@
     "rewritten": 143,
     "dropped": 15
    },
-   "sha256": "8ce29bca8a1c306d873e44e509dec83415fdcd3385f6e8547b84846bf4b0bd5e"
+   "sha256": "57175e56331e651296746fd3d2b4d3ae69ae08c6921a54640590d561b84d3733",
+   "plusCards": 0
   },
   "mission-hill": {
    "file": "places/mission-hill.json",
-   "places": 59,
+   "places": 58,
    "counts": {
     "full": 43,
-    "partial": 9,
+    "partial": 8,
     "osm-only": 1,
     "unconfirmed": 4,
     "closed": 2,
@@ -70,16 +71,17 @@
     "rewritten": 30,
     "dropped": 1
    },
-   "sha256": "84b61ced7ec8d3b7766b1dce1c3be99f1896ee26498d2c549350e62f10c7e021"
+   "sha256": "db40459eec8a633c2c03c39d3c01d3e68cb73ce375a4b9c7a98d339a53527b8c",
+   "plusCards": 0
   },
   "allston": {
    "file": "places/allston.json",
-   "places": 476,
+   "places": 473,
    "counts": {
     "full": 156,
     "partial": 87,
     "osm-only": 211,
-    "unconfirmed": 7,
+    "unconfirmed": 4,
     "closed": 15,
     "notWritten": 204
    },
@@ -106,8 +108,8 @@
     "rewritten": 71,
     "dropped": 6
    },
-   "sha256": "629a9e37cdc688fc371940f9f2efed1d00393634fc1e5b1b023fc38d7bf796b2",
-   "plusCards": 204
+   "sha256": "ab9b096b29dc03b29c84baec7f4e06cbf309ae105a44391e3fc4f358e60b8706",
+   "plusCards": 201
   },
   "brighton": {
    "file": "places/brighton.json",
@@ -143,18 +145,18 @@
     "rewritten": 47,
     "dropped": 4
    },
-   "sha256": "5f13baf115f387890d293bffd89667584e8994477fd2686f0b3861c2fb777826",
+   "sha256": "265480bc4ca97d0dae4cf968824ad2a6cfa0c9b15412ad2414cbc7734d3494b5",
    "plusCards": 23
   },
   "back-bay": {
    "file": "places/back-bay.json",
-   "places": 695,
+   "places": 685,
    "counts": {
     "full": 234,
     "partial": 131,
-    "osm-only": 281,
-    "unconfirmed": 20,
-    "closed": 29,
+    "osm-only": 274,
+    "unconfirmed": 18,
+    "closed": 28,
     "notWritten": 266
    },
    "sources": [
@@ -180,8 +182,8 @@
     "rewritten": 163,
     "dropped": 14
    },
-   "sha256": "d4ef622658f900f3bb25daa50a39ea4e8a430e9f2e1455164bb3b4852cf003b0",
-   "plusCards": 266
+   "sha256": "c9d63f1b06a5358275e365e5e7454598d7025691969cf9fa9c2eeadf729a4c7e",
+   "plusCards": 256
   }
  }
 }
