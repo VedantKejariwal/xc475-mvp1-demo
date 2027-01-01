@@ -102,8 +102,67 @@
    ],
    "bytes": 17137,
    "sha256": "8ec9f62b5abb604a3e90a3655048d9f5ac7354571a6a9aee11629b8e22bc2d19"
+  },
+  "mit-dome.json": {
+   "what": "Great Dome, MIT Building 10 (222 Memorial Drive, Cambridge, MA): outline and 8 building parts with bottom and top heights in metres.",
+   "source": "OpenStreetMap, through the OSM API 0.6",
+   "sourceUrl": "https://www.openstreetmap.org/way/479313188",
+   "apiUrls": [
+    "https://api.openstreetmap.org/api/0.6/ways.json?ways=479313188,479313188,1246917360,1264282655,1264282656,1264282657,1264282658,1264282659,1246917361",
+    "https://api.openstreetmap.org/api/0.6/nodes.json?nodes=<the ways' nodes>"
+   ],
+   "license": "ODbL 1.0",
+   "licenseText": "© OpenStreetMap contributors. Open Data Commons Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/ (see https://www.openstreetmap.org/copyright). The shape (outline, parts, heights) is OpenStreetMap data; a changed copy must stay under the same licence and credit OpenStreetMap.",
+   "attribution": "© OpenStreetMap contributors",
+   "observedAt": "2024-11-26T20:30:44Z",
+   "observedNote": "the newest edit among the outline and part ways (OpenStreetMap's own timestamps)",
+   "retrievedAt": "2027-01-01T00:20:44.128Z",
+   "osmWays": {
+    "479313188": {
+     "version": 14,
+     "timestamp": "2024-11-26T19:04:25Z"
+    },
+    "1246917360": {
+     "version": 6,
+     "timestamp": "2024-11-26T19:04:25Z"
+    },
+    "1246917361": {
+     "version": 4,
+     "timestamp": "2024-11-26T20:29:48Z"
+    },
+    "1264282655": {
+     "version": 3,
+     "timestamp": "2024-11-26T20:29:48Z"
+    },
+    "1264282656": {
+     "version": 3,
+     "timestamp": "2024-11-26T20:29:48Z"
+    },
+    "1264282657": {
+     "version": 3,
+     "timestamp": "2024-11-26T20:29:48Z"
+    },
+    "1264282658": {
+     "version": 3,
+     "timestamp": "2024-11-26T20:29:48Z"
+    },
+    "1264282659": {
+     "version": 5,
+     "timestamp": "2024-11-26T20:30:44Z"
+    }
+   },
+   "otherSources": [
+    {
+     "name": "OpenStreetMap contributors, MIT Building 10 (address, architect, year; its own source tag is MIT Facility Information Systems)",
+     "url": "https://www.openstreetmap.org/way/32517642",
+     "readOn": "2027-01-01",
+     "use": "facts and names only, in our own wording; no text, photo or drawing copied"
+    }
+   ],
+   "bytes": 23984,
+   "sha256": "e154c7c087f1adfdd68091d67477e690f08c64a1661dcc1e05ca974bd273d7db"
   }
  },
  "generatedBy": "scripts/landmarks/fetch-osm-landmark.mjs",
- "generatedAt": "2026-12-25T13:56:01.885Z"
+ "generatedAt": "2027-01-01T00:20:44.132Z"
 }

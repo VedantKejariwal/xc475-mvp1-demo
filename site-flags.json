@@ -14,5 +14,6 @@
   "transitLines": "on",
   "natureLook": "on",
   "homeNeighbours": "on",
-  "walkEyeLevel": "on"
+  "walkEyeLevel": "on",
+  "gameWorld": "on"
 }

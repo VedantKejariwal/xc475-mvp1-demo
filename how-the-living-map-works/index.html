@@ -107,9 +107,10 @@ w.f64(upm);</code></pre>
   &quot;transitLines&quot;: &quot;on&quot;,
   &quot;natureLook&quot;: &quot;on&quot;,
   &quot;homeNeighbours&quot;: &quot;on&quot;,
-  &quot;walkEyeLevel&quot;: &quot;on&quot;
+  &quot;walkEyeLevel&quot;: &quot;on&quot;,
+  &quot;gameWorld&quot;: &quot;on&quot;
 }</code></pre>
-<p>That is the file as it stands in the repository: the 3D map on, and 1 of 15 preview switches off. For one switch, the strongest answer wins: the address of the visit, then the published file, then the config.</p>
+<p>That is the file as it stands in the repository: the 3D map on, and 1 of 16 preview switches off. For one switch, the strongest answer wins: the address of the visit, then the published file, then the config.</p>
 <pre class="code" tabindex="0" data-lang="ts"><code>out[id] = one === &quot;on&quot; ? true : one === &quot;off&quot; ? false : all === &quot;greater&quot; ? true : all === &quot;off&quot; ? false : file === &quot;on&quot; ? true : file === &quot;off&quot; ? false : config.preview[id];</code></pre>
 <p>The switches are frozen when the map mounts, so they cannot change in the middle of a visit. Visitors have no control over any of this. The address overrides exist for the team's own testing.</p>
 <h2 id="csp">A strict content security policy on a static host</h2>
