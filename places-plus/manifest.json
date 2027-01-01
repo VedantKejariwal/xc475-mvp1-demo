@@ -1,5 +1,5 @@
 {
- "builtAt": "2027-01-01T02:29:43.567Z",
+ "builtAt": "2027-01-01T03:30:06.185Z",
  "what": "Place cards for the new kinds of places (famous places, campus buildings, stations and stops, parks, historic and public buildings, places of worship) and written cards for ordinary shops and food places.",
  "method": "Each fact and each sentence passed backend/places-check.mjs against exact passages saved from the cited pages (backend/data/places-plus/written/). Wording is published only after a second helper's review. Stored passages are never published.",
  "sources": [
@@ -734,8 +734,8 @@
   },
   {
    "file": "places/back-bay.json",
-   "sha256": "c9d63f1b06a5358275e365e5e7454598d7025691969cf9fa9c2eeadf729a4c7e",
-   "bytes": 838370,
+   "sha256": "3a65afd0abebdccfb5227d1742a9d6da1ac7c18f98a607af0e0a7b4b857bed94",
+   "bytes": 838341,
    "places": 685,
    "cardsMerged": 256
   },
@@ -769,8 +769,8 @@
   },
   {
    "file": "places/cambridge.json",
-   "sha256": "5ba6d35a083d5ec233ee2eb1b8cc9af7f36cc2f95509c6233cb4929dbd55ddbd",
-   "bytes": 925547,
+   "sha256": "d886614dbfa13402a7c19d4496aa58880ecb3260ed5c4cea8719a44885120988",
+   "bytes": 925520,
    "places": 886,
    "cardsMerged": 877
   },
@@ -783,8 +783,8 @@
   },
   {
    "file": "places/chinatown.json",
-   "sha256": "945d752940a39e9d27d805c2a127547a28b855741862b6bfa1d6179cefd6a8cd",
-   "bytes": 76038,
+   "sha256": "9889f2ec1e84f6d94adc153a118e6f9596a59e0b1551844482ad7d1886fd53a7",
+   "bytes": 76015,
    "places": 72,
    "cardsMerged": 71
   },
@@ -909,7 +909,7 @@
   },
   {
    "file": "places-plus/index.json",
-   "sha256": "68b7f2e849d2ee685e6ef39fb40c3cfe6006940d337e0a4ca272582902155d2f",
+   "sha256": "77186eaafafe9803dc8d0a55462b8d47f92fd1e808f8a63d969925ac2d10967d",
    "bytes": 26045,
    "places": 4124
   }
