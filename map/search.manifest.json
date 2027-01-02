@@ -2,13 +2,13 @@
  "schemaVersion": 1,
  "what": "The list the map's search bar looks through: neighbourhoods, schools, landmarks, places with a card, stations and stops, and streets. Names and points only.",
  "generatedBy": "scripts/map/build-search.mjs",
- "generatedAt": "2027-01-02T05:10:12.964Z",
+ "generatedAt": "2027-01-02T09:37:23.028Z",
  "counts": {
   "area": 29,
-  "school": 15,
-  "landmark": 83,
+  "school": 25,
+  "landmark": 115,
   "park": 587,
-  "place": 5865,
+  "place": 5883,
   "station": 110,
   "stop": 2094,
   "street": 3996
@@ -30,6 +30,20 @@
    "manifest": "public/places-plus/manifest.json, public/places/manifest.json"
   },
   {
+   "what": "hospitals, convention centers, the airport",
+   "file": "public/region/i/*.json (building names)",
+   "manifest": "public/region/manifest.json"
+  },
+  {
+   "what": "well-known spots without a card",
+   "file": "scripts/map/extra-places.json",
+   "source": "OpenStreetMap, Overpass API",
+   "sourceUrl": "https://www.openstreetmap.org/",
+   "license": "ODbL 1.0",
+   "observedAt": "2027-01-02T08:23:47Z",
+   "retrievedAt": "2027-01-02T08:24:00Z"
+  },
+  {
    "what": "streets",
    "file": "public/buildings/*.json",
    "source": "City of Boston FY2026 Property Assessment",
@@ -40,6 +54,6 @@
  ],
  "license": "Mixed, as the source files state: OpenStreetMap data under ODbL 1.0 (© OpenStreetMap contributors); City of Boston data under PDDL; MBTA data under the MassDOT developers licence.",
  "observedNote": "No new observation: every row is copied from the files above, which carry their own observation and retrieval dates.",
- "bytes": 973571,
- "sha256": "853f84b455ad526d1f523511e61160f12002688730ebe94c33f7e2efdf71aad0"
+ "bytes": 1009633,
+ "sha256": "0bff4dc788bf2109acf88f18df50c4b298b167ff707f55ce55470418bcf91d8f"
 }

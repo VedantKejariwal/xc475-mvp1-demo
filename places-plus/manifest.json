@@ -1,67 +1,75 @@
 {
- "builtAt": "2027-01-01T03:30:06.185Z",
+ "builtAt": "2027-01-02T09:19:12.072Z",
  "what": "Place cards for the new kinds of places (famous places, campus buildings, stations and stops, parks, historic and public buildings, places of worship) and written cards for ordinary shops and food places.",
  "method": "Each fact and each sentence passed backend/places-check.mjs against exact passages saved from the cited pages (backend/data/places-plus/written/). Wording is published only after a second helper's review. Stored passages are never published.",
  "sources": [
   {
    "name": "Worklist 1-famous",
    "file": "backend/data/places-plus/worklists/1-famous.json",
-   "rows": 128,
-   "builtAt": "2026-12-25T07:17:38.375Z",
+   "rows": 132,
+   "builtAt": "2027-01-02T09:18:24.532Z",
    "sources": [
     {
      "name": "OpenStreetMap (civic) via the Overpass API",
      "url": "https://overpass.openstreetmap.fr/api/interpreter",
      "licence": "© OpenStreetMap contributors. Open Data Commons Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright",
-     "retrievedAt": "2026-12-25T06:46:40.167Z",
-     "observedAt": "2026-12-25T06:45:58Z",
-     "sha256": "a5a25a47f16bde3ecefc8f3d397f97736c261d7f9b685744db8935d58c9ce36e"
+     "retrievedAt": "2027-01-02T01:40:58.413Z",
+     "observedAt": "2027-01-02T01:39:31Z",
+     "sha256": "cb33b5ca35fc772361939a95d750cd831d2624048110896eb103a83787257007"
     },
     {
      "name": "OpenStreetMap (routes) via the Overpass API",
      "url": "https://overpass.openstreetmap.fr/api/interpreter",
      "licence": "© OpenStreetMap contributors. Open Data Commons Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright",
-     "retrievedAt": "2026-12-25T06:44:20.955Z",
-     "observedAt": "2026-12-25T06:42:47Z",
-     "sha256": "b79bcdfaf56311e5b113270e8a629e44be6ddc5f37e12700690f2e5b78010b28"
+     "retrievedAt": "2027-01-02T09:16:00.175Z",
+     "observedAt": "2027-01-02T09:14:43Z",
+     "sha256": "5e4f5475dff7cccd8f2d3451a12d3ced1202d032339ca40be24d1ea66514d490"
     },
     {
      "name": "OpenStreetMap (buildings) via the Overpass API",
      "url": "https://overpass.openstreetmap.fr/api/interpreter",
      "licence": "© OpenStreetMap contributors. Open Data Commons Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright",
-     "retrievedAt": "2026-12-25T06:44:20.756Z",
-     "observedAt": "2026-12-25T06:42:47Z",
-     "sha256": "e0e08e8d1bef5eb1f8d91fb771358b2777b26fd1843b06f1ffa9d2ebdbf553ff"
+     "retrievedAt": "2027-01-02T01:40:57.152Z",
+     "observedAt": "2027-01-02T01:39:31Z",
+     "sha256": "eda6c44e6b2cc6ce2100aa8d54f681085db4ec23bf0313aeecb1ed4a9c5e891d"
     },
     {
      "name": "Boston Public Library, Locations (the data the page bpl.org/locations loads)",
      "url": "https://gateway.bibliocommons.com/v2/libraries/bpl/locations?limit=100",
      "licence": "not specified",
-     "retrievedAt": "2026-12-25T06:48:34.028Z",
+     "retrievedAt": "2027-01-02T09:16:00.654Z",
      "observedAt": null,
-     "sha256": "3d253e9104ff3f69c1e8e091b2652dd4a016042f825ca6c49df8646f233c9eb8"
+     "sha256": "0e78aa668e0a53d62353fc72fb1726eca28b37a48db139924abbd21b162919a6"
     },
     {
      "name": "Cambridge Public Library, hours and locations page",
      "url": "https://www.cambridgema.gov/cpl/hoursandlocations",
      "licence": "not specified",
-     "retrievedAt": "2026-12-25T06:48:34.495Z",
+     "retrievedAt": "2027-01-02T09:16:01.381Z",
      "observedAt": null,
-     "sha256": "fc0a9a908b30a57ee5d7313bcff762030a7ccb7de1a5a47c8870a26f74506aa5"
+     "sha256": "a742aaeec865aa65cb99b0f2eb8877cb00bbb2b74e77efb32731e1b51f4bf5f3"
     },
     {
      "name": "Public Library of Brookline, hours and locations page",
      "url": "https://www.brooklinelibrary.org/about/hours-locations/",
      "licence": "not specified",
-     "retrievedAt": "2026-12-25T06:48:34.647Z",
+     "retrievedAt": "2027-01-02T09:16:01.799Z",
      "observedAt": null,
-     "sha256": "a1085703ff0da1399d4a517e00dc408e5914d65998d1ce55140f2bc485f0e777"
+     "sha256": "cac695e519db82492c9423cbcac506dba7265f08388a639d010a1ac4ac142728"
+    },
+    {
+     "name": "Mass Farmers Markets, 2026 season page",
+     "url": "https://www.massfarmersmarkets.org/news/wpjyswe7yk299w88gymdn5y8y3pg4w",
+     "licence": "not specified",
+     "retrievedAt": "2027-01-02T09:17:19.675Z",
+     "observedAt": null,
+     "sha256": "f70a4f9c5908ef4b3d7154d5204672580459da36aed6335dea71046a21179a1d"
     },
     {
      "name": "Museum websites: one home-page request each, status only",
      "url": null,
      "licence": "not applicable (no content kept)",
-     "retrievedAt": "2026-12-25T07:17:38.360Z",
+     "retrievedAt": "2027-01-02T09:18:24.525Z",
      "observedAt": null,
      "sha256": null
     }
@@ -70,24 +78,24 @@
   {
    "name": "Worklist 2-campus",
    "file": "backend/data/places-plus/worklists/2-campus.json",
-   "rows": 90,
-   "builtAt": "2026-12-25T07:17:38.651Z",
+   "rows": 105,
+   "builtAt": "2027-01-02T09:19:11.021Z",
    "sources": [
     {
      "name": "OpenStreetMap (buildings) via the Overpass API",
      "url": "https://overpass.openstreetmap.fr/api/interpreter",
      "licence": "© OpenStreetMap contributors. Open Data Commons Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright",
-     "retrievedAt": "2026-12-25T06:44:20.756Z",
-     "observedAt": "2026-12-25T06:42:47Z",
-     "sha256": "e0e08e8d1bef5eb1f8d91fb771358b2777b26fd1843b06f1ffa9d2ebdbf553ff"
+     "retrievedAt": "2027-01-02T01:40:57.152Z",
+     "observedAt": "2027-01-02T01:39:31Z",
+     "sha256": "eda6c44e6b2cc6ce2100aa8d54f681085db4ec23bf0313aeecb1ed4a9c5e891d"
     },
     {
      "name": "OpenStreetMap (civic) via the Overpass API",
      "url": "https://overpass.openstreetmap.fr/api/interpreter",
      "licence": "© OpenStreetMap contributors. Open Data Commons Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright",
-     "retrievedAt": "2026-12-25T06:46:40.167Z",
-     "observedAt": "2026-12-25T06:45:58Z",
-     "sha256": "a5a25a47f16bde3ecefc8f3d397f97736c261d7f9b685744db8935d58c9ce36e"
+     "retrievedAt": "2027-01-02T01:40:58.413Z",
+     "observedAt": "2027-01-02T01:39:31Z",
+     "sha256": "cb33b5ca35fc772361939a95d750cd831d2624048110896eb103a83787257007"
     },
     {
      "name": "The region's own campus building data (public/region/i/*.json and campuses.geojson, built by scripts/region/campuses.mjs)",
@@ -101,49 +109,97 @@
      "name": "Boston University, public housing page (hall names only)",
      "url": "https://www.bu.edu/housing/residences/",
      "licence": "not specified",
-     "retrievedAt": "2026-12-25T06:55:38.233Z",
+     "retrievedAt": "2027-01-02T09:16:11.927Z",
      "observedAt": null,
-     "sha256": "080a0e19e90a61665c609e6fb51eacd0c89985e209ef41f07e3a1d4cc95635cf"
+     "sha256": "483f4df89c8538fdee4c6ee9c8266845af3798ef48681cca708c562fafc87caa"
     },
     {
      "name": "Massachusetts College of Art and Design, public housing page (hall names only)",
      "url": "https://massart.edu/residence-halls",
      "licence": "not specified",
-     "retrievedAt": "2026-12-25T06:55:38.430Z",
+     "retrievedAt": "2027-01-02T09:16:12.805Z",
      "observedAt": null,
-     "sha256": "abc26c969000794f711751cc47bfe2d2f930c52102c9843baec0c9ebd3b73f23"
+     "sha256": "f3a820fe49cb51bc8a997031ef89d1e1160c3664c3945cfb6936db691179018b"
     },
     {
      "name": "Boston College, public housing page (hall names only)",
-     "url": "https://www.bc.edu/bc-web/offices/studentaffairs/sites/residential-life/living-in-bc-housing/bc-residence-halls.html",
+     "url": "https://www.bc.edu/bc-web/offices/studentaffairs/sites/residential-life/living-in-bc-housing/bc-residence-halls/residence-hall-floor-plans.html",
      "licence": "not specified",
-     "retrievedAt": "2026-12-25T06:55:38.542Z",
+     "retrievedAt": "2027-01-02T09:17:19.878Z",
      "observedAt": null,
-     "sha256": "d27c6893dd198a4e19ac555523c41574b65c69dba74516d700529775a9e879ac"
+     "sha256": "99a6dd2e4a21632ca46aab3e6015c539c8c8f78837501f5893c9fea554514c15"
     },
     {
      "name": "University of Massachusetts Boston, public housing page (hall names only)",
      "url": "https://www.umb.edu/housing/",
      "licence": "not specified",
-     "retrievedAt": "2026-12-25T06:55:39.110Z",
+     "retrievedAt": "2027-01-02T09:16:13.407Z",
      "observedAt": null,
-     "sha256": "63c32410151be4ff6bdd1aef03367079ae1e613f77fb96df8b98fb004e4d2972"
+     "sha256": "1318bfba3250026f27c1ae122bfc0a71f99ec235adef914ef90b032c895bb387"
     },
     {
      "name": "Berklee College of Music, public housing page (hall names only)",
      "url": "https://www.berklee.edu/housing",
      "licence": "not specified",
-     "retrievedAt": "2026-12-25T06:55:39.490Z",
+     "retrievedAt": "2027-01-02T09:16:14.250Z",
      "observedAt": null,
-     "sha256": "8f28ced82915cf666a9ea632b7bd4c2a0c7bbdf9da1ad9ec48de5c614460c7e6"
+     "sha256": "d2f1d3d1ad021c01d971e37f2f85127e6e1d0cc413e74ff0867e19c1d254ad81"
     },
     {
      "name": "Suffolk University, public housing page (hall names only)",
-     "url": "https://www.suffolk.edu/student-life/housing-dining/residence-halls",
+     "url": "https://www.suffolk.edu/student-life/housing-dining/on-campus-housing/residence-halls",
      "licence": "not specified",
-     "retrievedAt": "2026-12-25T06:55:40.652Z",
+     "retrievedAt": "2027-01-02T09:17:21.049Z",
      "observedAt": null,
-     "sha256": "5a3927b247445aba1a6c7bc99a9ae892b342ad2776037a65f460e866c1baf378"
+     "sha256": "889489501483ba9c7d53539e2fb4c71a9cfbabf0000c5125b6907cb22a674056"
+    },
+    {
+     "name": "Northeastern University, public housing page (hall names only)",
+     "url": "https://housing.northeastern.edu/university-housing/",
+     "licence": "not specified",
+     "retrievedAt": "2027-01-02T09:17:21.331Z",
+     "observedAt": null,
+     "sha256": "99f56bb2106c27a9e1a87b5d74dcf295f5c599cf40c13bc1776cee44c60189e9"
+    },
+    {
+     "name": "Harvard University, public housing page (hall names only)",
+     "url": "https://dso.college.harvard.edu/houses",
+     "licence": "not specified",
+     "retrievedAt": "2027-01-02T09:17:21.597Z",
+     "observedAt": null,
+     "sha256": "8b1a91d05a3892986733ef877f198282662fd9f78ecc743a644a43a7d7285250"
+    },
+    {
+     "name": "Massachusetts Institute of Technology, public housing page (hall names only)",
+     "url": "https://housing.mit.edu/residences",
+     "licence": "not specified",
+     "retrievedAt": "2027-01-02T09:17:22.013Z",
+     "observedAt": null,
+     "sha256": "dc98670469fe2192e53e98022ad0998ac200a8e87da61f617d02a9e273fe4b4d"
+    },
+    {
+     "name": "Wentworth Institute of Technology, public housing page (hall names only)",
+     "url": "https://wit.edu/student-life/reslife/communities",
+     "licence": "not specified",
+     "retrievedAt": "2027-01-02T09:17:22.116Z",
+     "observedAt": null,
+     "sha256": "47a9f296131d5cec657ad89bbc69b0d9b9cbcee2700d35cb0897013dfe8c4900"
+    },
+    {
+     "name": "Emmanuel College, public housing page (hall names only)",
+     "url": "https://www.emmanuel.edu/student-life/campus-commuter-experience/residences-housing/housing-information",
+     "licence": "not specified",
+     "retrievedAt": "2027-01-02T09:17:22.385Z",
+     "observedAt": null,
+     "sha256": "1aaf68b196b6291c62008bdaecf67fe44849f1af8dcfe501df779db01d7838a3"
+    },
+    {
+     "name": "Lesley University, public housing page (hall names only)",
+     "url": "https://lesley.edu/life-at-lesley/housing",
+     "licence": "not specified",
+     "retrievedAt": "2027-01-02T09:17:22.566Z",
+     "observedAt": null,
+     "sha256": "871949bee30239d8c4d574cc7c3f233242c41424cf23fcd1fbb3ef1ddd8ac512"
     }
    ]
   },
@@ -335,24 +391,24 @@
    "name": "Web pages read by helpers with scripts/places/page.mjs, cited per place",
    "url": null,
    "licence": "Each page belongs to its publisher; only facts and our own wording are published, with a link",
-   "pages": 4205,
-   "retrievedAt": "2027-01-01T02:04:27.521Z",
+   "pages": 4220,
+   "retrievedAt": "2027-01-02T09:19:11.184Z",
    "observedAt": "each source's `retrieved` day (the day the page was read)"
   }
  ],
  "counts": {
-  "rows": 7650,
-  "cards": 4124,
-  "written": 4124,
-  "withDescription": 1588,
-  "withGoodToKnow": 474,
+  "rows": 7669,
+  "cards": 4143,
+  "written": 4143,
+  "withDescription": 1607,
+  "withGoodToKnow": 478,
   "awaitingReview": 0,
   "knownFactsOnly": 0,
   "stops": 2094,
   "shopsMerged": 3520,
   "byStatus": {
    "full": 117,
-   "partial": 1459,
+   "partial": 1478,
    "closed": 4,
    "known-facts": 2297,
    "osm-only": 230,
@@ -363,9 +419,9 @@
    "park": 587,
    "famous": 3,
    "library": 36,
-   "market": 7,
+   "market": 11,
    "square": 188,
-   "campus_building": 88,
+   "campus_building": 103,
    "bus_stop": 2094,
    "t_stop": 92,
    "station": 18,
@@ -385,7 +441,7 @@
  "files": [
   {
    "file": "places-plus/allston.json",
-   "sha256": "45b3f7a05d3d5b7a46237a4a4f289677124f6e62ba79ebd772c074881a41a593",
+   "sha256": "6e2a26a93057ca6e15b33671ba8e95588d106b0ea0ceab579a49ce5e5ee0f465",
    "bytes": 50407,
    "places": 50
   },
@@ -397,9 +453,9 @@
   },
   {
    "file": "places-plus/back-bay.json",
-   "sha256": "afce1dad4c0e95a43465bc9a7afe594a8da06d4619ef2d1b58ca81b8a7e08848",
-   "bytes": 59185,
-   "places": 59
+   "sha256": "6dbc1c64fe44c6c9e53ff8cdfe70db1a779954270bb250b5a08c67cd0ac4c678",
+   "bytes": 60452,
+   "places": 60
   },
   {
    "file": "places-plus/back-bay.stops.json",
@@ -421,7 +477,7 @@
   },
   {
    "file": "places-plus/beacon-hill.json",
-   "sha256": "67af193da21981d73312b6ed9d78b43f9b06c52ac6ef6e705e8da6424a01b204",
+   "sha256": "dd7e91900e576e44aa5706c922d0dd55a7c8bdbb6442a02d91adfab58cb43d70",
    "bytes": 48802,
    "places": 47
   },
@@ -433,9 +489,9 @@
   },
   {
    "file": "places-plus/brighton.json",
-   "sha256": "f0fc39e7f4bac08730a6fb4920662924d01ec44b938dfeb4f4b7e569b6c111a1",
-   "bytes": 74165,
-   "places": 75
+   "sha256": "8c08e8344624be34c28bca3df7864d8759af59c8c83fb643cc49257690601d24",
+   "bytes": 77356,
+   "places": 78
   },
   {
    "file": "places-plus/brighton.stops.json",
@@ -445,7 +501,7 @@
   },
   {
    "file": "places-plus/brookline.json",
-   "sha256": "797e3cf938d36e724ae660be15b3d25e91b427ef9281436ed3e82ca53fbb0e7e",
+   "sha256": "603f7a092f4b39d91ca23b91bfc3bb96d53e54b12111a036080c67f3ea102aa2",
    "bytes": 135753,
    "places": 139
   },
@@ -457,9 +513,9 @@
   },
   {
    "file": "places-plus/cambridge.json",
-   "sha256": "c14a32990d380d5cfbd55f8461831cc443b1a254c4e9ecf01b388a4927131772",
-   "bytes": 349362,
-   "places": 344
+   "sha256": "ba771076437fe130d2a1df2fc49b7f417c763e4889a85bb19dd994cea1549c4b",
+   "bytes": 355551,
+   "places": 350
   },
   {
    "file": "places-plus/cambridge.stops.json",
@@ -469,7 +525,7 @@
   },
   {
    "file": "places-plus/charlestown.json",
-   "sha256": "61b70df11f0fbfa55dbbd346c84ce4190765cf3cd8a7f4149ac4e4846b8d0e70",
+   "sha256": "6f1fc35e0d84e486adfd205c40405a39ab5f67d017de6204e485ea7ed99bebf3",
    "bytes": 79565,
    "places": 76
   },
@@ -481,7 +537,7 @@
   },
   {
    "file": "places-plus/chinatown.json",
-   "sha256": "a719414e54e63db1ca01619528ac7e9915b67e4ebd688a68ec77bc8a9c1f8632",
+   "sha256": "16cdb21b4b55c94f816eb129081ba458e994c2817cdcac388be864eaf254286c",
    "bytes": 14103,
    "places": 13
   },
@@ -493,7 +549,7 @@
   },
   {
    "file": "places-plus/dorchester.json",
-   "sha256": "67089f7ce6627361a452eb8068c552f0c3785601b1f08221f54be11758b168cf",
+   "sha256": "b7152449dbbbe0c9a400bb76af6da26c1bd48ff1a37aa59a21a250bdbc2d0ab6",
    "bytes": 211997,
    "places": 206
   },
@@ -505,7 +561,7 @@
   },
   {
    "file": "places-plus/downtown.json",
-   "sha256": "37bd89eab3eb84e9842401422c96bd2eb54a2948cb149dcdf192f858dfca5573",
+   "sha256": "b3a4abaa48f78b4ceae6f95a55a280359a741a83123227e996c0b7aab8f7969b",
    "bytes": 133770,
    "places": 128
   },
@@ -517,7 +573,7 @@
   },
   {
    "file": "places-plus/east-boston.json",
-   "sha256": "0653360510a694222358a60992b90890d14cee097917d09708bc3d36206d6765",
+   "sha256": "2ab9d756d8349ff8fc8d036a4ad35c8abe02e83b581d2c6272fd3037f3dbc8ce",
    "bytes": 94518,
    "places": 99
   },
@@ -529,9 +585,9 @@
   },
   {
    "file": "places-plus/fenway.json",
-   "sha256": "89e61a88108d75b1eeb84b21aaf77c06571919e3ba1b9bde8a335a8678388d5d",
-   "bytes": 66307,
-   "places": 69
+   "sha256": "2b5a66bd9cf7be3d2a1929c982aec317a017c0dade4728e4c3ac12db2ea70fc8",
+   "bytes": 69042,
+   "places": 72
   },
   {
    "file": "places-plus/fenway.stops.json",
@@ -553,7 +609,7 @@
   },
   {
    "file": "places-plus/hyde-park.json",
-   "sha256": "0445548448a6e40a4fb726374d61e935e3bff1665d83fa26df26b87832f930f5",
+   "sha256": "9ff0b77eb67b420f4b64a17f4da4d76e3efc627563da4a3583998f42e1cac56e",
    "bytes": 57192,
    "places": 63
   },
@@ -565,7 +621,7 @@
   },
   {
    "file": "places-plus/jamaica-plain.json",
-   "sha256": "0c6072b3780be80bc3c1f89d4d0b3d698de2f8cc846996bf21279c203f4cc660",
+   "sha256": "cf45aeedafeff6cf00fc844968b5127618e3874da2315b428c201e2dffc0a569",
    "bytes": 99707,
    "places": 100
   },
@@ -589,9 +645,9 @@
   },
   {
    "file": "places-plus/longwood.json",
-   "sha256": "d9ea32d740e4fff0eee9604720375bf2473d6243e8b21fd6dd9dc07036dfbd31",
-   "bytes": 16865,
-   "places": 15
+   "sha256": "2fc1add18a0019933e959b5253f412382d0e22b5038e475de95a107536373074",
+   "bytes": 20143,
+   "places": 18
   },
   {
    "file": "places-plus/longwood.stops.json",
@@ -601,7 +657,7 @@
   },
   {
    "file": "places-plus/mattapan.json",
-   "sha256": "03278aa1287c5205d4ded5e1202d245c03f50b6c9586c0d4f1c0034c04dd96dc",
+   "sha256": "509ef7cef96d4d79898d1027e461583d97a0b41d36f0ea3e9911426d19706891",
    "bytes": 45259,
    "places": 44
   },
@@ -613,15 +669,15 @@
   },
   {
    "file": "places-plus/medford-somerville.json",
-   "sha256": "afca99e323173adeec99879d887020d52b684ee36945184a4963290194052019",
+   "sha256": "12e263859d50e23cbbe3b4a2df0578185844ad36a68cdd290917d8ab711f88e9",
    "bytes": 8054,
    "places": 7
   },
   {
    "file": "places-plus/mission-hill.json",
-   "sha256": "f4515351611762dac4e631788c85bdf0239456e2d581655accd3adc7ae808595",
-   "bytes": 38520,
-   "places": 36
+   "sha256": "d4f34f65a0f1cdb6d0404f91283a477518c2b96acd217814b648ee6c8b7cdd63",
+   "bytes": 39399,
+   "places": 37
   },
   {
    "file": "places-plus/mission-hill.stops.json",
@@ -631,7 +687,7 @@
   },
   {
    "file": "places-plus/north-end.json",
-   "sha256": "9d8f5edd7f710b2c31fb5c5e526844b5e53fa718a764ca4dd0264fa4db5bf1f2",
+   "sha256": "234d4b8fbd4f8f95b6eb72cb21094855656342b14489c12c310833101e63455b",
    "bytes": 33526,
    "places": 33
   },
@@ -643,7 +699,7 @@
   },
   {
    "file": "places-plus/roslindale.json",
-   "sha256": "35615a4ebc3b0145c4c8220cdf0392c10a522a53b4bf062f910f1365c2348443",
+   "sha256": "e7a9247e44be95259e040acad10a470e8546828ab511e0d1c487bb3a1b0c344a",
    "bytes": 37490,
    "places": 38
   },
@@ -655,9 +711,9 @@
   },
   {
    "file": "places-plus/roxbury.json",
-   "sha256": "fd2c46f0c7288d7316842296ed4a4ffc73f575a814cc16b87c17407edbbab764",
-   "bytes": 151873,
-   "places": 151
+   "sha256": "b840e5041bab34ec690ff4cf4b2ca142dea5fa9192a5a00fada5c6d85717306b",
+   "bytes": 152902,
+   "places": 152
   },
   {
    "file": "places-plus/roxbury.stops.json",
@@ -667,7 +723,7 @@
   },
   {
    "file": "places-plus/south-boston.json",
-   "sha256": "159fac477e040befd06e393ac85d791dda000b5ab0f9bf3a7b3167f550b1b166",
+   "sha256": "ab1faca88422bbd4f7a91a76eebfa327f1e7e1e8f2bd045410c4d270fecb79c8",
    "bytes": 63763,
    "places": 58
   },
@@ -679,9 +735,9 @@
   },
   {
    "file": "places-plus/south-boston-waterfront.json",
-   "sha256": "04ac143ec5d366ff92a3b76d4a5fe7f72c78cdfdb4b0f3c24aedfa778d38bfa6",
-   "bytes": 29846,
-   "places": 36
+   "sha256": "d2f199ec50f30fe59d4c5b3aaf03088a692b1781b2bef53fc2f3716494de6ed2",
+   "bytes": 31213,
+   "places": 37
   },
   {
    "file": "places-plus/south-boston-waterfront.stops.json",
@@ -691,7 +747,7 @@
   },
   {
    "file": "places-plus/south-end.json",
-   "sha256": "094df6d88f9856c909cf92a2bfaf6a5a0d02796d447c14832be3916c2817a3fb",
+   "sha256": "c4ef252a1370b903fafae775bd9438a332b2b92c9426f5316f7fc5711b03cd33",
    "bytes": 62045,
    "places": 58
   },
@@ -703,7 +759,7 @@
   },
   {
    "file": "places-plus/west-end.json",
-   "sha256": "7fe7c1ed9ba1bfd323d70ab46c8b42825f7361cb81a39e03a997e2101a97fd27",
+   "sha256": "991d0b3d77e76262aaf06d72c4f164ffde84d53a23b6d8d6a8b7a838fdbd2895",
    "bytes": 25547,
    "places": 24
   },
@@ -715,7 +771,7 @@
   },
   {
    "file": "places-plus/west-roxbury.json",
-   "sha256": "9896b7907610942924383cab13a6f0bb075967644f5231267ba362ad51391cce",
+   "sha256": "9000270055a6951690f361b6ea458e3779caee5a1b1b89fd5378f21f260cf2ba",
    "bytes": 44810,
    "places": 48
   },
@@ -909,9 +965,9 @@
   },
   {
    "file": "places-plus/index.json",
-   "sha256": "77186eaafafe9803dc8d0a55462b8d47f92fd1e808f8a63d969925ac2d10967d",
-   "bytes": 26045,
-   "places": 4124
+   "sha256": "aa63970c6f8ac4e5d73b72d8823144e104a5bdfc20f0a84dedbda7882faf7655",
+   "bytes": 26047,
+   "places": 4143
   }
  ]
 }

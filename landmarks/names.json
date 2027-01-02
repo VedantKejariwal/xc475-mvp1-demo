@@ -17,6 +17,11 @@
    "skylineId": "234455_899733",
    "sourceName": "Prudential Tower",
    "source": "OpenStreetMap way 29869880, version 16 of 2024-07-08 (name tag and the tower outline's middle point, Overpass API); public/region/index.json skyline for the id",
+   "building": "234383_899694",
+   "address": {
+    "text": "800 Boylston Street",
+    "source": "OpenStreetMap way 29869880 (addr tags), read 2027-01-02"
+   },
    "sourceUrl": "https://www.openstreetmap.org/way/29869880"
   },
   {
@@ -34,6 +39,11 @@
    "skylineId": "235000_899944",
    "sourceName": "200 Clarendon",
    "source": "public/region/index.json skyline (name: OpenStreetMap; point: the building's outline in the region tiles)",
+   "building": "235000_899944",
+   "address": {
+    "text": "200 Clarendon Street",
+    "source": "OpenStreetMap way 405843558 (addr tags), read 2027-01-02"
+   },
    "oldName": "John Hancock Tower",
    "oldNameSource": "OpenStreetMap way 405843558, tag old_name"
   },
@@ -76,14 +86,17 @@
     -71.09715,
     42.34633
    ],
+   "place": "fenway:r11188464",
+   "placeFile": "old",
    "sourceName": "Fenway Park",
-   "source": "public/heat/theatre.json (OpenStreetMap r11188464)"
+   "source": "public/places/fenway.json (OpenStreetMap relation/11188464)"
   },
   {
    "id": "td-garden",
    "label": "TD Garden",
    "also": [
     "The Garden",
+    "Boston Garden",
     "Celtics",
     "Bruins"
    ],
@@ -91,6 +104,11 @@
     -71.0621,
     42.3663
    ],
+   "building": "236063_901849",
+   "address": {
+    "text": "100 Legends Way",
+    "source": "OpenStreetMap way 25123637 (addr tags), read 2027-01-02"
+   },
    "sourceName": "TD Garden",
    "source": "OpenStreetMap way 25123637, version 34 of 2026-03-14 (name tag and the outline's middle point, Overpass API)",
    "sourceUrl": "https://www.openstreetmap.org/way/25123637"

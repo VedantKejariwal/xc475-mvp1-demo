@@ -173,8 +173,8 @@
    "observedNote": "TD Garden's way as last edited on OpenStreetMap; the other five carry the dates of the files they were read from",
    "retrievedAt": "2027-01-02T04:22:20Z",
    "generatedBy": "scripts/landmarks/build-names.mjs",
-   "bytes": 2450,
-   "sha256": "4981a1489c1633294d1ed4d0d8917c5a00d97ad101e1b106aa8dfb83f5c0c64e"
+   "bytes": 3016,
+   "sha256": "872b63149e0f095bfc589ee87f4920abca68d3944cb52ef5189ccd6c40e5d00d"
   }
  },
  "generatedBy": "scripts/landmarks/fetch-osm-landmark.mjs",
