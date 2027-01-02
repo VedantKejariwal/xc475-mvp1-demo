@@ -1,0 +1,99 @@
+{
+ "schemaVersion": 1,
+ "what": "Famous Boston buildings that carry a name on the map. `label` is the name people say; `sourceName` is the name in the source.",
+ "names": [
+  {
+   "id": "prudential",
+   "label": "Prudential Tower",
+   "also": [
+    "Pru",
+    "The Prudential",
+    "Prudential Center"
+   ],
+   "at": [
+    -71.08251,
+    42.34717
+   ],
+   "skylineId": "234455_899733",
+   "sourceName": "Prudential Tower",
+   "source": "OpenStreetMap way 29869880, version 16 of 2024-07-08 (name tag and the tower outline's middle point, Overpass API); public/region/index.json skyline for the id",
+   "sourceUrl": "https://www.openstreetmap.org/way/29869880"
+  },
+  {
+   "id": "200-clarendon",
+   "label": "200 Clarendon (John Hancock)",
+   "also": [
+    "John Hancock Tower",
+    "Hancock Tower",
+    "Hancock"
+   ],
+   "at": [
+    -71.0752,
+    42.34921
+   ],
+   "skylineId": "235000_899944",
+   "sourceName": "200 Clarendon",
+   "source": "public/region/index.json skyline (name: OpenStreetMap; point: the building's outline in the region tiles)",
+   "oldName": "John Hancock Tower",
+   "oldNameSource": "OpenStreetMap way 405843558, tag old_name"
+  },
+  {
+   "id": "custom-house",
+   "label": "Custom House Tower",
+   "also": [
+    "Custom House",
+    "U.S. Custom House"
+   ],
+   "at": [
+    -71.05357,
+    42.35904
+   ],
+   "place": "downtown:hist-us-custom-house",
+   "sourceName": "U.S. Custom House",
+   "source": "public/places-plus/downtown.json (OpenStreetMap way/29719177)"
+  },
+  {
+   "id": "state-house",
+   "label": "State House",
+   "also": [
+    "Massachusetts State House"
+   ],
+   "at": [
+    -71.0637,
+    42.3586
+   ],
+   "place": "beacon-hill:gov-massachusetts-state-house",
+   "sourceName": "Massachusetts State House",
+   "source": "public/places-plus/beacon-hill.json (OpenStreetMap way/29718019)"
+  },
+  {
+   "id": "fenway-park",
+   "label": "Fenway Park",
+   "also": [
+    "Red Sox"
+   ],
+   "at": [
+    -71.09715,
+    42.34633
+   ],
+   "sourceName": "Fenway Park",
+   "source": "public/heat/theatre.json (OpenStreetMap r11188464)"
+  },
+  {
+   "id": "td-garden",
+   "label": "TD Garden",
+   "also": [
+    "The Garden",
+    "Celtics",
+    "Bruins"
+   ],
+   "at": [
+    -71.0621,
+    42.3663
+   ],
+   "sourceName": "TD Garden",
+   "source": "OpenStreetMap way 25123637, version 34 of 2026-03-14 (name tag and the outline's middle point, Overpass API)",
+   "sourceUrl": "https://www.openstreetmap.org/way/25123637"
+  }
+ ]
+}

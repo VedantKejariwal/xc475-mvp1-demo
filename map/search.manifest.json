@@ -1,0 +1,45 @@
+{
+ "schemaVersion": 1,
+ "what": "The list the map's search bar looks through: neighbourhoods, schools, landmarks, places with a card, stations and stops, and streets. Names and points only.",
+ "generatedBy": "scripts/map/build-search.mjs",
+ "generatedAt": "2027-01-02T05:10:12.964Z",
+ "counts": {
+  "area": 29,
+  "school": 15,
+  "landmark": 83,
+  "park": 587,
+  "place": 5865,
+  "station": 110,
+  "stop": 2094,
+  "street": 3996
+ },
+ "sources": [
+  {
+   "what": "neighbourhoods, schools, skyline",
+   "file": "public/region/index.json",
+   "manifest": "public/region/manifest.json"
+  },
+  {
+   "what": "landmarks",
+   "file": "public/landmarks/names.json, public/landmarks/index.json",
+   "manifest": "public/landmarks/manifest.json"
+  },
+  {
+   "what": "places with a card, stations and stops",
+   "file": "public/places-plus/*.json, public/places/*.json",
+   "manifest": "public/places-plus/manifest.json, public/places/manifest.json"
+  },
+  {
+   "what": "streets",
+   "file": "public/buildings/*.json",
+   "source": "City of Boston FY2026 Property Assessment",
+   "sourceUrl": "https://data.boston.gov/dataset/property-assessment",
+   "license": "Open Data Commons Public Domain Dedication and License (PDDL)",
+   "note": "One row per street and neighbourhood, at the residential parcel nearest the middle of the street's addresses there. Streets without a residential parcel are absent."
+  }
+ ],
+ "license": "Mixed, as the source files state: OpenStreetMap data under ODbL 1.0 (© OpenStreetMap contributors); City of Boston data under PDDL; MBTA data under the MassDOT developers licence.",
+ "observedNote": "No new observation: every row is copied from the files above, which carry their own observation and retrieval dates.",
+ "bytes": 973571,
+ "sha256": "853f84b455ad526d1f523511e61160f12002688730ebe94c33f7e2efdf71aad0"
+}

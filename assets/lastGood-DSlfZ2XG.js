@@ -1,0 +1,1 @@
+var e=new Map,t=t=>void e.set(t,Date.now()),n=t=>e.get(t)??null,r=e=>new Date(e).toLocaleTimeString(`en-US`,{hour:`numeric`,minute:`2-digit`});export{t as n,r,n as t};

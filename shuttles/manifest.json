@@ -1,0 +1,44 @@
+{
+  "generatedBy": "scripts/shuttles/build-shuttles.mjs",
+  "retrievedAt": "2027-01-02T05:25:23.891Z",
+  "files": [
+    {
+      "file": "public/shuttles/mit.json",
+      "bytes": 13571,
+      "sha256": "42c517898a673e29dc24f85d91d934742939647fb2a11e4cb632305578a6411d",
+      "routes": 7,
+      "stops": 45,
+      "source": {
+        "name": "MIT",
+        "url": "https://passio3.com/mit/passioTransit/gtfs/google_transit.zip",
+        "tracker": "https://mit.passiogo.com/",
+        "publisher": "Passio Technologies",
+        "bytes": 60970,
+        "sha256": "aeb589ba518970c5236f7a776d0dbfb4efb6333166d7695f8bffdefcb06b4148",
+        "feedVersion": "20260917",
+        "feedStart": "20261231",
+        "feedEnd": "20270131"
+      },
+      "license": "not specified (a public GTFS file the school's own tracker serves without a login or key)"
+    },
+    {
+      "file": "public/shuttles/harvard.json",
+      "bytes": 13767,
+      "sha256": "4e4905c8d8c53612443f85971a83f51250351b62f2577c1f3601568a166e251a",
+      "routes": 9,
+      "stops": 24,
+      "source": {
+        "name": "Harvard Transportation Services",
+        "url": "https://shuttle.harvard.edu/rtt/public/utility/gtfs.aspx",
+        "tracker": "https://shuttle.harvard.edu/",
+        "publisher": "Connexionz Ltd",
+        "bytes": 150391,
+        "sha256": "3dbabebe0a791e12f1054833814fe33daffcb51b53f7d946963b6fd12f48687e",
+        "feedVersion": "20270101",
+        "feedStart": "20261221",
+        "feedEnd": "20281231"
+      },
+      "license": "not specified (a public GTFS file the school's own tracker serves without a login or key)"
+    }
+  ]
+}
